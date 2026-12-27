@@ -9,14 +9,18 @@ source("scripts/utils.R")
 #
 #   node node_modules/imerss-bioinfo/src/assignBNames.js tabular_data/Galiano_Tracheophyta_summary_2026-04-04-orig.csv --DwCA --swaps tabular_data/taxon-swaps.csv
 #
-# this script writes files of the same shape from the hierarchy held in the Biodiversity Galiano summary itself. Each
+# this script writes files of the same shape from the hierarchy held in the summary itself. Each
 # species takes its iNaturalist taxon id from the summary's ID column; the higher taxa, whose iNaturalist ids are not
 # known here, are given negative ids of their own. Each taxon with an iNaturalist id is given iNaturalist's default photo,
 # as assignBNames.js gives it, kept in a lookup named as taxonImages in bioreportr-prep.yaml - see below. Once assignBNames.js has run, its output
 # overwrites both files and this script should not be run again.
+#
+# A species which the working list holds at species - of whose infrataxa the checklist has several, so that a record naming
+# only the species can't be given to one of them - is put in the tree above its infrataxa. Its records are then shown, though
+# it isn't on the checklist and is never counted beside its infrataxa.
 
-galiano_root <- Sys.getenv("BIODIVERSITY_GALIANO", "../adfsimon-bioinfo/Biodiversity_Galiano")
-summary_file <- file.path(galiano_root, "review/Plantae_et_Chromista/vascular_plants/summaries/Tracheophyta_summary_2026-04-04.csv")
+working_list_dir <- "workflow/working_list"
+summary_file <- file.path(working_list_dir, "Galiano_Tracheophyta_checklist.csv")
 
 orig_file <- "tabular_data/Galiano_Tracheophyta_summary_2026-04-04-orig.csv"
 assigned_file <- "tabular_data/Galiano_Tracheophyta_summary_2026-04-04-assigned.csv"
@@ -24,6 +28,10 @@ taxa_file <- "tabular_data/Galiano_Tracheophyta_summary_2026-04-04-assigned-taxa
 
 orig <- timedFread(orig_file)
 summary <- timedFread(summary_file) %>% filter(Phylum == "Tracheophyta") %>% distinct(Taxon, .keep_all = TRUE)
+
+held <- timedFread(file.path(working_list_dir, "Galiano_Tracheophyta_working_list.csv")) %>%
+  filter(decision == "held at species") %>%
+  transmute(name = Taxon, id = suppressWarnings(as.integer(ID)))
 
 blankToNA <- function (x) ifelse(is.na(x) | x == "", NA, x)
 
@@ -34,7 +42,7 @@ hier <- summary %>% transmute(
   subphylum = blankToNA(Subphylum),
   class = blankToNA(Class),
   subclass = blankToNA(Subclass),
-  superorder = blankToNA(Superorder),
+  superorder = NA,
   order = blankToNA(Order),
   family = blankToNA(Family),
   subfamily = blankToNA(Subfamily),
@@ -65,10 +73,10 @@ higher$id <- -seq_len(nrow(higher))
 
 # A taxon whose iNaturalist id in the summary repeats that of an earlier one - e.g. Alchemilla arvensis, given the id
 # of Alchemilla occidentalis - is given a negative id of its own, after those of the higher taxa, until assignBNames.js
-# assigns it by name
-repeated <- which(duplicated(hier$iNaturalistTaxonId) & !is.na(hier$iNaturalistTaxonId))
+# assigns it by name. So is a taxon which has no iNaturalist id in the summary, e.g. a hybrid unknown to iNaturalist, and an infrataxon given the id of its species, e.g. Circaea alpina ssp. alpina, if the species is held
+repeated <- which(duplicated(hier$iNaturalistTaxonId) | hier$iNaturalistTaxonId %in% held$id | is.na(hier$iNaturalistTaxonId))
 if (length(repeated) > 0) {
-  wg("Warning: iNaturalist ids repeated in the summary, given provisional ids: {paste(hier$scientificName[repeated], '(', hier$iNaturalistTaxonId[repeated], ')', collapse = ', ')}")
+  wg("Warning: iNaturalist ids repeated in the summary or missing from it, given provisional ids: {paste(hier$scientificName[repeated], '(', hier$iNaturalistTaxonId[repeated], ')', collapse = ', ')}")
   hier$iNaturalistTaxonId[repeated] <- -(nrow(higher) + seq_along(repeated))
 }
 higherId <- function (rank, name) higher$id[match(paste(rank, name), paste(higher$rank, higher$name))]
@@ -102,7 +110,12 @@ leafRows <- bind_rows(lapply(seq_len(nrow(hier)), function (i) {
              iNaturalistTaxonImage = NA)
 })) %>% filter(!is.na(id)) %>% distinct(id, .keep_all = TRUE)
 
-taxa <- bind_rows(root, higherRows, leafRows)
+heldRows <- held %>% transmute(id = coalesce(id, -(nrow(higher) + length(repeated) + row_number())), parentId = higherId("genus", word(name, 1)),
+                               iNaturalistTaxonName = name, commonName = NA, rank = "species", iNaturalistTaxonImage = NA)
+species <- match(word(leafRows$iNaturalistTaxonName, 1, 2), held$name)
+leafRows$parentId <- ifelse(is.na(species), leafRows$parentId, heldRows$id[species])
+
+taxa <- bind_rows(root, higherRows, heldRows, leafRows)
 
 # The image of each taxon with an iNaturalist id - the medium size of its default photo, as assignBNames.js takes it -
 # looked up from iNaturalist's API in batches of 30, within its requested limit of about one request a second, and kept

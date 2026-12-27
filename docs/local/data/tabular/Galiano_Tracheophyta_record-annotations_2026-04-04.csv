@@ -1,3 +1,64 @@
-occurrenceID,taxon_name,eventDate,recordedBy,distance_m,annotation,excludeFromEP,note
-BCCDC2019:6,Meconella oregana,,L. Chalifour,0,planted,TRUE,"Seed re-introduction on Mount Sutil in 2013; one plant found in 2014 (BC CDC element occurrence, L. Chalifour; iNaturalist 9142345). Erickson 2022, Ecological Assessment for DL21 & DL22, p. 18. Does not validate the historical (1980) population."
-https://www.inaturalist.org/observations/9142345,Meconella oregana,2014-03-22,Galiano observer,75,planted,TRUE,"Seed re-introduction on Mount Sutil in 2013; one plant found in 2014 (BC CDC element occurrence, L. Chalifour; iNaturalist 9142345). Erickson 2022, Ecological Assessment for DL21 & DL22, p. 18. Does not validate the historical (1980) population."
+occurrenceID,scientificName,eventDate,recordedBy,annotation,excludeFromEP,note
+https://www.inaturalist.org/observations/14332234,Abies grandis,2018-07-10,Christian Adler,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/91881731,Achillea millefolium complex,2021-08-13,greenjemma,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/27478867,Allium cernuum,2019-06-22,MCat,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/83972508,Allium cernuum,2021-06-21,Alina Fisher,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/83993014,Allium cernuum,2021-06-21,barbarairving,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/108894236,Allium cernuum,2022-03-18,Millie Kuyer,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/121691113,Aquilegia formosa,2022-06-12,Camryn Riccitelli,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/123643861,Arbutus menziesii,2022-06-21,oliviagribbon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/121499111,Centranthus ruber,2022-06-12,Alina Fisher,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/121737860,Clarkia amoena,2022-06-12,Camryn Riccitelli,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/83971107,Clarkia amoena,2021-06-21,emmaborg,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/83993134,Clarkia amoena,2021-06-21,barbarairving,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/108894009,Claytonia rubra ssp. depressa,2022-03-18,Millie Kuyer,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/31182171,Cotoneaster horizontalis,2019-08-20,mandrews65,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/97619285,Cyclamen hederifolium,2021-10-08,Dave Zeuss Cochrane,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/93919614,Cyclamen hederifolium,2021-09-06,heavyveil,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/94994657,Cyclamen hederifolium,2021-09-15,heavyveil,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/12315394,Daucus carota,2018-05-08,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/62221859,Daucus pusillus,2020-09-26,Monster Cat,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/51791189,Epilobium densiflorum,2020-07-02,sylviehawkes,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/183381504,Epilobium densiflorum,2023-09-09,Sarafina,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/13066976,Eriophyllum lanatum var. leucophyllum,2018-06-02,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/83854597,Eriophyllum lanatum var. leucophyllum,2021-06-20,Alina Fisher,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/83974720,Eriophyllum lanatum var. leucophyllum,2021-06-21,Lisa Angstadt,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/83989291,Eriophyllum lanatum var. leucophyllum,2021-06-21,barbarairving,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/221444232,Eriophyllum lanatum var. leucophyllum,2024-06-08,Shauna Anderson,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/24296769,Erysimum × cheiri,2019-05-01,Nomadkris,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/121473566,Erythranthe cf guttata,2022-06-12,clairestevens,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/2603504,Galanthus elwesii,2016-01-20,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+TURNER1998:56,Geranium carolinianum,1998-06-24,N. Turner | Keith Erickson | Carolyn Canfield,questionable,FALSE,"Listed as Galium carolinianum, 'Sweet-scented bedstraw', in the Pebble Beach plant list of 24 June 1998 (N. Turner, K. Erickson and C. Canfield). Read as Geranium carolinianum, as a likely typo, but questionable: the same list has Geranium carolinianum, 'Large cranesbill', as an entry of its own, and sweet-scented bedstraw is a common name of Galium triflorum, which it lists too. Only typed copies of the list have been found."
+https://www.inaturalist.org/observations/59943227,Hedera hibernica,2020-09-17,maplerice,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/44487665,Iris × hybrida,2020-04-30,Nomadkris,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/108891321,Juncus effusus ssp. effusus,2022-03-18,Millie Kuyer,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/83674928,Lamium galeobdolon,2021-06-19,rugbysims,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/14197948,Leucanthemum vulgare,2018-07-08,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/51165779,Ligustrum vulgare,2020-06-27,joesales,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/46728210,Lomatium nudicaule,2020-05-07,sylviehawkes,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/84253607,Lomatium nudicaule,2021-06-23,barbarairving,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/25328757,Maianthemum dilatatum,2019-05-18,ericstowehiggs,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/9142345,Meconella oregana,2014-03-22,Galiano observer,planted,TRUE,"Seed re-introduction on Mount Sutil in 2013; one plant found in 2014 (BC CDC element occurrence, L. Chalifour; iNaturalist 9142345). Erickson 2022, Ecological Assessment for DL21 & DL22, p. 18. Does not validate the historical (1980) population."
+BCCDC2019:6,Meconella oregana,2014-03,L. Chalifour,planted,TRUE,"Seed re-introduction on Mount Sutil in 2013; one plant found in 2014 (BC CDC element occurrence, L. Chalifour; iNaturalist 9142345). Erickson 2022, Ecological Assessment for DL21 & DL22, p. 18. Does not validate the historical (1980) population."
+https://www.inaturalist.org/observations/159666693,Menyanthes trifoliata,2023-05-03,Adam Huggins,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/24715293,Osmorhiza berteroi,2019-05-04,Lena Dietz Chiasson,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/167446304,Papaver rhoeas,2023-06-14,Myung Jin (John) Kang,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/14282411,Papaver somniferum,2018-06-11,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/21700093,Paxistima myrsinites,2019-03-27,Adam Huggins,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/57665664,Petasites japonicus,2020-08-26,thewaz,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/3713299,Populus nigra,2016-07-20,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/62565631,Prunus emarginata,2020-09-04,sylviehawkes,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/2603531,Prunus laurocerasus,2016-01-20,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/3682446,Reynoutria japonica,2016-07-13,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/40826721,Ribes sanguineum,2020-03-26,Lauren Magner,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/46482459,Ribes sanguineum,2020-05-08,sylviehawkes,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/25337354,Rosa nutkana ssp. nutkana,2019-05-18,Nomadkris,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/73456062,Sedum album,2021-04-08,heavyveil,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/101067816,Sempervivum tectorum,2021-10-22,Alejandro Huereca Delgado,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/126139134,Silene coronaria,2022-07-13,inabc,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/53188173,Symphoricarpos albus var. laevigatus,2020-07-15,persiakhan,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/13066935,Syringa vulgaris,2018-06-02,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/44481091,Syringa vulgaris,2020-04-30,Nomadkris,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/3573711,Tanacetum parthenium,2016-06-04,Andrew Simon,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/112013423,Urtica gracilis ssp. gracilis,2022-04-17,Aiva Noringseth,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.
+https://www.inaturalist.org/observations/6601932,Vinca minor,2017-05-29,Ayla M,cultivated,TRUE,Marked as captive or cultivated on iNaturalist.

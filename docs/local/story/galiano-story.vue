@@ -70,25 +70,33 @@ fluid.def("galiano.story", {
     ],
     // The columns of the table of records, ordered to bring forward what helps in finding the plant again and in assessing
     // the record - the rest of each record's fields, e.g. its licence, are in the download of the records
+    // Each is the Darwin Core term for it, as in the workflow's records and in the download
     recordColumns: [
         {key: "eventDate", label: "Date", formatter: "galiano.formatDate"},
-        {key: "taxon_name", label: "Taxon"},
+        {key: "scientificName", label: "Taxon"},
         // Where to look: the place named, its position and how far from it the plant may be, and the elevation
         {key: "locality", label: "Locality"},
         {key: "decimalLatitude", label: "Latitude"},
         {key: "decimalLongitude", label: "Longitude"},
-        {key: "coordinateUncertaintyInMetres", label: "Uncertainty (m)"},
-        {key: "elevation", label: "Elevation"},
+        {key: "coordinateUncertaintyInMeters", label: "Uncertainty (m)"},
+        {key: "verbatimElevation", label: "Elevation"},
         // Who found it, and the evidence for it - a specimen, an observation or a list - by which it may be checked
         {key: "recordedBy", label: "Recorder"},
         {key: "basisOfRecord", label: "Record type"},
-        {key: "collectionCode", label: "Source"},
+        {key: "datasetName", label: "Source"},
         {key: "institutionCode", label: "Institution"},
         {key: "catalogNumber", label: "Catalogue no."},
         // Whether it was planted or escaped, by which a find may be weighed
         {key: "establishmentMeans", label: "Establishment"},
+        {key: "degreeOfEstablishment", label: "Cultivated"},
         {key: "occurrenceID", label: "Occurrence ID"}
     ],
+    // The records of the taxon chosen for the extirpation risk analysis, without the column of its name
+    solowRecordsTable: {
+        $component: {
+            columns: "$compute:bioreportr.withoutColumn({storyPage}.recordColumns, scientificName)"
+        }
+    },
     // The taxa of the summary with their counts of records with and without coordinates
     summaryTaxa: "$compute:bioreportr.summaryTaxaRows({self}.taxa.allRows)",
     annotatedTaxa: "$compute:galiano.annotateGeoref({self}.summaryTaxa, {self}.pkg)",

@@ -5,7 +5,8 @@ interface for the Flora of Galiano Island
 based on [R Markdown](https://rmarkdown.rstudio.com/). It mirrors the
 [Flora of the W̱SÁNEĆ/Saanich Peninsula](https://github.com/IMERSS/saanich-peninsula-flora), from which its framework
 was copied, using the Galiano Island vascular plant data of
-[Biodiversity Galiano](https://github.com/adfsimon/adfsimon-bioinfo/tree/main/Biodiversity_Galiano).
+[Biodiversity Galiano](https://github.com/IMERSS/adfsimon-bioinfo/tree/main/Biodiversity_Galiano). The workflow which makes the
+records, checklist and review list from their sources is in [`workflow/`](workflow/README.md).
 
 ## Status of the Galiano adaptation - outstanding items
 
@@ -23,9 +24,10 @@ to be filled in:
   `assignBNames.js`: species carry their iNaturalist ids from the summary, higher taxa have negative placeholder ids,
   and no taxon has an image. Run `assignBNames.js` (see `scripts/prepare_summary.R`) and the later steps.
 * **Data to correct at source.** Alchemilla arvensis repeats the iNaturalist id 866483 of Alchemilla occidentalis in
-  the Biodiversity Galiano summary. `tabular_data/Galiano_Tracheophyta_bad-coordinates.csv` lists 31 records whose
-  positions are far from the island (e.g. latitude 8.87, or 1986 Crins specimens at longitude -122.38), and
-  `tabular_data/Galiano_Tracheophyta_offshore-coordinates.csv` 131 lying more than 100 m from any shore. Their
+  the Biodiversity Galiano summary. `tabular_data/Galiano_Tracheophyta_bad-coordinates.csv` lists 7 records whose
+  positions are far from the island, and
+  `tabular_data/Galiano_Tracheophyta_offshore-coordinates.csv` 132 lying more than 100 m from any shore of
+  Galiano or its islets, e.g. on a neighbouring island. Their
   positions are withheld by `scripts/prepare_obs.R`; the records are kept.
 * **Key Biodiversity Areas.** Galiano Island has no published KBA, so the Protected Areas pane shows only the two
   proposed ones, Mount Sutil & Mount Galiano Bluffs and Active Pass, as rings. Rerun `scripts/fetch_protected_areas.R`

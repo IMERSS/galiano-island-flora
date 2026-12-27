@@ -4,9 +4,16 @@ library(stringr)
 source("scripts/utils.R")
 source("scripts/project.R")
 
-# Apply the annotations of records kept in tabular_data/record-annotations.csv - each naming a taxon, the centre of a
-# site and a radius around it, the annotation given to the taxon's records within it, e.g. "planted", and whether they
-# are to be suspended from the calculation of the taxon's extirpation probability (EP).
+# Apply the curators' decisions on single records which bear on the extirpation probability (EP) of a taxon: a record from a
+# planting is annotated as such, and suspended from the calculation. These decisions are made upstream with all others on
+# records, in workflow/keys/record_decisions.csv, never here. Each names its
+# record by its ID, so that no other near it is taken for planted, e.g. Harvey Janszen's specimen of Meconella oregana of 1980.
+# They are read from workflow/keys/record_decisions_applied.csv, which the consolidation of the records writes.
+#
+# A record which its source has as cultivated, e.g. a captive iNaturalist observation, needs no decision, and is suspended too. One
+# which a curator decides is not planted is no longer marked so by the consolidation.
+#
+# A record whose identification a curator finds questionable is annotated too, with the reason, but still counts.
 #
 # Writes:
 #   - tabular_data/Galiano_Tracheophyta_record-annotations_2026-04-04.csv, listing each record annotated, by its
@@ -21,19 +28,10 @@ source("scripts/project.R")
 # static/bioreportr/js/solow.js - over the period of all the dated records, as galiano.solowParams has it. Run after
 # scripts/prepare_obs.R and the preparation of the summary - see scripts/prepare_summary.R
 
-annotations_file <- "tabular_data/record-annotations.csv"
+decisions_file <- "workflow/keys/record_decisions_applied.csv"
 obs_file <- "tabular_data/Galiano_Tracheophyta_catalogue_2025-12-30-selected-labels.csv"
 taxa_file <- "tabular_data/Galiano_Tracheophyta_summary_2026-04-04-prepared-taxa.csv"
 annotated_file <- "tabular_data/Galiano_Tracheophyta_record-annotations_2026-04-04.csv"
-
-# The distance in metres between points, by the haversine formula
-haversine <- function (lat1, lon1, lat2, lon2) {
-  to_rad <- pi / 180
-  dlat <- (lat2 - lat1) * to_rad
-  dlon <- (lon2 - lon1) * to_rad
-  a <- sin(dlat / 2) ^ 2 + cos(lat1 * to_rad) * cos(lat2 * to_rad) * sin(dlon / 2) ^ 2
-  2 * 6371000 * asin(sqrt(a))
-}
 
 # The probability that a taxon is extirpated, from the years of its records, by Solow's (1993) method
 solow_ep <- function (years, baseline_year, analysis_year) {
@@ -56,34 +54,26 @@ solow_ep <- function (years, baseline_year, analysis_year) {
   1 - pp
 }
 
-annotations <- timedFread(annotations_file)
-# Positions are read as text, since many records have none
-obs <- timedFread(obs_file) %>%
-  mutate(decimalLatitude = suppressWarnings(as.numeric(decimalLatitude)),
-         decimalLongitude = suppressWarnings(as.numeric(decimalLongitude)))
+decisions <- timedFread(decisions_file) %>% filter(applied == "yes")
+plantings <- decisions %>% filter(action == "planted")
+doubts <- decisions %>% filter(action == "questionable")
+obs <- timedFread(obs_file)
 
 years <- suppressWarnings(as.integer(substr(obs$eventDate, 1, 4)))
 baseline_year <- min(years, na.rm = TRUE)
 analysis_year <- max(years, na.rm = TRUE)
 
-# The records of each annotation - those of its taxon whose position lies within its radius
-annotated <- bind_rows(lapply(seq_len(nrow(annotations)), function (i) {
-  a <- annotations[i, ]
-  obs %>%
-    filter(taxon_name == a$taxon_name, !is.na(decimalLatitude), !is.na(decimalLongitude)) %>%
-    mutate(distance_m = round(haversine(a$latitude, a$longitude, decimalLatitude, decimalLongitude))) %>%
-    filter(distance_m <= a$radius_m) %>%
-    transmute(occurrenceID, taxon_name, eventDate, recordedBy, distance_m, annotation = a$annotation,
-              excludeFromEP = as.logical(a$exclude_from_ep), note = a$note)
-}))
-
-# With no annotations as yet, the file holds only its header
-if (nrow(annotated) == 0) {
-  annotated <- data.frame(occurrenceID = character(), taxon_name = character(), eventDate = character(),
-                          recordedBy = character(), distance_m = numeric(), annotation = character(),
-                          excludeFromEP = logical(), note = character())
-}
-annotated <- annotated %>% distinct(occurrenceID, .keep_all = TRUE)
+# The records decided on, which are listed even if there are none. An iNaturalist observation has its address here for its ID
+record_id <- str_remove(obs$occurrenceID, "^https?://www\\.inaturalist\\.org/observations/")
+annotated <- obs %>%
+  mutate(planting = match(record_id, as.character(plantings$recordID)), doubt = match(record_id, as.character(doubts$recordID)),
+         suspend = !is.na(planting) | degreeOfEstablishment %in% "cultivated") %>%
+  filter(suspend | !is.na(doubt)) %>%
+  transmute(occurrenceID, scientificName, eventDate, recordedBy,
+            annotation = case_when(!is.na(planting) ~ "planted", suspend ~ "cultivated", TRUE ~ "questionable"), excludeFromEP = suspend,
+            note = str_squish(paste(case_when(!is.na(planting) ~ plantings$reason[planting], suspend ~ "Marked as captive or cultivated on iNaturalist.", TRUE ~ ""),
+                                    coalesce(doubts$reason[doubt], "")))) %>%
+  distinct(occurrenceID, .keep_all = TRUE)
 
 timedWrite(annotated, annotated_file)
 
@@ -105,17 +95,18 @@ set_field <- function (line, column, value) {
 ep_column <- which(names(taxa) == "solow_EP")
 status_column <- which(names(taxa) == "reportingStatus")
 
-for (taxon in unique(suspended$taxon_name)) {
-  kept <- obs %>% filter(taxon_name == taxon, !(occurrenceID %in% suspended$occurrenceID))
+for (taxon in unique(suspended$scientificName)) {
+  kept <- obs %>% filter(scientificName == taxon, !(occurrenceID %in% suspended$occurrenceID))
   kept_years <- suppressWarnings(as.integer(substr(kept$eventDate, 1, 4)))
   kept_years <- kept_years[!is.na(kept_years)]
-  ep <- round(solow_ep(kept_years, baseline_year, analysis_year), 3)
+  # Without any dated record but those suspended, there is nothing from which to tell it
+  ep <- if (length(kept_years) == 0) "" else round(solow_ep(kept_years, baseline_year, analysis_year), 3)
   for (r in which(taxa$scientificName == taxon)) {
     status <- taxa$reportingStatus[r]
     new_status <- if (status == "confirmed" && !any(kept_years >= project$recentYear)) "unconfirmed" else status
     lines[r + 1] <- set_field(lines[r + 1], ep_column, as.character(ep))
     lines[r + 1] <- set_field(lines[r + 1], status_column, new_status)
-    message(taxon, ", without ", sum(suspended$taxon_name == taxon), " suspended records: EP ", taxa$solow_EP[r], " -> ", ep,
+    message(taxon, ", without ", sum(suspended$scientificName == taxon), " suspended records: EP ", taxa$solow_EP[r], " -> ", ep,
             ", status ", status, " -> ", new_status)
   }
 }

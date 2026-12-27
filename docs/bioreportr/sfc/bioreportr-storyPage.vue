@@ -300,7 +300,7 @@ fluid.def("bioreportr.storyPage", {
     },
     solowRecordsCollapsed: true,
     toggleSolowRecords: "$method:bioreportr.storyPage.toggle({self}, solowRecordsCollapsed)",
-    downloadSolowRecords: "$method:bioreportr.storyPage.downloadTaxonObs({self}.solowTaxa.selectedTaxon, {self}.solowTaxonObs)",
+    downloadSolowRecords: "$method:bioreportr.storyPage.downloadTaxonObs({self}.solowTaxa.selectedTaxon, {self}.solowTaxonObs, {self}.regionIndirectionRows)",
     solowClusters: "$compute:bioreportr.solow.clusters({self}.solowEPObs, {self}.solowRadius.radius, {self}.solowParams)",
     solowMapLayer: {
         $component: {
@@ -356,7 +356,7 @@ fluid.def("bioreportr.storyPage", {
     reveal: "$effect:bioreportr.storyPage.reveal({self}, {self}.loaded, {global})",
     filtersCollapsed: true,
     toggleFilters: "$method:bioreportr.storyPage.toggleFilters({self})",
-    downloadObs: "$method:bioreportr.storyPage.downloadObs({self}.pkg, {self}.finalFilteredObs)",
+    downloadObs: "$method:bioreportr.storyPage.downloadObs({self}.pkg, {self}.finalFilteredObs, {self}.regionIndirectionRows)",
     recordsExpanded: "$compute:hortis.negate({self}.recordsCollapsed)",
     solowRecordsExpanded: "$compute:hortis.negate({self}.solowRecordsCollapsed)",
     solowRecordsSpecies: "$compute:bioreportr.storyPage.taxonLabel({self}.solowTaxa.selectedTaxon)"

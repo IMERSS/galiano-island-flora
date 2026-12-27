@@ -360,12 +360,41 @@ bioreportr.storyMap.opacityProperty = function (layer) {
 };
 
 /**
+ * Give the regions of records by name, in place of the ids which the data holds, for a download.
+ * @param {Object[]} rows - The records
+ * @param {Object[]} indirectionRows - The rows of the region indirection table. A region which belongs to a group, e.g. its
+ *     category of protected area, has a further row for it, after that of its own name - see scripts/intersectShapes.R
+ * @return {Object[]} Copies of the records, each region field holding the region's name, or as it was if it has none
+ */
+bioreportr.storyPage.withRegionNames = function (rows, indirectionRows) {
+    const namesByField = {};
+    indirectionRows.forEach(({regionField, id, label}) => {
+        const names = namesByField[regionField] ??= new Map();
+        if (!names.has(String(id))) {
+            names.set(String(id), label);
+        }
+    });
+    const fields = Object.entries(namesByField);
+    return rows.map(row => {
+        const togo = {...row};
+        fields.forEach(([field, names]) => {
+            if (field in togo) {
+                togo[field] = names.get(String(togo[field])) ?? togo[field];
+            }
+        });
+        return togo;
+    });
+};
+
+/**
  * Download the observations shown, as CSV.
  * @param {VizPackage} pkg - The data package
  * @param {Selection} selection - The observations shown
+ * @param {Object[]} indirectionRows - The rows of the region indirection table
  */
-bioreportr.storyPage.downloadObs = function (pkg, selection) {
-    hortis.triggerDownload(Papa.unparse(hortis.selectionRows(pkg, selection).map(row => ({...row}))), "text/csv;charset=utf-8;", "observations.csv");
+bioreportr.storyPage.downloadObs = function (pkg, selection, indirectionRows) {
+    const rows = bioreportr.storyPage.withRegionNames(hortis.selectionRows(pkg, selection), indirectionRows);
+    hortis.triggerDownload(Papa.unparse(rows), "text/csv;charset=utf-8;", "observations.csv");
 };
 
 /** Regions **/
@@ -882,10 +911,11 @@ bioreportr.storyPage.recordsLabel = function (rowById, search, status, region, r
  * Download the records of the taxon chosen for the extirpation risk analysis as CSV.
  * @param {TaxonRow|null} taxon - The taxon, or null if none is chosen
  * @param {Object[]} rows - Its records
+ * @param {Object[]} indirectionRows - The rows of the region indirection table
  */
-bioreportr.storyPage.downloadTaxonObs = function (taxon, rows) {
+bioreportr.storyPage.downloadTaxonObs = function (taxon, rows, indirectionRows) {
     if (taxon) {
-        hortis.triggerDownload(Papa.unparse(rows), "text/csv;charset=utf-8;", "records-" + taxon.scientificName.replace(/\W+/g, "-") + ".csv");
+        hortis.triggerDownload(Papa.unparse(bioreportr.storyPage.withRegionNames(rows, indirectionRows)), "text/csv;charset=utf-8;", "records-" + taxon.scientificName.replace(/\W+/g, "-") + ".csv");
     }
 };
 
