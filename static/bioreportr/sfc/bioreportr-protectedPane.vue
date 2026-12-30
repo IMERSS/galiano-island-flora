@@ -37,10 +37,12 @@ fluid.def("bioreportr.protectedAreas", {
     // too, so that the pane's summaries agree
     mappedOnly: "{storyPage}.protectedMappedOnly",
     active: "$compute:bioreportr.storyPage.isActive({storyPage}.activePaneKey, Protected)",
-    // Bound once the map is ready - see bioreportr.keepBinding
-    hoverBinding: {$transient: null, dispose: "bioreportr.unbind"},
-    hover: `$effect:bioreportr.keepBinding({self}, hoverBinding, bioreportr.protectedAreas.bindCards, {storyPage},
-        {storyPage}.map.readyMap, {storyPage}.mapData, {global})`,
+    hover: {
+        $bindable: {
+            bind: "bioreportr.protectedAreas.bindCards({storyPage}, {storyPage}.map.readyMap, {storyPage}.mapData, {global})",
+            unbind: "bioreportr.unbind({boundValue})"
+        }
+    },
     selects: {
         $bindable: {
             bind: "bioreportr.protectedAreas.bindSelects({storyPage}, {global})",
@@ -256,9 +258,6 @@ bioreportr.protectedAreas.panelMarkup = function (taxon, records, region, status
  */
 bioreportr.protectedAreas.choosePanel = (activePaneKey, atlasMarkup, protectedMarkup) =>
     activePaneKey === "Protected" ? protectedMarkup : atlasMarkup;
-
-// The panel is shown on the atlas and on this pane, while a plant with records is chosen
-bioreportr.protectedAreas.panelVisible = (markup, activePaneKey) => !!markup && (activePaneKey === "Status" || activePaneKey === "Protected");
 
 /**
  * Whether the Protected Areas pane is the one shown - read from the page, since the cards are shown from map events.
@@ -1015,8 +1014,8 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 84% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Protected areas · species of conservation concern" role="button" tabindex="0">
-<b>24</b>
-<span>of the 29 species of conservation concern</span>
+<b>11</b>
+<span>of the 13 species of conservation concern</span>
 </div>
 </div>
 </section>
@@ -1030,7 +1029,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 16% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Unprotected native plant diversity · species of conservation concern" role="button" tabindex="0">
-<b>5</b>
+<b>2</b>
 <span>species of conservation concern</span>
 </div>
 </div>
@@ -1068,7 +1067,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 56% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Provincial park · species of conservation concern" role="button" tabindex="0">
-<b>15</b>
+<b>7</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Provincial park · found in no other category" role="button" tabindex="0">
@@ -1108,7 +1107,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 15% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Regional park · species of conservation concern" role="button" tabindex="0">
-<b>3</b>
+<b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Regional park · found in no other category" role="button" tabindex="0">
@@ -1131,7 +1130,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 68% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Private conservation land · species of conservation concern" role="button" tabindex="0">
-<b>20</b>
+<b>8</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Private conservation land · found in no other category" role="button" tabindex="0">
@@ -1173,8 +1172,8 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <b>80</b>
 <span>native species · 18% of the native flora</span>
 </div>
-<div class="mxcw-pa-stat" data-select="Bellhouse Park · species of conservation concern" role="button" tabindex="0">
-<b>2</b>
+<div class="mxcw-pa-stat">
+<b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1196,7 +1195,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 34% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Bluffs Park · species of conservation concern" role="button" tabindex="0">
-<b>6</b>
+<b>2</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1218,7 +1217,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 34% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Bodega Ridge Park · species of conservation concern" role="button" tabindex="0">
-<b>8</b>
+<b>4</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1240,7 +1239,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 8% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Collinson Point Park · species of conservation concern" role="button" tabindex="0">
-<b>2</b>
+<b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1262,7 +1261,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 27% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Dionisio Point Park · species of conservation concern" role="button" tabindex="0">
-<b>4</b>
+<b>3</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1306,7 +1305,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 45% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Galiano Ecological Learning Centre · species of conservation concern" role="button" tabindex="0">
-<b>6</b>
+<b>3</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1416,7 +1415,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 8% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Great Beaver Swamp Nature Reserve · species of conservation concern" role="button" tabindex="0">
-<b>2</b>
+<b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1437,8 +1436,8 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <b>81</b>
 <span>native species · 18% of the native flora</span>
 </div>
-<div class="mxcw-pa-stat" data-select="Laughlin Lake · species of conservation concern" role="button" tabindex="0">
-<b>2</b>
+<div class="mxcw-pa-stat">
+<b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1482,7 +1481,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 15% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Matthews Point Regional Park · species of conservation concern" role="button" tabindex="0">
-<b>3</b>
+<b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1503,8 +1502,8 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <b>26</b>
 <span>native species · 6% of the native flora</span>
 </div>
-<div class="mxcw-pa-stat" data-select="Mid-Island Protected Network DL58 · species of conservation concern" role="button" tabindex="0">
-<b>1</b>
+<div class="mxcw-pa-stat">
+<b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1526,7 +1525,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 33% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Montague Harbour Marine Park · species of conservation concern" role="button" tabindex="0">
-<b>3</b>
+<b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1548,7 +1547,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 23% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Mount Galiano Park · species of conservation concern" role="button" tabindex="0">
-<b>6</b>
+<b>2</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1570,7 +1569,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>native species · 38% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Mt. Sutil · species of conservation concern" role="button" tabindex="0">
-<b>9</b>
+<b>3</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1657,8 +1656,8 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <b>27</b>
 <span>native species · 6% of the native flora</span>
 </div>
-<div class="mxcw-pa-stat" data-select="Retreat Island Nature Reserve · species of conservation concern" role="button" tabindex="0">
-<b>1</b>
+<div class="mxcw-pa-stat">
+<b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">

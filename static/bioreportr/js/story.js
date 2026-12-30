@@ -68,45 +68,6 @@ bioreportr.binding = function () {
 };
 
 /**
- * Read the present value of a member of a component, as read outside any computation - unwrapping its proxy, and reading
- * a member which arrives as its reactive cell, e.g. one defined by a reference to another, through the cell.
- * @param {any} value - The member as read
- * Needed wherever a member is read from an event handler rather than a computation - e.g. `storyPage.taxa`, a
- * reference to a component, which arrives as its cell, so that `storyPage.taxa.rowById` is undefined unless read through
- * this as `bioreportr.read(storyPage.taxa).rowById`
- * @return {any} Its value
- */
-bioreportr.read = function (value) {
-    let togo = fluid.unwrapProxy(value);
-    // A reference to a member defined by a reference arrives as a cell of a cell
-    for (let i = 0; i < 4 && togo && typeof(togo.get) === "function" && "cellId" in togo; ++i) {
-        togo = fluid.unwrapProxy(togo.get());
-    }
-    return togo;
-};
-
-/**
- * Bind some behaviour to a map from an `$effect`, holding the binding in a `$transient` member whose `dispose` is
- * bioreportr.unbind, and binding afresh only should any of the binder's arguments change. Used in place of a
- * `$bindable` for listeners bound to the story's map: in Infusion 6.2.6 a `$bindable` taking the map, which nothing
- * reads, is left pending once the map arrives and never binds - so that the tooltips of the populations of the
- * extirpation risk analysis, the hover cards of the Protected Areas pane and those of the Remembering pane were lost.
- * To be returned to a `$bindable` once this is fixed upstream.
- * @param {fluid.component} that - The component holding the binding
- * @param {String} key - The name of its `$transient` member holding the binding
- * @param {String} binder - The global name of the binder, which returns a Binding, or nothing if it bound nothing
- * @param {...any} args - The binder's arguments
- */
-bioreportr.keepBinding = function (that, key, binder, ...args) {
-    const old = that[key];
-    if (!old || old.args.length !== args.length || old.args.some((arg, i) => arg !== args[i])) {
-        const bound = fluid.getGlobalValue(binder)(...args);
-        // Overwriting the member disposes the old binding
-        that[key] = Object.assign(bound || bioreportr.binding(), {args});
-    }
-};
-
-/**
  * Remove what a binding added - the `unbind` of a `$bindable` whose binder returns a binding - see bioreportr.binding.
  * @param {Binding|undefined} binding - The binding, if one was made
  */
@@ -130,6 +91,7 @@ bioreportr.unbind = function (binding) {
  * @property {Boolean} [visibleFilters] - Whether the filters of observations are applied and shown
  * @property {Boolean} [visibleObsFilters] - Whether the panel of filters is shown
  * @property {Boolean} [visibleObsTable] - Whether the table of observations is shown
+ * @property {Boolean} [visibleListDownload] - Whether the Download list panel is shown beneath the filters' panel
  * @property {Boolean} [visibleVizControls] - Whether the filters and checklist are shown
  * @property {Boolean} [visibleSolow] - Whether the controls of the extirpation risk analysis are shown
  * @property {String} [regionField] - The field of the region indirection table whose regions the pane's map shows
@@ -145,6 +107,7 @@ bioreportr.paneLayerDefaults = {
         visibleFilters: true,
         visibleObsFilters: true,
         visibleObsTable: true,
+        visibleListDownload: true,
         visibleVizControls: true
     },
     "reknitr.solowPaneHandler": {
@@ -161,6 +124,7 @@ bioreportr.paneBaseSettings = {
     visibleFilters: false,
     visibleObsFilters: false,
     visibleObsTable: false,
+    visibleListDownload: false,
     visibleVizControls: false,
     visibleSolow: false,
     // Whether the filters and checklist fold away once a taxon is chosen, as on the curation pane
@@ -234,25 +198,108 @@ bioreportr.storyPage.loaded = (finalFilteredObs, ...isPlaceholders) => !fluid.wi
 // The longest in milliseconds that the page waits for the browser to fall idle before revealing it regardless
 bioreportr.storyPage.revealTimeout = 4000;
 
+// The longest in milliseconds that the page waits for its map to draw its first tiles before revealing it regardless
+bioreportr.storyPage.mapRevealTimeout = 3000;
+
 /**
- * Reveal the story page once it has loaded and the browser has fallen idle - by which time it has rendered everything
- * derived from its genuine data, which happens over several tasks after it is loaded, during which what was derived
- * from its placeholders would otherwise show. Nothing is revealed where there is no browser, e.g. under hydrate.js.
+ * Reveal the story page once it has loaded, its map has drawn its first tiles, and the browser has fallen idle - by
+ * which time it has rendered everything derived from its genuine data, which happens over several tasks after it is
+ * loaded, during which what was derived from its placeholders would otherwise show. Until its map has drawn, the map is
+ * transparent, and whatever lies beneath it, e.g. the invitation to make a list, would show through. Nothing is
+ * revealed where there is no browser, e.g. under hydrate.js, whose map never becomes ready, so that this never runs.
  * @param {bioreportr.storyPage} that - The story page, whose `revealed` is written
  * @param {Boolean} loaded - Whether the page's data is genuine
+ * @param {maplibregl.Map} map - The page's map, as soon as it is made - not its readyMap, which awaits the style of
+ *     mapData.json, which is fetched only once a pane needing it is shown
  * @param {Object} global - The global object, which supplies `requestIdleCallback` in a browser
  */
-bioreportr.storyPage.reveal = function (that, loaded, global) {
-    if (loaded && global.requestIdleCallback) {
-        global.requestIdleCallback(() => {
-            that.revealed = true;
-        }, {timeout: bioreportr.storyPage.revealTimeout});
-    } else if (loaded && global.setTimeout && global.document) {
-        // e.g. Safari, which lacks requestIdleCallback
+bioreportr.storyPage.reveal = function (that, loaded, map, global) {
+    if (!loaded || that.revealed || !global.setTimeout || !global.document) {
+        return;
+    }
+    let done = false;
+    const revealWhenIdle = () => {
+        if (!done) {
+            done = true;
+            if (global.requestIdleCallback) {
+                global.requestIdleCallback(() => {
+                    that.revealed = true;
+                }, {timeout: bioreportr.storyPage.revealTimeout});
+            } else {
+                // e.g. Safari, which lacks requestIdleCallback
+                global.setTimeout(() => {
+                    that.revealed = true;
+                }, 0);
+            }
+        }
+    };
+    const bare = fluid.unwrapProxy(map);
+    // Revealed as soon as the map has loaded and drawn the tiles it has asked for - its "idle" - or straight away if it
+    // already has
+    if (bare?.once && !(bare.loaded?.() && bare.areTilesLoaded?.())) {
+        bare.once("idle", revealWhenIdle);
+        global.setTimeout(revealWhenIdle, bioreportr.storyPage.mapRevealTimeout);
+    } else {
+        revealWhenIdle();
+    }
+};
+
+// The longest in milliseconds that the page, once loaded, stays hidden should its map never become ready, e.g. in a
+// browser without WebGL - see bioreportr.storyPage.revealLater
+bioreportr.storyPage.fallbackRevealTimeout = 8000;
+
+/**
+ * Reveal the story page some while after it has loaded, whether or not its map has become ready - see
+ * bioreportr.storyPage.reveal, which reveals it sooner as its map is drawn.
+ * @param {bioreportr.storyPage} that - The story page, whose `revealed` is written
+ * @param {Boolean} loaded - Whether the page's data is genuine
+ * @param {Object} global - The global object
+ */
+bioreportr.storyPage.revealLater = function (that, loaded, global) {
+    if (loaded && global.setTimeout && global.document) {
         global.setTimeout(() => {
             that.revealed = true;
-        }, 0);
+        }, bioreportr.storyPage.fallbackRevealTimeout);
     }
+};
+
+/**
+ * Decide whether a checklist row is displayed, as hortis.acceptChecklistRowAS does - a species with subspecies or
+ * varieties gives way to them - save that only the children which may themselves be displayed, those of rowFocus, count.
+ * The story's data holds the taxa kept off the list beside its own, so that a listed species may have a child which the
+ * checklist doesn't show unless the Checklist status filter chooses it - see bioreportr.checklistStatusFilter - and
+ * would otherwise vanish with it.
+ * TODO: offer upstream to imerss-bioinfo's checklist.js, and remove once its release holds it
+ * @param {TaxonRow} row - The row
+ * @param {String[]|false} filterRanks - The ranks displayed, or false for every rank
+ * @param {Object<String, Boolean>} rowFocus - The rows which may be displayed
+ * @return {Boolean} `true` if the row is displayed
+ */
+bioreportr.acceptChecklistRow = function (row, filterRanks, rowFocus) {
+    const displayedChildren = (row.children || []).filter(child => rowFocus[child.id]);
+    return hortis.acceptChecklistRowAS({...row, children: displayedChildren}, filterRanks, rowFocus);
+};
+
+/**
+ * Decorate a checklist row with the icon of its taxon's reporting status, as hortis.blitzChecklistDecoration does, its
+ * description borne as the icon's title attribute rather than an SVG <title> child - the page's tooltips, of
+ * hortis.titleTooltips, show only titles borne as attributes, and the browser would otherwise show its own besides.
+ * The description is kept for assistive technology as the icon's aria-label.
+ * TODO: offer upstream to imerss-bioinfo's blitz.js, and remove once its release holds it
+ * @param {TaxonRow} row - The checklist's taxon row
+ * @return {VNode|null} The icon, or null if the taxon has no reporting status
+ */
+bioreportr.checklistDecoration = function (row) {
+    const icon = hortis.blitzChecklistDecoration(row);
+    if (!icon) {
+        return null;
+    }
+    const titleNode = icon.children.find(child => child.tag === "title");
+    const title = titleNode?.children?.[0]?.text || "";
+    return {...icon,
+        attrs: {...icon.attrs, title, role: "img", "aria-label": title},
+        children: icon.children.filter(child => child !== titleNode)
+    };
 };
 
 bioreportr.storyPage.isActive = (activePaneKey, paneKey) => activePaneKey === paneKey;
@@ -1031,4 +1078,117 @@ bioreportr.storyPane.click = function (storyPage, event) {
 
 bioreportr.storyMap.untrackSize = function (observer) {
     observer.disconnect();
+};
+
+/**
+ * Whether the records include those of the taxa kept off the checklist, each marked by its `checklist` - see
+ * scripts/prepare_set_aside.R. Records without that column are all of the list's own taxa.
+ * @param {VizPackage} pkg - The data package
+ * @return {Boolean} Whether they do
+ */
+bioreportr.storyPage.hasSetAside = pkg => !!fluid.unwrapProxy(pkg)?.tables.obs.columns.checklist;
+
+/**
+ * The predicates of the records of the list's own taxa, for a story which holds the taxa kept off its checklist beside
+ * them - see bioreportr.checklistStatusFilter - and none for one which doesn't.
+ * @param {Boolean} hasSetAside - Whether the story holds the taxa kept off its checklist
+ * @return {Object[]} The predicates
+ */
+bioreportr.storyPage.listedPredicates = hasSetAside => hasSetAside ? [{field: "checklist", op: "in", value: ["listed"]}] : [];
+
+/**
+ * The records of the list's own taxa, or of the checklist statuses given, as a Selection - every record, for a story
+ * without taxa kept off its checklist, which has no such predicates.
+ * @param {VizPackage} pkg - The data package
+ * @param {Object[]} listedPredicates - The predicates of the records
+ * @return {Selection} The records
+ */
+bioreportr.storyPage.listedObs = (pkg, listedPredicates) => listedPredicates.length ?
+    hortis.selectObs(pkg, listedPredicates) : hortis.selectAllObs(pkg);
+
+/**
+ * Close the menu of any search box of the page - an accessible-autocomplete, as in the checklist, the extirpation risk
+ * pane and the Lost Plants gallery - which opens while its box hasn't the focus. A taxon chosen otherwise than through
+ * the box, e.g. in the checklist or by a link, has its name written into the box, which the widget takes as a query,
+ * opening its menu on the one taxon matching it and leaving it open, since the box is never left to close it. The
+ * widget closes its menu once its box is left, so the box is given the focus and left again, the focus returning to
+ * wherever it was. The widget is imerss-bioinfo's, so it is closed from here, rather than changed.
+ * @param {Window} window - The window holding the page
+ * @return {Object} The binding, to be disposed by bioreportr.unbind
+ */
+bioreportr.storyPage.bindAutocompleteMenus = function (window) {
+    const binding = bioreportr.binding();
+    const dokkument = window.document;
+    if (dokkument?.body && window.MutationObserver) {
+        let closing = false;
+        const close = menu => {
+            const input = dokkument.getElementById(menu.id.replace(/__listbox$/, ""));
+            if (input && dokkument.activeElement !== input && !closing) {
+                closing = true;
+                const previous = dokkument.activeElement;
+                input.focus({preventScroll: true});
+                input.blur();
+                previous?.focus?.({preventScroll: true});
+                closing = false;
+            }
+        };
+        const observer = new window.MutationObserver(mutations => mutations.forEach(mutation => {
+            const menu = mutation.target;
+            if (menu.classList?.contains("autocomplete__menu--visible")) {
+                close(menu);
+            }
+        }));
+        observer.observe(dokkument.body, {subtree: true, attributes: true, attributeFilter: ["class"]});
+        binding.onDispose(() => observer.disconnect());
+    }
+    return binding;
+};
+
+/**
+ * Whether a filter of the records is shown, and applied, on the pane shown - on any pane showing filters, unless the
+ * story's paneFilters names those the pane shows, e.g. {Protected: ["Status"]}. A filter not shown is not applied, so that
+ * nothing filters the records which can't be seen to.
+ * @param {Object<String, String[]>} paneFilters - The names of the filters shown on each pane which doesn't show them all, by its key
+ * @param {String} filterName - The filter's name
+ * @param {String} activePaneKey - The key of the pane shown
+ * @param {Boolean} visibleFilters - Whether the pane shows filters at all
+ * @return {Boolean} Whether the filter is shown
+ */
+bioreportr.storyPage.filterShown = function (paneFilters, filterName, activePaneKey, visibleFilters) {
+    const names = fluid.unwrapProxy(paneFilters)?.[activePaneKey];
+    return !!visibleFilters && (!names || names.includes(filterName));
+};
+
+/**
+ * The period of the records of the list's own taxa, not those of the taxa kept off it.
+ * @param {VizPackage} pkg - The data package
+ * @param {Object[]} listedPredicates - The predicates of those records - see bioreportr.storyPage.listedPredicates
+ * @return {{first: Number, last: Number}} Their first and last years
+ */
+bioreportr.storyPage.recordPeriod = function (pkg, listedPredicates) {
+    const year = {year: "eventDate"};
+    const result = hortis.query(pkg, {from: "obs", where: listedPredicates, measures: {first: {min: year}, last: {max: year}}});
+    return {first: isNaN(result.first) ? Infinity : result.first, last: isNaN(result.last) ? -Infinity : result.last};
+};
+
+// The class of the filter panel hiding each filter which a story may show on some panes only, by the filter's name - the
+// filters of taxon attributes hide themselves - see the rules for them in imerss-story.css
+bioreportr.storyPage.filterHidingClasses = {
+    "Status": "mxcw-hide-status",
+    "Checklist": "mxcw-hide-checklist",
+    "Recorder": "mxcw-hide-recorder",
+    "Locality": "mxcw-hide-locality",
+    "Time period": "mxcw-hide-time-period"
+};
+
+/**
+ * The classes of the filter panel hiding the filters which the story's paneFilters doesn't show on the pane shown.
+ * @param {Object<String, String[]>} paneFilters - The names of the filters shown on each pane which doesn't show them all, by its key
+ * @param {String} activePaneKey - The key of the pane shown
+ * @return {String} The classes
+ */
+bioreportr.storyPage.hiddenFilterClasses = function (paneFilters, activePaneKey) {
+    const names = fluid.unwrapProxy(paneFilters)?.[activePaneKey];
+    return Object.entries(bioreportr.storyPage.filterHidingClasses)
+        .filter(([name]) => names && !names.includes(name)).map(([, hiding]) => hiding).join(" ");
 };

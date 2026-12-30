@@ -68,19 +68,8 @@ galiano.annotateGeoref = function (taxaRows, pkg) {
 };
 
 /**
- * Find the first and last years of the records.
- * @param {VizPackage} pkg - The data package
- * @return {Object} Members `first` and `last`, Infinity and -Infinity if no record has a year
- */
-galiano.recordPeriod = function (pkg) {
-    const year = {year: "eventDate"};
-    const result = hortis.query(pkg, {from: "obs", measures: {first: {min: year}, last: {max: year}}});
-    return {first: isNaN(result.first) ? Infinity : result.first, last: isNaN(result.last) ? -Infinity : result.last};
-};
-
-/**
  * The period of the extirpation risk analysis, which always runs over the period of the records.
- * @param {Object} period - The period of the records, as returned by `galiano.recordPeriod`
+ * @param {Object} period - The period of the records, as returned by `bioreportr.storyPage.recordPeriod`
  * @return {Object} The analysis's `baselineYear` and `analysisYear`, as for `bioreportr.solowBayesFactor`
  */
 galiano.solowParams = period => ({baselineYear: period.first, analysisYear: period.last});

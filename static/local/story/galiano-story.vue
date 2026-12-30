@@ -1,8 +1,6 @@
 <fluid-import src="../../bioreportr/sfc/bioreportr-storyPage.vue"></fluid-import>
 <!-- The story's data files, as its bioreportr.yaml names them - written by src/js/storyBuild.js -->
 <fluid-import src="../../story/bioreportr-storyData.vue"></fluid-import>
-<!-- The Atlas's filters of records by time period - its filter by locality is a collector filter over another field -->
-<fluid-import src="galiano-timePeriodFilter.vue"></fluid-import>
 <!-- The iNaturalist panels of the Top Contributions pane -->
 <script src="%@imerss/inat-components/dist/standalone.min.js" fluid-client data-fl-scope="global"></script>
 <!-- The atlas's panel, tiles and tooltips, and the panes shared with the other bioReportR stories, each rendering its
@@ -39,8 +37,7 @@ fluid.def("galiano.story", {
     // The regions which may filter the records - a category of protected area, or all the KBAs, is matched through rows
     // of the region index giving each area or KBA the label of its group, see GroupField in scripts/intersectShapes.R
     regionFilterFieldNames: ["BEC", "ProtectedArea", "KBA"],
-    // The period of the records, over which the extirpation risk analysis always runs
-    recordPeriod: "$compute:galiano.recordPeriod({self}.pkg)",
+    // The extirpation risk analysis always runs over the period of the records - see bioreportr.recordFilters
     solowParams: "$compute:galiano.solowParams({self}.recordPeriod)",
     taxonColumns: [
         {key: "scientificName", label: "Taxon name"},
@@ -54,19 +51,6 @@ fluid.def("galiano.story", {
         {key: "reportingStatus", label: "Reporting status"},
         {key: "id", label: "ID"},
         {key: "iNaturalistTaxonName", label: "Link name"}
-    ],
-    // In the order in which a search is most often narrowed, each value with the label shown for it
-    taxaFilterRecords: [
-        {filterName: "Introduction", fieldName: "introduction_status", fieldValues: ["native", "exotic", "unknown"],
-            fieldLabels: ["Native", "Exotic", "Unknown"]},
-        {filterName: "Conservation", fieldName: "provincial_concern", fieldValues: ["concern", "secure"],
-            fieldLabels: ["Of concern", "Secure"]},
-        {filterName: "Provenance", fieldName: "provenance_status", fieldValues: ["voucher", "no_voucher", "unknown"],
-            fieldLabels: ["Vouchered", "Not vouchered", "Unknown"]},
-        {filterName: "Rank", fieldName: "infrataxon_status", fieldValues: ["non-infrataxon", "infrataxon"],
-            fieldLabels: ["Species", "Subspecies or variety"]},
-        {filterName: "Graminoid", fieldName: "graminoid", fieldValues: ["graminoid", "non-graminoid"], valueOf: "hortis.graminoidValue",
-            fieldLabels: ["Graminoid", "Other"]}
     ],
     // The columns of the table of records, ordered to bring forward what helps in finding the plant again and in assessing
     // the record - the rest of each record's fields, e.g. its licence, are in the download of the records
@@ -109,34 +93,10 @@ fluid.def("galiano.story", {
             }
         }
     },
-    // The Atlas's records may also be narrowed by the places named in them and by a span of years, filters placed by the
-    // slots of the same names in the story page's filter panel
     // The species of the Community Science pane, which open on the Atlas, are those of the iNaturalist project of its
     // panels - see paneOverrides below
     // Biodiversity Galiano Island holds every kingdom, so its species are narrowed to the vascular plants
     inatSpeciesQuery: {project_id: 5799, taxon_id: 211194},
-    // The records come from collectors, observers and others alike, so the recorder filter does not call them volunteers
-    collectorFilter: {
-        $component: {
-            placeholder: "Search recorders ..."
-        }
-    },
-    localityFilter: {
-        $component: {
-            $layers: "hortis.collectorFilter",
-            filterName: "Locality",
-            fieldName: "locality",
-            controlId: "fli-galiano-locality",
-            placeholder: "Search localities ...",
-            isActive: "{storyPage}.activePane.visibleFilters"
-        }
-    },
-    timePeriodFilter: {
-        $component: {
-            $layers: "galiano.timePeriodFilter",
-            isActive: "{storyPage}.activePane.visibleFilters"
-        }
-    },
     // Galiano Island's record is sparse until the 1970s and then crowded into a few years, e.g. 107 key moments in 2016
     // alone, so the opening timeline's pass is brisk, and opens on Harvey Janszen's first collections on the island -
     // see bioreportr.traces.pacingDefaults in bioreportr-tracesPane.vue
