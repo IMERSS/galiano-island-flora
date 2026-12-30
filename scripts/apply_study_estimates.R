@@ -21,16 +21,8 @@ estimates_file <- file.path("tabular_data", config$studyEstimates)
 taxa_file <- file.path("tabular_data", config$summary)
 
 estimates <- timedFread(estimates_file)
-taxa <- timedFread(taxa_file)
+taxa <- read_summary(taxa_file)
 lines <- readLines(taxa_file, encoding = "UTF-8")
-
-# Replace the value of one field of a line of the CSV file as written, any quoted field before it being taken whole
-set_field <- function (line, column, value) {
-  pattern <- paste0("^((?:\"(?:[^\"]|\"\")*\"|[^,]*),){", column - 1, "}")
-  prefix <- str_extract(line, pattern)
-  rest <- substr(line, nchar(prefix) + 1, nchar(line))
-  paste0(prefix, sub("^[^,]*", value, rest))
-}
 
 ep_column <- which(names(taxa) == "solow_EP")
 

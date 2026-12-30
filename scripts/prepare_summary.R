@@ -12,6 +12,7 @@
 #   Rscript scripts/assign_conservation_status.R
 #   Rscript scripts/apply_record_annotations.R
 #   Rscript scripts/apply_study_estimates.R
+#   Rscript scripts/assign_accepted_names.R
 #   Rscript scripts/prepare_working_list.R
 #   Rscript scripts/prepare_excluded_taxa.R
 #   Rscript scripts/prepare_curation_history.R

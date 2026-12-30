@@ -12,11 +12,14 @@
 #         ../working_list/                     for the names already described there
 # Output: ../keys/Galiano_Tracheophyta_review_list.xlsx, with the worksheet and, after it, a guide to filling it in
 #
-# Columns for which Galiano has nothing are kept, but blank: those of the comparison with FPNW and with a regional list, Emma's score of
-# confidence, and the annotation of Harvey Janszen's manuscript, which is of Saanich.
+# Emma's score of confidence, whether the BC CDC confirms a name for the region, and whether it is to be reviewed are those of the working
+# list, by the rules of ../../notes/curatorial-rules.md. The names to be reviewed come first.
+# Columns for which Galiano has nothing are kept, but blank: those of the comparison with FPNW, and the annotation of Harvey Janszen's
+# manuscript, which is of Saanich.
 # Run from this script's directory.
 
 source("review_workbook_functions.R")
+source("../../scripts/curatorial_rules.R")
 library(openxlsx)
 
 # The list is about to be written afresh, so first keep whatever has been filled in since the workflow began. Should any of it not be
@@ -65,7 +68,7 @@ describe <- function(name) {
   Janszen <- x$occurrenceRemarks[x$source == "Janszen 2003"]
   as.data.frame(c(list(provenance_status = paste(c("voucher", "no_voucher")[c(specimens > 0, specimens < nrow(x))], collapse = "; "),
     cultivated = sum(x$degreeOfEstablishment == "cultivated"), n_total = nrow(x), n_research_grade = sum(x$grade == "research"), n_preserved_specimen = specimens, n_human_observation = seen, n_unspecified = nrow(x) - specimens - seen,
-    per_needs_id = percent(sum(x$grade == "needs_id"), sum(x$source == "iNaturalist")),
+    per_needs_id = percent(sum(x$source == "iNaturalist" & x$grade != "research"), nrow(x)),
     introduction_status = coalesce(known$introduction_status, ""),
     HJ_comment = paste(unique(na.omit(str_extract(Janszen, "(?<=as listed: ).*$"))), collapse = "; "),
     provincial_conservation_status = status_of(x, "Provincial.Status"), national_conservation_status = status_of(x, "National.Status"),
@@ -102,6 +105,10 @@ listing <- coalesce(str_extract(rows$question, "E-Flora BC lists it.*?as not est
 in.question <- paste0(in.question, ifelse(listing == "", "", paste0(" ", listing, ".")))
 
 described <- bind_rows(lapply(rows$name, describe))
+ranks <- read_bc_ranks(file.path("../../big_data", yaml::read_yaml("../../bioreportr-prep.yaml")$data$conservationRanks))
+described <- described %>% mutate(regionally_confirmed = regionally_confirmed(ranks, rows$name, link_taxon_id),
+  confidence = evidence_score(n_total, n_preserved_specimen, as.numeric(per_needs_id) / 100 * n_total, regionally_confirmed, new = !rows$name %in% summary$Taxon),
+  TO_REVIEW = review_priority(rep(TRUE, nrow(rows)), confidence, listing))
 in.question <- paste0(str_squish(in.question), ifelse(described$cultivated == 0, "", paste0(" ", described$cultivated, " of its ", described$n_total, " records ", ifelse(described$cultivated == 1, "is of a cultivated plant.", "are of cultivated plants."))))
 
 state <- answers[match(rows$decisionID, answers$decisionID), ]
@@ -112,12 +119,13 @@ review <- bind_cols(rows %>% transmute(review_status = case_when(state$answer ==
     reviewed_by = state$reviewer, original_comment = of(notes$note, notes$name, name), link_name = name, annotation_status = "complete"),
   state[flags], described %>% select(-cultivated))
 for (column in setdiff(list.columns, names(review))) review[[column]] <- ""
-review <- review %>% arrange(match(review_status, c("in progress", "remaining", "complete")), taxon_name) %>% select(all_of(list.columns))
+review <- review %>% arrange(match(review_status, c("in progress", "remaining", "complete")), match(TO_REVIEW, c("yes", "maybe")), taxon_name) %>% select(all_of(list.columns))
 review[] <- lapply(review, function(v) if (is.character(v)) na_if(v, "") else v)
 stopifnot(!duplicated(review$link_name))
 
 # Write it as Emma's worksheet is styled by its script: the headers of the columns to fill in yellow, the others grey, the choices of
-# those with a choice, and the colour of each status. TO_REVIEW follows review_status, as it does there
+# those with a choice, and the colour of each status. TO_REVIEW follows review_status, as it does there, being "maybe" for a name still
+# to be reviewed on good evidence
 
 wb <- createWorkbook()
 modifyBaseFont(wb, fontSize = 10, fontName = "Arial")
@@ -125,6 +133,7 @@ list.sheet <- "Galiano_Tracheophyta_List"
 addWorksheet(wb, list.sheet)
 writeData(wb, list.sheet, review)
 last <- nrow(review) + 1
+to.review <- review$TO_REVIEW
 at <- function(column) match(column, list.columns)
 cells <- function(..., fontSize = 10) createStyle(fontName = "Arial", fontSize = fontSize, ...)
 to.fill <- c(flags, "critical_comments", "reviewed_by")
@@ -133,7 +142,7 @@ addStyle(wb, list.sheet, cells(textDecoration = "bold", fgFill = "#E6E6E6", vali
 addStyle(wb, list.sheet, cells(textDecoration = "bold", fgFill = "#FFE599", valign = "center"), 1, at(to.fill))
 addStyle(wb, list.sheet, cells(valign = "top"), 2:last, seq_along(list.columns), gridExpand = TRUE)
 addStyle(wb, list.sheet, cells(valign = "top", wrapText = TRUE), 2:last, at(wrapped), gridExpand = TRUE)
-writeFormula(wb, list.sheet, paste0("IF(A", 2:last, "=\"complete\",\"no\",\"yes\")"), startCol = at("TO_REVIEW"), startRow = 2)
+writeFormula(wb, list.sheet, paste0("IF(A", 2:last, "=\"complete\",\"no\",\"", to.review, "\")"), startCol = at("TO_REVIEW"), startRow = 2)
 for (end in c("first_record_id", "last_record_id")) for (i in which(!is.na(review[[end]]) & review[[sub("id$", "source", end)]] == "iNaturalist")) {
   address <- setNames(paste0("https://www.inaturalist.org/observations/", review[[end]][i]), review[[end]][i])
   class(address) <- "hyperlink"

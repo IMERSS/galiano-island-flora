@@ -40,6 +40,7 @@
 # Run from this script's directory.
 
 source("source_file_functions.R")
+source("../../scripts/curatorial_rules.R")
 
 site.dir <- "../.."
 read_blank <- function(path) { x <- read_text_csv(path); x[] <- lapply(x, blank); x }
@@ -93,17 +94,8 @@ from.acceptances <- checklist %>% transmute(name = Taxon, taxonID = ID, action =
   left_join(accepted.since, by = "name")
 
 # Whether E-Flora BC lists a name as not established in the province, by its own name for it or the one adopted for that. An infrataxon
-# goes with its species
-unmarked <- function(x) str_squish(str_replace_all(str_remove_all(x, "\\b(ssp|subsp|var|f)\\."), " x ", " × "))
-not.established <- read_blank("../keys/BC_non_established_plants.csv")
-listed.as <- function(names) sapply(names, function(name) {
-  n <- unmarked(name)
-  at <- which(unmarked(not.established$Taxon) == n | unmarked(not.established$Name.Adopted) == n)
-  if (length(at) == 0 && str_detect(name, " (ssp|var)\\. ")) at <- which(unmarked(not.established$Taxon) == word(n, 1, 2) | unmarked(not.established$Name.Adopted) == word(n, 1, 2))
-  if (length(at) == 0 || any(not.established$Kept.On.Checklist[at] != "")) return("")
-  as <- not.established$Taxon[at]
-  if (n %in% unmarked(as)) "E-Flora BC lists it as not established in BC" else paste0("E-Flora BC lists it, as ", paste(as, collapse = " and "), ", as not established in BC")
-}, USE.NAMES = FALSE)
+# goes with its species. See ../../scripts/curatorial_rules.R
+listed.as <- function(names) not_established_in_bc("../keys/BC_non_established_plants.csv", names)
 from.acceptances <- from.acceptances %>% mutate(listed = listed.as(name), status = ifelse(listed == "", "", "open"),
   question = ifelse(listed == "", "", paste0(listed, ": keep it on the checklist, or exclude it?"))) %>% select(-listed)
 

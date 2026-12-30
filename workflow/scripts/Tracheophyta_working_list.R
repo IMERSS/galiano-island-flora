@@ -20,6 +20,8 @@
 #   n_total ... last_record_date     its records, each counted under one name only
 #   n_cultivated                     how many of its records are of cultivated plants, e.g. captive ones on iNaturalist
 #   n_set_aside, record_decisions    records which a curator has rejected, counted nowhere else; and every decision on a single record
+#   confidence, regionally_confirmed, to_review   Emma Menchions' score of the evidence for each name, whether the BC CDC lists it for the
+#                                    province, and whether it is still to be reviewed - see ../../notes/curatorial-rules.md
 #   is_doubtful, is_persisting_or_waif, review_status   as the reviewers flag them: complete, or remaining if undecided
 #   decision                         accepted, rejected, not established, held at species, above species or undecided
 #   goes_to                          checklist, excluded, under review - or records only, for a name which is no taxon of its own
@@ -43,6 +45,8 @@
 if (rstudioapi::isAvailable()) setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
 
 suppressMessages({ library(dplyr); library(stringr) })
+source("../../scripts/review_key.R")
+source("../../scripts/curatorial_rules.R")
 
 read_text <- function(path) {
   x <- as.data.frame(readr::read_csv(path, col_types = readr::cols(.default = "c"), show_col_types = FALSE, name_repair = "minimal"))
@@ -112,7 +116,7 @@ records <- records %>%
 
 counted <- records %>% mutate(day = ifelse(set.aside, "", day)) %>% group_by(Taxon) %>% summarise(
   taxon_rank = first_of(taxonRank), record_family = first_of(family), record_ID = first_of(taxonID[scientificName == Taxon]),
-  n_total = sum(!set.aside), n_research_grade = sum(graded & !set.aside), n_specimens = sum(basisOfRecord == "PreservedSpecimen" & !set.aside),
+  n_total = sum(!set.aside), n_research_grade = sum(graded & !set.aside), n_need_id = sum(datasetName == "iNaturalist" & !graded & !set.aside), n_specimens = sum(basisOfRecord == "PreservedSpecimen" & !set.aside),
   n_sources = n_distinct(origin[!set.aside]), n_cultivated = sum(degreeOfEstablishment == "cultivated" & !set.aside), n_set_aside = sum(set.aside),
   first_record_date = { d <- day[day != ""]; if (length(d) > 0) min(d) else "" }, last_record_date = { d <- day[day != ""]; if (length(d) > 0) max(d) else "" },
   all_rejected = all(rejected | set.aside), remarks = listed(str_remove(identificationRemarks[rejected | set.aside], "^.*(taxon key|curator's decision for this (source|record)): (DELETE: )?")),
@@ -166,7 +170,7 @@ working <- data.frame(Taxon = names.all) %>%
   left_join(counted, by = "Taxon") %>% left_join(known.as, by = "Taxon") %>% left_join(notes, by = "Taxon") %>% left_join(on.records, by = "Taxon") %>%
   left_join(decisions %>% select(Taxon = name, action, decisionID, key_reason = reason, decided_by = decidedBy, decided_on = date), by = "Taxon") %>%
   left_join(questions, by = c("Taxon" = "name")) %>%
-  mutate(across(c(n_total, n_research_grade, n_specimens, n_sources, n_cultivated, n_set_aside), ~ coalesce(.x, 0L)), all_rejected = coalesce(all_rejected, FALSE),
+  mutate(across(c(n_total, n_research_grade, n_need_id, n_specimens, n_sources, n_cultivated, n_set_aside), ~ coalesce(.x, 0L)), all_rejected = coalesce(all_rejected, FALSE),
          across(where(is.character), ~ coalesce(.x, "")),
          decision = case_when(
            action == "accept" ~ "accepted",
@@ -194,12 +198,12 @@ working <- working %>% mutate(
   common_name = ifelse(is.na(row), or_earlier(common, "Common.Name"), from_checklist("Common.Name")),
   family = ifelse(is.na(row), or_earlier(record_family, "Family"), from_checklist("Family")),
   introduction_status = ifelse(from_checklist("Origin") %in% c("native", "exotic"), from_checklist("Origin"), ""),
-  confidence = "", is_doubtful = ifelse(decision == "rejected", "yes", ""), is_persisting_or_waif = ifelse(decision == "not established" & action != "planted", "yes", ""),
+  is_doubtful = ifelse(decision == "rejected", "yes", ""), is_persisting_or_waif = ifelse(decision == "not established" & action != "planted", "yes", ""),
   is_planted = ifelse(action == "planted", "yes", ""), review_status = ifelse(decision == "undecided", "remaining", "complete"),
   verbatim_taxon_name = mapply(function(a, b, own) listed(setdiff(c(str_split_1(a, "; "), str_split_1(b, "; ")), own)), reported_as, known_as, Taxon)) %>%
-  select(Taxon, ID, verbatim_taxon_name, common_name, family, introduction_status, confidence, n_total, n_research_grade, n_specimens, n_sources,
-         first_record_date, last_record_date, is_doubtful, is_persisting_or_waif, is_planted, review_status, decision, goes_to, reason,
-         decided_by, decided_on, question, Notes, n_cultivated, n_set_aside, record_decisions) %>%
+  weigh_evidence(read_bc_ranks(file.path("../../big_data", yaml::read_yaml("../../bioreportr-prep.yaml")$data$conservationRanks)), .$n_need_id,
+                 held = with(read_text("../../scripts/taxon_questions.csv"), name[held == "name, origin and status"])) %>%
+  select(all_of(working_list_columns)) %>%
   arrange(match(goes_to, c("checklist", "under review", "excluded", "records only")), Taxon)
 
 # Filter the lists from it
@@ -211,7 +215,7 @@ filtered <- list(
   checklist = bind_rows(checklist %>% filter(!Taxon %in% gone), described) %>% left_join(reports, by = "Taxon") %>%
     relocate(Notes, ID, .after = last_col()) %>% arrange(Taxon),
   excluded_taxa = working %>% filter(goes_to == "excluded"),
-  under_review = working %>% filter(goes_to == "under review") %>% arrange(desc(n_total), Taxon))
+  under_review = working %>% filter(goes_to == "under review") %>% arrange(match(to_review, c("yes", "maybe")), desc(n_total), Taxon))
 
 # Every record is counted once, every name has one row, and no species is listed beside its infrataxa
 

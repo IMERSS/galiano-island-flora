@@ -69,6 +69,12 @@ Core. Every column of the catalogue is a Darwin Core term. The website adds the 
 The summary's `exotic` and `unlisted` are `introduced` and `uncertain` in `establishmentMeans`, and a cultivated plant is told by
 `degreeOfEstablishment`.
 
+## The order of review
+
+The rules by which names, origins and conservation statuses are settled are the same in every project: see `notes/curatorial-rules.md`. The evidence for
+each name is scored by Emma Menchions' steps, which are among them: the working list and the review list give the score as `confidence`, whether the
+BC Conservation Data Centre lists the plant as `regionally_confirmed`, and what to look at first as `to_review`.
+
 ## First and last reports
 
 A taxon's reporting status and its first and last reports are never kept by hand. Every run finds them afresh from the records which
