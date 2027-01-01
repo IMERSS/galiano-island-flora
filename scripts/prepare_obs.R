@@ -3,14 +3,17 @@ library(stringr)
 library(sf)
 
 source("scripts/utils.R")
+source("scripts/project.R")
+source("scripts/source_files.R")
 
 # Reduce columns in obs data for visualisation
 
-rawObs <- timedFread("big_data/Galiano_Tracheophyta_catalogue_2025-12-30.csv")
+rawObs <- timedFread(file.path("big_data", config$ultimateCatalogue))
 
 # Every position is the true one, except of the few observations for which iNaturalist gives none but that which it has
-# moved, which are left unmapped
-moved <- coalesce(rawObs$georeferenceRemarks, "") == "position obscured by iNaturalist"
+# moved, and the plants of a survey which gives none, whose records were all put at one point of its site. These are left
+# unmapped
+moved <- str_detect(coalesce(rawObs$georeferenceRemarks, ""), "^(position obscured by iNaturalist|site-level georeference)")
 filtered <- rawObs %>% select(-georeferenceRemarks)
 filtered$decimalLatitude[moved] <- NA
 filtered$decimalLongitude[moved] <- NA
@@ -46,21 +49,24 @@ timedWrite(filtered[offshore, ] %>% select(scientificName, eventDate, recordedBy
 filtered$decimalLatitude[offshore] <- NA
 filtered$decimalLongitude[offshore] <- NA
 
-rawAssigned <- timedFread("tabular_data/Galiano_Tracheophyta_summary_2026-04-04-assigned.csv")
+rawAssigned <- timedFread(file.path("tabular_data", config$summaryAssigned))
 
 # The species held in the tree of taxa above their infrataxa, whose records are shown though they aren't on the checklist -
 # see scripts/prepare_provisional_taxa.R
-heldSpecies <- timedFread("tabular_data/Galiano_Tracheophyta_summary_2026-04-04-assigned-taxa.csv") %>%
+heldSpecies <- timedFread(file.path("tabular_data", config$summaryAssignedTaxa)) %>%
   filter(rank == "species", !id %in% rawAssigned$iNaturalistTaxonId) %>%
   transmute(scientificName = iNaturalistTaxonName, iNaturalistTaxonId = id)
 
-assigned <- bind_rows(rawAssigned %>% select(c(scientificName, iNaturalistTaxonId)), heldSpecies)
+assigned <- bind_rows(rawAssigned %>% select(c(scientificName, iNaturalistTaxonId)), heldSpecies) %>%
+  mutate(iNaturalistTaxonId = as.character(iNaturalistTaxonId), checklist = "listed")
+# The taxa kept off the checklist, whose records are shown only once the Checklist status filter chooses them
+assigned <- bind_rows(assigned, set_aside_taxa() %>% filter(!scientificName %in% assigned$scientificName))
 
 withId <- merge(filtered, assigned, by = "scientificName")
 
 withId <- withId %>% filter(!is.na(iNaturalistTaxonId) & iNaturalistTaxonId != 0)
 
-timedWrite(withId, "tabular_data/Galiano_Tracheophyta_catalogue_2025-12-30-selected-orig.csv")
+timedWrite(withId, file.path("tabular_data", config$catalogue))
 
 
 

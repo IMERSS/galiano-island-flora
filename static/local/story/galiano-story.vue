@@ -1,8 +1,6 @@
 <fluid-import src="../../bioreportr/sfc/bioreportr-storyPage.vue"></fluid-import>
 <!-- The story's data files, as its bioreportr.yaml names them - written by src/js/storyBuild.js -->
 <fluid-import src="../../story/bioreportr-storyData.vue"></fluid-import>
-<!-- The iNaturalist panels of the Top Contributions pane -->
-<script src="%@imerss/inat-components/dist/standalone.min.js" fluid-client data-fl-scope="global"></script>
 <!-- The atlas's panel, tiles and tooltips, and the panes shared with the other bioReportR stories, each rendering its
      section from its own template - see paneComponent in the front matter of content/story/Traces.Rmd, LostPlants.Rmd
      and Protected.Rmd -->
@@ -12,9 +10,6 @@
 <fluid-import src="../../bioreportr/sfc/bioreportr-storyPageProtectedAreas.vue"></fluid-import>
 <!-- The pane in memory of Harvey Janszen, which frames the areas of his checklists - see content/story/Remembering.Rmd -->
 <fluid-import src="../../bioreportr/sfc/bioreportr-storyPageRemembering.vue"></fluid-import>
-<!-- The rest particular to this story, which builds on the story page's own summaries in story.js -->
-<script src="../../bioreportr/js/story.js"></script>
-<script src="../js/galiano.js"></script>
 <script>
 "use strict";
 
@@ -24,108 +19,29 @@
 
 fluid.registerNamespace("galiano");
 
-// The proportion of the maximum count shown by each cell of the map's grid is scaled by a Weibull distribution, so
-// that the few cells with very many observations do not wash out the rest - see the legend
-galiano.weibullCount = (x, maxCount) => maxCount < 200 ? x : 1 - Math.exp(-Math.pow(x / 0.012, 0.5));
-
-galiano.inverseWeibullCount = (x, maxCount) => maxCount < 200 ? x : 0.012 * Math.pow(-Math.log(1 - x), 1 / 0.5);
-
 fluid.def("galiano.story", {
     $layers: ["bioreportr.storyPage", "bioreportr.storyData", "bioreportr.atlasPanel", "bioreportr.storyPageTraces", "bioreportr.storyPageLostPlants",
         "bioreportr.storyPageProtectedAreas", "bioreportr.storyPageRemembering"],
-    gridResolution: 1000,
-    // The regions which may filter the records - a category of protected area, or all the KBAs, is matched through rows
-    // of the region index giving each area or KBA the label of its group, see GroupField in scripts/intersectShapes.R
-    regionFilterFieldNames: ["BEC", "ProtectedArea", "KBA"],
-    // The extirpation risk analysis always runs over the period of the records - see bioreportr.recordFilters
-    solowParams: "$compute:galiano.solowParams({self}.recordPeriod)",
-    taxonColumns: [
-        {key: "scientificName", label: "Taxon name"},
-        {key: "solow_EP", label: "EP"},
-        {key: "n_obs", label: "obs"},
-        {key: "n_unmapped", label: "No coords", formatter: "galiano.formatUnmapped"},
-        {key: "taxon_rank", label: "Rank"},
-        {key: "introduction_status", label: "Introduction"},
-        {key: "provenance_status", label: "Has Voucher"},
-        {key: "commonName", label: "Common Name"},
-        {key: "reportingStatus", label: "Reporting status"},
-        {key: "id", label: "ID"},
-        {key: "iNaturalistTaxonName", label: "Link name"}
-    ],
-    // The columns of the table of records, ordered to bring forward what helps in finding the plant again and in assessing
-    // the record - the rest of each record's fields, e.g. its licence, are in the download of the records
-    // Each is the Darwin Core term for it, as in the workflow's records and in the download
-    recordColumns: [
-        {key: "eventDate", label: "Date", formatter: "galiano.formatDate"},
-        {key: "scientificName", label: "Taxon"},
-        // Where to look: the place named, its position and how far from it the plant may be, and the elevation
-        {key: "locality", label: "Locality"},
-        {key: "decimalLatitude", label: "Latitude"},
-        {key: "decimalLongitude", label: "Longitude"},
-        {key: "coordinateUncertaintyInMeters", label: "Uncertainty (m)"},
-        {key: "verbatimElevation", label: "Elevation"},
-        // Who found it, and the evidence for it - a specimen, an observation or a list - by which it may be checked
-        {key: "recordedBy", label: "Recorder"},
-        {key: "basisOfRecord", label: "Record type"},
-        {key: "datasetName", label: "Source"},
-        {key: "institutionCode", label: "Institution"},
-        {key: "catalogNumber", label: "Catalogue no."},
-        // Whether it was planted or escaped, by which a find may be weighed
-        {key: "establishmentMeans", label: "Establishment"},
-        {key: "degreeOfEstablishment", label: "Cultivated"},
-        {key: "occurrenceID", label: "Occurrence ID"}
-    ],
-    // The records of the taxon chosen for the extirpation risk analysis, without the column of its name
-    solowRecordsTable: {
-        $component: {
-            columns: "$compute:bioreportr.withoutColumn({storyPage}.recordColumns, scientificName)"
-        }
-    },
-    // The taxa of the summary with their counts of records with and without coordinates
-    summaryTaxa: "$compute:bioreportr.summaryTaxaRows({self}.taxa.allRows)",
-    annotatedTaxa: "$compute:galiano.annotateGeoref({self}.summaryTaxa, {self}.pkg)",
-    solowTaxa: {
-        $component: {
-            taxaFilters: {
-                $component: {
-                    allInput: "{storyPage}.annotatedTaxa"
-                }
-            }
-        }
-    },
     // The species of the Community Science pane, which open on the Atlas, are those of the iNaturalist project of its
     // panels - see paneOverrides below
     // Biodiversity Galiano Island holds every kingdom, so its species are narrowed to the vascular plants
     inatSpeciesQuery: {project_id: 5799, taxon_id: 211194},
     // Galiano Island's record is sparse until the 1970s and then crowded into a few years, e.g. 107 key moments in 2016
-    // alone, so the opening timeline's pass is brisk, and opens on Harvey Janszen's first collections on the island -
-    // see bioreportr.traces.pacingDefaults in bioreportr-tracesPane.vue
+    // alone, so the opening timeline's pass is brisk. It opens on a random year, as on the other sites - see
+    // bioreportr.traces.pacingDefaults in bioreportr-tracesPane.vue
     traces: {
         $component: {
             pacing: {
-                targetMs: 160000,
-                startYear: 1973
+                targetMs: 160000
             }
         }
     },
-    // Populations are aggregated at 1000 m by default, the third of the radius slider's snap values
-    solowRadius: {
-        $component: {
-            defaultIndex: 2,
-            selectedIndex: 2
-        }
-    },
-    // The sources of that history, by the column of the file holding each, oldest first - for Galiano Island, only the
+    // The sources of the history of the curatorial notes on each taxon, by the column of the file holding each, oldest first - for Galiano Island, only the
     // notes of the Biodiversity Galiano review of the checklist, credited for now to Andrew Simon, who curates it, until
     // the author of each note can be told apart
     curationHistorySources: [
         {field: "notes", source: "Andrew Simon", label: "Review notes"}
     ],
-    // The extirpation risk pane opens on whichever species is at the top of its list, with the map fitted to its records
-    solowShown: "$compute:bioreportr.storyPage.isActive({self}.activePaneKey, Solow)",
-    selectTopSpecies: "$effect:galiano.selectTopSpecies({self}, {self}.solowShown, {self}.loaded, {self}.solowTaxa.taxaTable.displayRows)",
-    // true once the extirpation risk pane has been opened on its top species - see galiano.selectTopSpecies
-    topSpeciesSelected: {$transient: false},
     // The Download list panel names the story's whole area so, and its files so - see bioreportr-list.vue
     list: {
         $component: {
@@ -136,7 +52,9 @@ fluid.def("galiano.story", {
     },
     paneOverrides: {
         Traces: {
-            visibleMap: true
+            visibleMap: true,
+            // The timeline plays over dimmed satellite imagery - every other pane shares one pale base map
+            satellite: true
         },
         Remembering: {
             visibleMap: true,
@@ -168,18 +86,6 @@ fluid.def("galiano.story", {
                     desc: "Statistics of the vascular plant observations of Biodiversity Galiano"
                 }]
             }]
-        }
-    },
-    map: {
-        $component: {
-            $layers: ["hortis.libreMap.withTiles", "hortis.libreMap.esriTiles"],
-            countTransform: "galiano.weibullCount",
-            // A selected record hides the grid only while few enough records are in view - see galiano.showMarkers
-            showMarkers: "$compute:galiano.showMarkers({self}.gridVisible, {self}.viewportObs.inView, {self}.markerThreshold, {self}.selectedRecord)",
-            inverseCountTransform: "galiano.inverseWeibullCount",
-            // The grid counts records of every type of evidence, not only observations
-            legendMarkup: `$compute:galiano.obsGridLegendMarkup({self}.obsQuantiser.grid, {self}.fillStops, {self}.legendStops,
-                {self}.maxObsCountOverride, {self}.inverseCountTransform, {self}.obsQuantiser.longResolution, {self}.obsQuantiser.baseLatitude)`
         }
     }
 });

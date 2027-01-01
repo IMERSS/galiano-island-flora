@@ -13,6 +13,30 @@ project <- list(
   obsFile = file.path("tabular_data", config$catalogue),
   # The index of the shapes the records are intersected with - see spatial_data/vectors
   shapeIndexFile = file.path("tabular_data", config$shapeIndex),
+  # The iNaturalist projects whose observations scripts/fetch_inaturalist.R fetches: Biodiversity Galiano Island, and the Biodiversity
+  # Galiano Collection Project, which has every observation within the place Galiano Island, BC, CA - the island and those beside it, e.g.
+  # Parker and Gossip - which is not casual. taxon is the iNaturalist id of the vascular plants, and file the name of the download in big_data
+  inaturalist = list(queries = list(list(project_id = 5799), list(project_id = 147834, not_in_project = 5799)), taxon = 211194, file = "Galiano_Union_Catalogue"),
+  # The records which scripts/fetch_gbif.R fetches from GBIF: those within the project's boundary, drawn by Chu in 2021, which takes in
+  # Parker and Gossip and the other islands beside Galiano, unlike Galiano.geojson, the shore of the island itself, and those naming the
+  # place. taxon is GBIF's key of the vascular plants, and file the name of the download in big_data
+  gbif = list(boundary = "spatial_data/vectors/Galiano_project_boundary.geojson", place = "Galiano", country = "CA", taxon = 7707728,
+    file = "Galiano_GBIF_Tracheophyta",
+    # Labels of places outside it, whose specimens have a position within it by mistake. Campbell Bay is on Mayne Island
+    elsewhere = "^Vancouver Island|^Mayne Island|Mayne Island West side|[Ll]ake Cowichan|Ladner|Campbell Bay"),
+  # The workflow assigns the reporting statuses, by Harvey Janszen's checklist as well as the dated records - see scripts/assign_reporting_status.R
+  workflowStatuses = TRUE,
+  # What scripts/update_records.R runs to bring the site up to date, after workflow/run_workflow.R: the steps which prepare its data, in order,
+  # and the panes whose text or maps follow it
+  update = list(
+    steps = c(
+      "scripts/prepare_sources.R", "scripts/prepare_working_list.R",
+      "scripts/prepare_excluded_taxa.R", "scripts/prepare_set_aside_taxa.R", "scripts/prepare_excluded_taxa.R",
+      "scripts/prepare_summary_final.R", "scripts/prepare_obs.R", "scripts/prepare_set_aside.R",
+      "scripts/intersectShapes.R", "scripts/assign_conservation_status.R", "scripts/apply_record_annotations.R",
+      "scripts/apply_study_estimates.R", "scripts/assign_accepted_names.R", "scripts/assign_conservation_status.R",
+      "scripts/prepare_excluded_taxa.R", "scripts/prepare_curation_history.R", "scripts/write_penultimate_list.R"),
+    panes = c("Traces", "Status", "LostPlants", "Solow", "TopContributions", "Protected")),
   # The summary of the catalogue's taxa
   summaryFile = file.path("tabular_data", config$summary),
   # The settings of the curation history, read by scripts/prepare_curation_history.R from the Biodiversity Galiano summary,
@@ -22,7 +46,25 @@ project <- list(
   # The columns of the checklist naming each taxon and giving its provincial and national statuses, read by
   # scripts/assign_conservation_status.R for any taxon which the BC CDC's rankings don't rank
   conservation = list(name = "Taxon", provincial = "Provincial.Status", national = "National.Status"),
+  # What workflow/run_workflow.R runs for this project beside the steps which every project has: its checklist, with the first and last reports of each taxon
+  workflow = list(lists = list("workflow/scripts/write_checklist.R")),
+  # The pooling of the workflow's records, by scripts/consolidate_records.R: the name of its files, the files of its taxon key, in workflow/keys,
+  # and the latitudes and longitudes to which a decision may move a record
+  # Notes on the sources
+  # - BC CDC: request fresh data, and ask for the EO ID for use as unique ID: the present numbers follow the order of the rows
+  # - Erickson 2022, DL21 & DL22: not included. Its table is a query of BC CDC element occurrences, not survey detections. Its vascular rows are
+  #   ecological communities, a non-detection (Plagiobothrys tenellus, 'not seen since 1980'), or occurrences among the BC CDC 2019 records
+  # - Lomer: the specimens will be deposited at UBC, and should be checked for duplicates against UBC records in the future
+  # - GCA DL63 vegetation inventory: not yet added
+  # - Galiano BioBlitz of 27 May 2017: from the lists its participants submitted, joined by digitize_BioBlitz_2017.R. What they also put on
+  #   iNaturalist, or collected for UBC, is in the files of those sources too
+  consolidation = list(
+    name = "Galiano_Island",
+    taxonKeys = "vascular_plant_taxon_key_2024.csv",
+    position = "^4[89](\\.\\d+)?, ?-12[34](\\.\\d+)?$"),
   curation = list(
+    # The region as the review list names it
+    region = "Galiano Island",
     nameColumn = "Taxon",
     idColumn = "ID",
     history = list(notes = "Notes"),
@@ -38,7 +80,9 @@ project <- list(
     automatic = c(),
     # The flags of the working list by which the curators exclude a taxon, each with the label shown for it - those of
     # the Saanich Peninsula, onto which scripts/prepare_working_list.R maps the Biodiversity Galiano decisions
-    flags = c(is_doubtful = "doubtful", is_persisting_or_waif = "persisting or waif", is_planted = "planted")
+    flags = c(is_doubtful = "doubtful", is_persisting_or_waif = "persisting or waif", is_planted = "planted"),
+    # Of the names set aside, the gallery shows those which scripts/prepare_working_list.R chooses
+    choosesSetAside = TRUE
   ),
   # The settings of the map of Harvey Janszen's checklists in the pane in memory of him, read by
   # scripts/Janszen_checklists_mapbox.R: the area picked out as the project's own - Galiano Island, which lies within
@@ -47,6 +91,8 @@ project <- list(
     highlight = "Galiano",
     extraAreas = data.frame(folder = "Galiano", name = "Galiano Island", path = "spatial_data/vectors/Galiano.geojson")
   ),
+  # Where the Atlas opens, a little nearer the island than the Protected Areas pane
+  atlas = list(view = list(lon = -123.45, lat = 48.936, zoom = 10.3)),
   # The settings of the Protected Areas pane's map and summaries, read by scripts/Protected_map_mapbox.R
   protected = list(
     # The categories of protected area, in order of precedence, coloured from the site's own: its blue, sand and
@@ -66,38 +112,19 @@ project <- list(
     # The island's shore, framing the study area
     boundary = function () sf::st_read("spatial_data/vectors/Galiano.geojson", quiet = TRUE),
     view = list(lon = -123.42, lat = 48.925, zoom = 10.4),
-    # The wording of the summaries - see default.text in scripts/Protected_map_mapbox.R for the figures each is given
+    # The wording of the summaries, where it is not the default - see default.text in scripts/Protected_map_mapbox.R
     text = list(
       overview = function (v) str_glue("Based on our current knowledge, {v$stats$protected.percent} percent of the ",
         "{v$stats$species} native vascular plant species known to the island have been reported within its ",
         "protected and conserved areas, from provincial parks and its ecological reserve to the lands held by the Galiano ",
         "Conservancy Association, the Islands Trust Conservancy, the Galiano Club and other conservancies. The other ",
         "{v$stats$unprotected} have so far been recorded only outside them."),
-      category = function (v) str_glue("{v$plural(v$category)} {ifelse(v$n == 1, 'holds', 'hold')} {v$percent(length(v$ids))} percent ",
-        "of the native plant diversity known to the island: {length(v$ids)} of its {v$stats$species} native ",
-        "vascular plant species have been reported within {ifelse(v$n == 1, 'it', 'them')}."),
-      # Its rank among the areas of its category, e.g. ", the 3rd richest of its 16 regional parks"
-      standing = function (v) `if`(v$peers > 1, str_glue(", the {`if`(v$rank == 1, '', paste0(v$ordinal(v$rank), ' '))}richest of its ",
-        "{v$peers} {tolower(v$plural(v$category))}"), ""),
-      area = function (v) `if`(length(v$ids) == 0, str_glue("No native species have yet been reported within {v$name}."),
-        str_glue("{length(v$ids)} native species, {v$percent(length(v$ids))} percent of the native plant diversity known to ",
-          "the island, have been reported within {v$name}{v$standing}.")),
-      unprotected = function (v) str_glue("{v$stats$unprotected} native species, {v$percent(v$stats$unprotected)} percent of ",
-        "the native plant diversity known to the island, have so far been reported only outside its protected and ",
-        "conserved areas. The map's grid shows where their records lie - the places where protection does not yet reach ",
-        "this part of the flora, or where it has yet to be looked for within the protected areas."),
       # Shown only once the island has a published KBA - see has.kbas in scripts/Protected_map_mapbox.R
       kbas = function (v) str_glue("Key Biodiversity Areas mark the places that matter most for the persistence of species and ",
         "ecosystems. The island holds {v$published} published Key Biodiversity Areas, and {v$proposed} more are proposed. ",
         "Together the published KBAs hold {v$percent(v$stats$kba)} percent of the native plant diversity known to the ",
         "island: {v$stats$kba} of its {v$stats$species} native vascular plant species have been ",
-        "reported within them."),
-      kba = function (v) `if`(length(v$ids) == 0, str_glue("No native species have yet been reported within {v$name}."),
-        str_glue("{length(v$ids)} native species, {v$percent(length(v$ids))} percent of the native plant diversity known to ",
-          "the island, have been reported within {v$name}.")),
-      records = "records of native species",
-      unique = "species reported in no other category",
-      unprotectedKba = "reported within a Key Biodiversity Area"
+        "reported within them.")
     )
   )
 )

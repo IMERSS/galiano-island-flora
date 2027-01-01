@@ -17,5 +17,34 @@ data:
   # The BC Conservation Data Centre's table of rankings, assigned to the iNaturalist taxonomy, a file of big_data (not
   # checked in), from adfsimon-bioinfo/Howe_Sound/2026_synthesis/rankings, read by scripts/assign_conservation_status.R
   conservationRanks: bc-cdc_full_2026-04-10-assigned.csv
-  # The image of each taxon from iNaturalist, its default photo, fetched and kept by scripts/prepare_provisional_taxa.R
+  # The image of each taxon from iNaturalist, its default photo, and the common name of each higher one, fetched and kept by scripts/prepare_provisional_taxa.R
   taxonImages: Galiano_Tracheophyta_taxon-images.csv
+  # The penultimate working list: every taxon on the checklist, excluded or under review, up to date and in the columns of the
+  # reviewers' Google Sheet, to bring that up to date by hand. Written by scripts/write_penultimate_list.R, and not checked in
+  penultimateList: workflow/working_list/Galiano_Tracheophyta_penultimate_list.csv
+  # Every name reported with the decision on it, and its records, both written by workflow/run_workflow.R, from which that is written
+  commonWorkingList: workflow/working_list/Galiano_Tracheophyta_working_list.csv
+  reviewRecords:
+    - workflow/synthesized/Galiano_Island_vascular_plant_records_consolidated.csv
+    - workflow/synthesized/Galiano_Island_vascular_plant_records_not_on_summary.csv
+  # The review list, the workbook which reviewers fill in, and the answers collected from it, written by scripts/write_review_list.R
+  # and scripts/collect_review_answers.R, and given as paths from the project's root. Neither is checked in
+  reviewList: workflow/keys/Galiano_Tracheophyta_review_list.xlsx
+  reviewAnswers: workflow/keys/review_sheet_answered.csv
+  # Every name and iNaturalist id which each taxon of the checklist has had, each with the date since which it is known. Written by
+  # scripts/assign_accepted_names.R, which only ever adds to it: never delete it, since it outlives the files prepared afresh
+  nameHistory: Galiano_Tracheophyta_name-history.csv
+  # The whole catalogue, in big_data, from which scripts/prepare_obs.R takes the records and fields which the site shows
+  ultimateCatalogue: Galiano_Tracheophyta_catalogue_2025-12-30.csv
+  # The checklist as assignBNames.js takes it, and what it writes: the checklist with the iNaturalist taxon of each name, those taxa and
+  # their parents, and any two names which it gave one taxon
+  summaryOrig: Galiano_Tracheophyta_summary_2026-04-04-orig.csv
+  summaryAssigned: Galiano_Tracheophyta_summary_2026-04-04-assigned.csv
+  summaryAssignedTaxa: Galiano_Tracheophyta_summary_2026-04-04-assigned-taxa.csv
+  summaryAssignedDupes: Galiano_Tracheophyta_summary_2026-04-04-assigned-dupes.csv
+  # The taxa kept off the checklist, excluded or under review, prepared by scripts/prepare_set_aside_taxa.R, which assigns them to the iNaturalist
+  # taxonomy as assignBNames.js assigns the summary's: each with its iNaturalist id, and every taxon of the assignment with its parent. Read by
+  # scripts/prepare_obs.R, which brings in their records, and scripts/prepare_set_aside.R
+  setAsideOrig: Galiano_Tracheophyta_set-aside-taxa_2026-04-04-orig.csv
+  setAsideAssigned: Galiano_Tracheophyta_set-aside-taxa_2026-04-04-assigned.csv
+  setAsideAssignedTaxa: Galiano_Tracheophyta_set-aside-taxa_2026-04-04-assigned-taxa.csv

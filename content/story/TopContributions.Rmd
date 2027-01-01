@@ -8,8 +8,9 @@ knit: (function(input, ...) { source(here::here("R/knit_render.R"), local = TRUE
 ```{r, echo=FALSE, message=FALSE, warning=FALSE}
 options(error = rlang::entrace, rlang_backtrace_on_error = "full")
 library(tidyverse)
-plants <- read.csv("tabular_data/Galiano_Tracheophyta_catalogue_2025-12-30-selected-labels.csv")
-plant.summary <- read.csv("tabular_data/Galiano_Tracheophyta_summary_2026-04-04-prepared-taxa.csv", fileEncoding = "UTF-8") %>%
+data <- yaml::read_yaml("bioreportr.yaml")$data
+plants <- read.csv(file.path("tabular_data", data$labels))
+plant.summary <- read.csv(file.path("tabular_data", data$summary), fileEncoding = "UTF-8") %>%
   filter(inSummary == 1)
 new <- plant.summary %>% filter(str_detect(reportingStatus, "new"))
 confirmed <- plant.summary %>% filter(reportingStatus == 'confirmed')
@@ -23,7 +24,7 @@ inat.percent <- round(mean(plant.summary$id %in% inat.taxa) * 100)
 ## Community contributions to our knowledge of the island's plant diversity
 
 Through the combined efforts of `r length(unique(plants$recordedBy))` individuals, the Galiano naturalist
-community has now documented a total of `r nrow(plant.summary)` vascular plant species. Since 2004, `r round((nrow(confirmed)/(nrow(confirmed)+nrow(reported))*100), digits = 0)` percent
+community has now documented a total of `r nrow(plant.summary)` vascular plant species. Since 2000, `r round((nrow(confirmed)/(nrow(confirmed)+nrow(reported))*100), digits = 0)` percent
 of the historically reported plant diversity has been confirmed and `r nrow(new)` new species reports added to the
 list.
 

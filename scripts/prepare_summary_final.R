@@ -3,10 +3,17 @@ library(stringr)
 library(sf)
 
 source("scripts/utils.R")
+source("scripts/project.R")
 
-assignedTaxa <-    timedFread("tabular_data/Galiano_Tracheophyta_summary_2026-04-04-assigned-taxa.csv")
-assignedSummary <- timedFread("tabular_data/Galiano_Tracheophyta_summary_2026-04-04-assigned.csv")
+assignedTaxa <-    timedFread(file.path("tabular_data", config$summaryAssignedTaxa))
+assignedSummary <- timedFread(file.path("tabular_data", config$summaryAssigned))
 assignedSummary$inSummary = 1
+
+# Each taxon's reporting status, EP and vouchers are those of prepare_sources.R, which writes the -orig summary - taken from there, so that
+# a change to them needs no fresh assignment of names
+origSummary <- timedFread(file.path("tabular_data", config$summaryOrig))
+from_orig <- match(assignedSummary$scientificName, origSummary$scientificName)
+for (column in c("reportingStatus", "solow_EP", "provenance_status")) assignedSummary[[column]] <- origSummary[[column]][from_orig]
 
 assignedSummaryDupes <- assignedSummary %>%
   group_by(iNaturalistTaxonId) %>%
@@ -15,7 +22,7 @@ assignedSummaryDupes <- assignedSummary %>%
 if (nrow(assignedSummaryDupes > 0)) {
   cat("Warning, there were ", nrow(assignedSummaryDupes), "duplicate entries found in the summary")
   assignedSummaryDupes$scientificName
-  timedWrite(assignedSummaryDupes, "tabular_data/Galiano_Tracheophyta_summary_2026-04-04-assigned-dupes.csv")
+  timedWrite(assignedSummaryDupes, file.path("tabular_data", config$summaryAssignedDupes))
   
   toRemove <- assignedSummaryDupes %>%
     filter(link_taxon_id == "")
@@ -37,4 +44,4 @@ merged$provenance_status <- ifelse(
   "unknown"
 )
 
-timedWrite(merged, "tabular_data/Galiano_Tracheophyta_summary_2026-04-04-prepared-taxa.csv")
+timedWrite(merged, file.path("tabular_data", config$summary))

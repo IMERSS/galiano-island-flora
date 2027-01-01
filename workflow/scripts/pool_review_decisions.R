@@ -1,58 +1,41 @@
-# Pool the curators' decisions and notes on the island's vascular plants, kept in a file for each step of the workflow, into
-# one common review key with one row for each decision or note. None of the files it is made from is changed. The working list,
-# Tracheophyta_working_list.R, takes every decision from this key.
+# Gather the decisions and notes on the island's vascular plants, kept in Galiano's own keys, into its common review key, one row for each - see
+# scripts/review_key.R for its columns. None of the files it is made from is changed: change a decision in the file which keptIn names. The
+# working list takes every decision from this key.
 #
-# Input:  ../keys/vascular_plant_taxon_key_2024.csv      synonyms and rejected names, for every source
-#         ../keys/source_name_decisions.csv              what one source meant by a name
-#         ../keys/taxon_key_to_decide_2026-12-24.csv     rows of the taxon key still in question
-#         ../keys/Galiano_Tracheophyta_taxon_rule_log.csv   the rules of the review cycles
-#         ../summaries/Tracheophyta_summary.csv                    the taxa accepted, and their Notes; those in archive/ give the dates
-#         ../keys/record_decisions_applied.csv           decisions on single records, as the consolidation applied them: they are
-#                                                        made in ../keys/record_decisions.csv
-#         ../../static/curation/taxa.csv, observations.csv   the community's notes, from the website
-#         ../synthesized/Galiano_Island_vascular_plant_records_not_on_summary.csv   for the names reported but not yet decided
-#         ../keys/names_to_review.csv                    what iNaturalist makes of those names
-#         ../keys/BC_non_established_plants.csv          E-Flora BC's list of plants not established in the province: any of them on the
-#                                                        checklist is a candidate for removal, so is asked of, but stays until a
-#                                                        curator decides. One to keep has the reason in Kept.On.Checklist
-#         ../keys/review_sheet_answered.csv              the reviewers' answers, collected from the review list, once there are any
-# Output: ../keys/common_review_key.csv            every decision and note
-#         ../keys/review_sheet.csv                 the open questions on names, from which write_review_workbook.R makes the list
-#                                                  which the reviewers fill in
+# Input, all of this project alone but for the last:
+#   workflow/keys/vascular_plant_taxon_key_2024.csv      synonyms and rejected names, for every source
+#   workflow/keys/source_name_decisions.csv              what one source meant by a name
+#   workflow/keys/taxon_key_to_decide_2026-12-24.csv     rows of the taxon key still in question
+#   workflow/keys/Galiano_Tracheophyta_taxon_rule_log.csv   the rules of the review cycles
+#   workflow/summaries/Tracheophyta_summary.csv          the taxa accepted, and their Notes; those in archive/ give the dates
+#   workflow/keys/record_decisions_applied.csv           the decisions on single records of workflow/keys/record_decisions.csv, as applied
+#   static/curation                                      the community's notes, from the website
+#   workflow/synthesized                                 the records not on the checklist, for the names reported but not yet decided
+#   workflow/keys/names_to_review.csv                    what iNaturalist makes of those names
+#   workflow/keys/BC_non_established_plants.csv          E-Flora BC's list of plants not established in the province: any on the checklist is a
+#                                                        question, but stays until a curator decides. One to keep has the reason in Kept.On.Checklist
+#   workflow/keys/review_sheet_answered.csv              the reviewers' answers, collected from the review list, once there are any. Each stands
+#                                                        in place of any decision above on its name
+#   scripts/taxon_names.csv, taxon_id_corrections.csv    the decisions on names which every project follows
+# Output: workflow/keys/common_review_key.csv
 #
-# The review is of names alone. A question on a single record is open in the key, but is never put in the review sheet: it is closed
-# by any decision on that record in ../keys/record_decisions.csv, a note included.
-#
-# Columns of the key:
-#   name, taxonID     what it is about; source or recordID, if it holds for one source or one record alone
-#   action            what is done: accept, rename, reject, not established, planted, hold at genus, hold at species - undecided, for a
-#                     name reported at species or below on which there is no decision yet - or note, if nothing is done
-#                     On a single record: rename, reject, planted, not planted, move, redate, questionable or note
-#   newName           the name given by a rename - or to a single record, its new position or date
-#   reason            the curator's own words, unchanged - the reason for the action, or the note itself
-#   topic, goesTo     what a note is about, suggested from its words, and so the step of the workflow it bears on
-#   decidedBy, date   as signed. A checklist note has the date of the first summary which holds it
-#   step              where it was made: consolidation, review, checklist, record, website or review sheet
-#   status            standing, open (question says why), superseded, or
-#                     against rule: it gives an infrataxon to a name reported only to species, where the checklist has more than one
-# A reviewer's answer is one of these actions, or: keep, for the decision as it stands; or in progress, which leaves the question open.
-# A note from the website is always open: it is for a curator to act on, and changes nothing itself.
-# Run from this script's directory.
+# A question on a single record is open in the key, but never in the review list, which is of names alone: it is closed by any decision on that record
+# in workflow/keys/record_decisions.csv, a note included.
+# Run from the project's root, by workflow/run_workflow.R
 
-source("source_file_functions.R")
-source("../../scripts/curatorial_rules.R")
+suppressMessages({ library(dplyr); library(stringr) })
+source("scripts/review_list.R")
+source("scripts/curatorial_rules.R")
 
-site.dir <- "../.."
-read_blank <- function(path) { x <- read_text_csv(path); x[] <- lapply(x, blank); x }
-read_if <- function(path) if (file.exists(path)) read_blank(path) else data.frame()
+read_blank <- function(path) { x <- read_text(path); x[] <- lapply(x, function(v) str_squish(blank_text(v))); x }
 binomial <- function(x) str_detect(x, "^\\S+ [a-zë-]+$")
 
-key <- read_blank("../keys/vascular_plant_taxon_key_2024.csv")
-by.source <- read_blank("../keys/source_name_decisions.csv")
-to.decide <- read_blank("../keys/taxon_key_to_decide_2026-12-24.csv")
-rules <- read_blank("../keys/Galiano_Tracheophyta_taxon_rule_log.csv")
-summary.file <- "../summaries/Tracheophyta_summary.csv"
-summaries <- sort(list.files("../summaries/archive", "^Tracheophyta_summary_\\d{4}-\\d{2}-\\d{2}\\.csv$", full.names = TRUE))
+key <- read_blank("workflow/keys/vascular_plant_taxon_key_2024.csv")
+by.source <- read_blank("workflow/keys/source_name_decisions.csv")
+to.decide <- read_blank("workflow/keys/taxon_key_to_decide_2026-12-24.csv")
+rules <- read_blank("workflow/keys/Galiano_Tracheophyta_taxon_rule_log.csv")
+summary.file <- "workflow/summaries/Tracheophyta_summary.csv"
+summaries <- sort(list.files("workflow/summaries/archive", "^Tracheophyta_summary_\\d{4}-\\d{2}-\\d{2}\\.csv$", full.names = TRUE))
 checklist <- read_blank(summary.file)
 
 action_of <- function(target, note) case_when(
@@ -82,37 +65,19 @@ current <- checklist %>% filter(!Notes %in% c("", "NA")) %>%
   transmute(name = Taxon, reason = Notes, text = squash(Notes), step = "checklist", keptIn = basename(summary.file))
 from.checklist <- current %>% left_join(first.seen, by = "text") %>% select(-text) %>% mutate(action = "note")
 
-# Decisions on records, already applied by the consolidation. One which could not be is a question
-on.records <- read_blank("../keys/record_decisions_applied.csv")
-from.records <- on.records %>% transmute(name, source, recordID, action, newName = newValue, reason, decidedBy, date,
-  step = "record", status = ifelse(applied == "no", "open", "standing"), question = ifelse(applied == "no", paste0("not applied: ", problem, ". Which record is meant?"), ""), keptIn = "record_decisions.csv")
+on.records <- record_decision_rows()
 
 # Every taxon of the checklist is an acceptance, dated by the first archived summary which holds it, if any does
 accepted.since <- bind_rows(lapply(summaries, function(f) data.frame(name = read_blank(f)$Taxon, date = str_extract(basename(f), "\\d{4}-\\d{2}-\\d{2}")))) %>%
   group_by(name) %>% summarise(date = min(date), .groups = "drop")
-from.acceptances <- checklist %>% transmute(name = Taxon, taxonID = ID, action = "accept", step = "checklist", keptIn = basename(summary.file)) %>%
-  left_join(accepted.since, by = "name")
-
-# Whether E-Flora BC lists a name as not established in the province, by its own name for it or the one adopted for that. An infrataxon
-# goes with its species. See ../../scripts/curatorial_rules.R
-listed.as <- function(names) not_established_in_bc("../keys/BC_non_established_plants.csv", names)
-from.acceptances <- from.acceptances %>% mutate(listed = listed.as(name), status = ifelse(listed == "", "", "open"),
-  question = ifelse(listed == "", "", paste0(listed, ": keep it on the checklist, or exclude it?"))) %>% select(-listed)
+from.acceptances <- accepted_rows(checklist$Taxon, checklist$ID, basename(summary.file)) %>% left_join(accepted.since, by = "name")
 
 # Every name reported at species or below on which no step has decided is a question, with what is known to help: the taxon of the
 # checklist whose notes say that it was reported so, which iNaturalist has it under, or whose spelling is a letter away
 decided.names <- str_remove(c(from.key$name, from.rules$name, checklist$Taxon), " sp\\.$")
-# A name of which every record is of a cultivated plant is decided by its records: it is planted, until any step decides otherwise
-others <- read_blank("../synthesized/Galiano_Island_vascular_plant_records_not_on_summary.csv") %>%
-  mutate(rejected = str_detect(identificationRemarks, "taxon key: |curator's decision for this source: |curator's decision for this record: DELETE")) %>%
-  filter(!rejected, str_detect(scientificName, " "), taxonRank %in% c("species", "subspecies", "variety", "hybrid", "complex"),
-         !scientificName %in% decided.names) %>%
-  group_by(scientificName) %>% summarise(records = n(), cultivated = all(degreeOfEstablishment == "cultivated"), .groups = "drop")
-from.cultivated <- others %>% filter(cultivated) %>% transmute(name = scientificName, action = "planted", step = "consolidation", status = "standing",
-  reason = "known only from plants marked as captive or cultivated on iNaturalist", keptIn = "Galiano_Island_vascular_plant_records_not_on_summary.csv")
-others <- others %>% filter(!cultivated)
+undecided <- undecided_rows("workflow/synthesized/Galiano_Island_vascular_plant_records_not_on_summary.csv", decided.names)
 named.in.notes <- function(n) checklist$Taxon[str_detect(str_replace_all(checklist$Notes, "(ssp|var)\\. ?", "\\1. "), paste0("(?i)(reported (as|syn\\.?)|syn\\.) ?(syn\\. ?)?", str_escape(n), "(?! (ssp|var)\\.|[a-z])"))]
-iNaturalist <- read_blank("../keys/names_to_review.csv")
+iNaturalist <- read_blank("workflow/keys/names_to_review.csv")
 spelled <- unique(c(checklist$Taxon, word(checklist$Taxon, 1, 2)))
 hint <- function(n) {
   other <- setdiff(iNaturalist$iNaturalistName[iNaturalist$name == n], c("", n))
@@ -122,36 +87,19 @@ hint <- function(n) {
           if (length(other) > 0) paste0("iNaturalist has it as ", paste(other, collapse = " or "), ifelse(any(other %in% checklist$Taxon), ", on the checklist", "")),
           if (length(close) > 0) paste0("a misspelling of ", paste(close, collapse = " or "))), collapse = "; ")
 }
-undecided <- others %>% transmute(name = scientificName, action = "undecided", step = "consolidation", status = "open",
-  question = paste0("not yet decided (", records, ifelse(records == 1, " record", " records"), "): accept, exclude, or another name?"),
-  keptIn = "Galiano_Island_vascular_plant_records_not_on_summary.csv")
 # So is a name which the taxon key gives to others, but on which nothing has been decided itself
-given <- from.key %>% filter(action == "rename", str_detect(newName, " "), !str_remove(newName, " sp\\.$") %in% c(decided.names, undecided$name, from.cultivated$name)) %>% distinct(newName)
-undecided <- bind_rows(undecided, given %>% transmute(name = newName, action = "undecided", step = "consolidation", status = "open",
-  question = "not yet decided (only given by the taxon key): accept, exclude, or another name?", keptIn = "vascular_plant_taxon_key_2024.csv"))
-hints <- sapply(undecided$name, hint)
-listings <- listed.as(undecided$name)
-undecided$question <- paste0(undecided$question, ifelse(listings == "", "", paste0(" ", listings, ".")), ifelse(hints == "", "", paste0(" Perhaps: ", hints)))
+given <- from.key %>% filter(action == "rename", str_detect(newName, " "), !str_remove(newName, " sp\\.$") %in% c(decided.names, undecided$name)) %>% distinct(name = newName)
+undecided <- bind_rows(undecided, given %>% mutate(action = "undecided", step = "consolidation", status = "open", keptIn = "vascular_plant_taxon_key_2024.csv",
+  listed = not_established_in_bc("workflow/keys/BC_non_established_plants.csv", name),
+  question = paste0("not yet decided (only given by the taxon key): accept, exclude, or another name?", ifelse(listed == "", "", paste0(" ", listed, ".")))) %>% select(-listed))
+open <- undecided$status == "open"
+hints <- sapply(undecided$name[open], hint)
+undecided$question[open] <- paste0(undecided$question[open], ifelse(hints == "", "", paste0(" Perhaps: ", hints)))
 
-community <- function(file, reason_of) {
-  x <- read_if(file.path(site.dir, "static/curation", file))
-  if (nrow(x) == 0) return(data.frame())
-  x %>% transmute(name = taxonName, taxonID = taxonId, recordID = if ("recordId" %in% names(x)) str_remove(recordId, "^https?://www\\.inaturalist\\.org/observations/") else "", action = "note",
-    reason = reason_of(x), decidedBy = author, date = str_sub(submitted, 1, 10), step = "website", status = "open",
-    question = paste0("from the community: is there anything to act on?", ifelse(str_detect(recordID, "^#"), " The record has no ID on the website: which one is meant?", "")), keptIn = file)
-}
-votes <- function(x) str_squish(paste(ifelse(x$type == "taxonomy", "", paste0("present: ", x$present, ", planted: ", x$planted, ", waif: ", x$waif, ".")), x$comment))
-moved <- function(x) str_squish(paste(ifelse(x$lat == "", "", paste0("position corrected to ", x$lat, ", ", x$long, ".")), x$comment))
-
-on.website <- bind_rows(community("taxa.csv", votes), community("observations.csv", moved))
-if (nrow(on.website) > 0) {
-  closed <- on.website$recordID != "" & on.website$recordID %in% on.records$recordID
-  on.website$status[closed] <- "superseded"
-  on.website$question[closed] <- ""
-}
-pooled <- bind_rows(from.acceptances, from.key, from.sources, from.rules, from.cultivated, undecided, from.checklist, from.records, on.website)
+pooled <- bind_rows(from.acceptances, from.key, from.sources, from.rules, undecided, from.checklist, on.records,
+  community_notes(decided_records = on.records$recordID), decided_names(checklist$Taxon, checklist$ID))
 for (column in setdiff(c("taxonID", "source", "recordID", "decidedBy", "status", "question"), names(pooled))) pooled[[column]] <- ""
-pooled[] <- lapply(pooled, blank)
+pooled[] <- lapply(pooled, blank_text)
 
 # The curators' signatures, in the notes and in the reasons
 initials <- c(QC = "Quentin Cronk", HJ = "Harvey Janszen", AS = "Andrew Simon")
@@ -168,12 +116,16 @@ topics <- list(
   establishment = "(?i)adventive|waif|planted|garden|escape|persist|naturali[sz]|cultivat|introduced|extinct|extirpat|\\bremove\\b|weed|anthropogenic|not established|non-established|accidental",
   place = "Cove|Road|\\bRd|\\bBay\\b|\\bMt\\b|Mount |Ridge|Montague|Bellhouse|Stockade|Coon|Dionisio|Peninsula|Sticks|°|Lat:|DL-|L-?\\d\\d|(?i)\\bfield|marsh|\\bbog|shore|slope|\\blake\\b|meadow|roadside|\\bfen|beach|ruderal|ground|north end|pastures|open bluffs|moist|coastal|mountains",
   record = "V\\d{6}|(?i)voucher|specimen|collect|accession|GBIF|iNat|photo")
+given <- if ("topic" %in% names(pooled)) pooled[c("topic", "goesTo")] else NULL
 about <- sapply(topics, function(p) str_detect(pooled$reason, p))
 is.note <- pooled$action == "note"
 goes <- c(name = "taxon key", identification = "review", establishment = "checklist", place = "records", record = "records")
 pooled$topic <- ifelse(is.note, apply(about, 1, function(a) paste(names(topics)[a], collapse = "; ")), "")
 pooled$topic[is.note & pooled$topic == ""] <- "other"
 pooled$goesTo <- ifelse(is.note, sapply(str_split(pooled$topic, "; "), function(t) paste(unique(na.omit(goes[t])), collapse = "; ")), "")
+
+# A note which came with its topic keeps that
+if (!is.null(given)) pooled[given$topic != "", c("topic", "goesTo")] <- given[given$topic != "", ]
 
 # What is open: rows in question, and decisions which differ. A name reported only to species keeps the one infrataxon of the
 # checklist which it is given, but is held at species where the checklist has more than one: any row which gives it one of them
@@ -191,8 +143,8 @@ asked <- match(paste(pooled$name, pooled$newName), paste(to.decide$Taxon, to.dec
 ask(for.all & binomial(pooled$name) & str_detect(pooled$newName, "^\\S+ \\S+ (ssp|var)\\. ") & word(pooled$newName, 1, 2) == pooled$name & pooled$name %in% several,
     all.rows("reported only to species, but given an infrataxon: to be held at species"), "against rule")
 # A swap to a name missing from the checklist is no longer in question once the reviewers have decided on that name
-answers <- read_if("../keys/review_sheet_answered.csv")
-decided.on <- if (nrow(answers) > 0) answers$name[answers$answer != "in progress"]
+answers.file <- "workflow/keys/review_sheet_answered.csv"
+decided.on <- read_review_decisions(answers.file)$name
 ask(pooled$keptIn == "vascular_plant_taxon_key_2024.csv" & !is.na(asked) & !(str_detect(coalesce(to.decide$question[asked], ""), "^the summary has neither") & pooled$newName %in% decided.on),
     to.decide$question[asked])
 differ <- pooled[for.all, ] %>% mutate(name = str_remove(name, " sp\\.$"), what = ifelse(action == "rename", newName, action)) %>%
@@ -200,55 +152,13 @@ differ <- pooled[for.all, ] %>% mutate(name = str_remove(name, " sp\\.$"), what 
 at <- match(str_remove(pooled$name, " sp\\.$"), differ$name)
 ask(for.all & !is.na(at), paste0("decisions differ - ", differ$what[at]))
 single <- infrataxa[!infrataxa %in% several]
-decided.holds <- from.key$name[from.key$action == "hold at species" & str_detect(from.key$reason, "by the curator's decision")]
+# A curator has settled those signed, but for the reason which the key gives every one alike, since its cleaning of 24 December 2026
+decided.holds <- from.key$name[from.key$action == "hold at species" & str_detect(from.key$reason, "\\(A\\. Simon, ") & !str_detect(from.key$reason, "^infrataxon not given")]
 ask(for.all & pooled$action == "hold at species" & pooled$name %in% setdiff(single, decided.holds), all.rows("the checklist has only one of its infrataxa: hold it at species still?"))
-pooled$status[pooled$status == ""] <- "standing"
+pooled$taxonID <- ifelse(pooled$taxonID != "", pooled$taxonID, blank_text(checklist$ID[match(pooled$name, checklist$Taxon)]))
 
-pooled$taxonID <- ifelse(pooled$taxonID != "", pooled$taxonID, blank(checklist$ID[match(pooled$name, checklist$Taxon)]))
-pooled$decisionID <- substr(sapply(with(pooled, paste(step, name, source, recordID, action, newName, reason, sep = "|")), rlang::hash), 1, 10)
-
-columns <- c("decisionID", "name", "taxonID", "source", "recordID", "action", "newName", "reason", "topic", "goesTo", "decidedBy", "date",
-             "step", "status", "question", "keptIn")
-pooled <- pooled[columns]
-
-# The reviewers' answers stand in place of the decisions which they answer, which are kept as superseded
-if (nrow(answers) > 0) {
-  answers <- answers %>% filter(answer != "in progress")
-}
-if (nrow(answers) > 0) {
-  stopifnot(answers$answer %in% c("keep", "accept", "rename", "reject", "not established", "planted", "hold at genus"),
-            answers$reviewer != "", answers$answer != "rename" | answers$answerNewName != "", !duplicated(answers$decisionID),
-            !(answers$answer == "keep" & answers$action == "undecided"))
-  gone <- setdiff(answers$decisionID, pooled$decisionID)
-  if (length(gone) > 0) warning(length(gone), " answers are to rows no longer in the key")
-  answers <- answers[answers$decisionID %in% pooled$decisionID, ]
-  answered <- pooled[match(answers$decisionID, pooled$decisionID), ]
-  kept <- answers$answer == "keep"
-  # Reviewers sign with their initials
-  signed <- sapply(str_split(answers$reviewer, ", ?"), function(s) paste(coalesce(unname(initials[s]), s), collapse = " | "))
-  answered <- answered %>% mutate(action = ifelse(kept, action, answers$answer), newName = ifelse(kept, newName, answers$answerNewName),
-    reason = ifelse(answers$answerReason == "", reason, answers$answerReason), decidedBy = signed, date = answers$answeredOn,
-    step = "review sheet", status = "standing", question = "", keptIn = "review_sheet_answered.csv", decisionID = paste0(decisionID, "-a"))
-  # An answer for every source also stands in place of any other decision on the name
-  settled <- answered$name[answered$source == "" & answered$action != "note"]
-  pooled$status[pooled$decisionID %in% answers$decisionID | (pooled$name %in% settled & pooled$source == "" & pooled$recordID == "" & pooled$action != "note")] <- "superseded"
-  # A name reviewed goes on the checklist under the name it is given, if that is not there yet. A species given in place of it, of which
-  # the checklist has subspecies or varieties, is never listed beside them
-  new <- answered %>% filter(action == "rename", source == "", !str_remove(newName, " sp\\.$") %in% c(decided.names, infrataxa)) %>% distinct(newName, .keep_all = TRUE) %>%
-    mutate(name = newName, action = "accept", newName = "", taxonID = "", decisionID = str_replace(decisionID, "-a$", "-n"))
-  pooled <- bind_rows(pooled %>% mutate(status = ifelse(action == "undecided" & name %in% new$name, "superseded", status)), answered, new)
-  # Answers given to two rows of one name must agree
-  opposed <- answered %>% filter(source == "", action != "note") %>% mutate(what = ifelse(action == "rename", newName, action)) %>%
-    group_by(name) %>% filter(n_distinct(what) > 1)
-  if (nrow(opposed) > 0) warning("the reviewers' answers differ on: ", paste(unique(opposed$name), collapse = ", "))
-}
-stopifnot(!duplicated(pooled$decisionID))
-pooled <- pooled %>% arrange(name, step)
-
-write_source(pooled, "../keys/common_review_key.csv")
-write_source(pooled %>% filter(status == "open", question != "", recordID == "") %>%
-  select(decisionID, name, action, newName, reason, question, step, source),
-  "../keys/review_sheet.csv")
+pooled <- pooled %>% apply_review_answers(answers.file) %>% finish_review_key()
+write.csv(pooled, "workflow/keys/common_review_key.csv", row.names = FALSE)
 on.one <- pooled %>% filter(recordID != "", status == "open")
 if (nrow(on.one) > 0) message(nrow(on.one), " questions on single records, to be settled in record_decisions.csv, apart from the review of names: ", paste(on.one$recordID, on.one$name, collapse = "; "))
 print(table(pooled$step, pooled$status))

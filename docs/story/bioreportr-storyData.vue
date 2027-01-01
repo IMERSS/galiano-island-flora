@@ -17,6 +17,6 @@ fluid.def("bioreportr.storyData", {
     excludedTaxaFile: "../local/data/tabular/Galiano_Tracheophyta_excluded-taxa_2026-04-04.csv",
     rediscoveredFile: null,
     protectedMappedOnly: true,
-    recentYear: 2004
+    recentYear: 2000
 });
 </script>

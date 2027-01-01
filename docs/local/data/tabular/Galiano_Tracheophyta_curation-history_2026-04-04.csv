@@ -177,185 +177,186 @@ id,scientificName,notes
 55844,Vinca minor,garden weed/persisting/poking out of fencerows
 1392347,Viola minuscula,reported as Viola macloskeyi
 79514,Viola palustris,Janszen also reports Viola pallens syn. V. palustris
-60214,Abutilon theophrasti,known only from plants marked as captive or cultivated on iNaturalist
+863646,Hyacinthoides × massartiana,"Non-established; “Commonly naturalized in the LM and is a persistent relic of cult in SGI. Both H. hispanica and H. non-scripta are cultivated in BC but I have never seen them naturalized.” QC (A. Simon, 2026-12-25)"
+181594,Euphorbia characias,non-established
+47570,Populus alba,non-established
+81248,Pinus ponderosa var. ponderosa,"Non-established; planted (A. Simon, 2026-12-26)"
+52287,Borago officinalis,"Non-established; planted (A. Simon, 2026-12-26)"
+636795,Salvia rosmarinus,"Non-established; planted (A. Simon, 2026-12-24)"
+78465,Petroselinum crispum,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+950617,Anemonoides blanda,non-established
+163812,Hippophae rhamnoides,non-established
+56617,Ceanothus thyrsiflorus,"Non-established; planted (A. Simon, 2026-12-26)"
+320685,Geranium macrorrhizum,non-established
+170837,Leucanthemum × superbum,non-established
+53094,Heracleum maximum,non-established
+357682,Jacobaea maritima,"Non-established; planted (A. Simon, 2026-12-26)"
+77719,Leucanthemum maximum,non-established
+54329,Tropaeolum majus,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+82666,Viburnum tinus,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+75931,Calendula officinalis,"Non-established; planted (A. Simon, 2026-12-26)"
+69820,Cedrus deodara,cultivated (iNaturalist)
+63935,Juglans regia,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+47372,Sequoia sempervirens,cultivated (iNaturalist)
 48258,Acer circinatum,non-established
+710266,Actinidia kolomikta,non-established
+60265,Asparagus officinalis,non-established
+53271,Brassica rapa,non-established
+487126,Crocus × stellaris,non-established
+284707,Eruca sativa,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+77128,Fallopia baldschuanica,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+126637,Hyacinthus orientalis,non-established
+52501,Kolkwitzia amabilis,cultivated (iNaturalist)
+122976,Lactuca sativa,cultivated (iNaturalist)
+133395,Lavandula angustifolia,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+54522,Pisum sativum,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+51085,Triteleia laxa,cultivated (iNaturalist)
+123050,Vallisneria americana,"Rejected; doubtful report (A. Simon, 2026-12-26)"
+55969,Viburnum opulus,non-established
 54763,Acer platanoides,non-established
-48098,Acer rubrum,known only from plants marked as captive or cultivated on iNaturalist
+51807,Aquilegia vulgaris,non-established
+54516,Brassica oleracea,non-established
+820904,Callitropsis nootkatensis,non-established
+131586,Colchicum autumnale,non-established
+411074,Cotoneaster coriaceus,"Non-established (E-Flora BC); reported as Cotoneaster lacteus (A. Simon, 2026-12-25)"
+162281,Elymus hirsutus,Rejected; likely misapplied to E. glaucus
+414340,Euphorbia characias ssp. wulfenii,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+126583,Hemerocallis fulva,non-established
+56132,Hyacinthoides non-scripta,non-established
+56035,Kniphofia uvaria,cultivated (iNaturalist)
+77641,Lathyrus odoratus,"Non-established; planted (A. Simon, 2026-12-26)"
+55809,Leucojum aestivum,"Non-established; planted (A. Simon, 2026-12-26)"
+77741,Ligustrum ovalifolium,non-established
+69150,Metasequoia glyptostroboides,cultivated (iNaturalist)
+47757,Oxalis oregana,non-established
+59778,Pastinaca sativa,"Non-established; planted (A. Simon, 2026-12-26)"
+63567,Picea abies,cultivated (iNaturalist)
+127529,Prunus lusitanica,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+57360,Rhododendron macrophyllum,cultivated (iNaturalist)
+54430,Ribes nigrum,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+78885,Rosa pisocarpa,"Rejected; doubtful report (A. Simon, 2026-12-26)"
+244100,Scilla luciliae,"Non-established (E-Flora BC); flowers big (3.5 cm) => S. luciliae; if smaller S. forbesii. (A. Simon, 2026-12-25)"
+59567,Sequoiadendron giganteum,"Non-established; planted (A. Simon, 2026-12-26)"
+128909,Skimmia japonica,"Non-established; planted (A. Simon, 2026-12-26)"
+171203,Viola × wittrockiana,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+60214,Abutilon theophrasti,cultivated (iNaturalist)
+48098,Acer rubrum,cultivated (iNaturalist)
 158005,Actinidia arguta,non-established
 55149,Actinidia chinensis,non-established
-710266,Actinidia kolomikta,non-established
 56022,Alchemilla mollis,non-established
-75363,Allium sativum,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from one record, in a farm field, in 2018. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-name:Ammi visnaga,Ammi visnaga,"Non-established; planted. Known on Galiano only from one record in a garden, in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-75430,Anchusa officinalis,known only from plants marked as captive or cultivated on iNaturalist
-950617,Anemonoides blanda,non-established
-75445,Anethum graveolens,"Non-established; planted. Known on Galiano only from one record in a farm field, in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-48969,Antirrhinum majus,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano from one observation, in 2019. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-51807,Aquilegia vulgaris,non-established
-75500,Arceuthobium douglasii,"Rejected; doubtful report. Known only from one observation, in 2016 (iNaturalist 2809040), which is now identified only as a vascular plant; doubted by FL and never confirmed. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-60265,Asparagus officinalis,non-established
-83902,Baptisia australis,known only from plants marked as captive or cultivated on iNaturalist
-58727,Berberis thunbergii,known only from plants marked as captive or cultivated on iNaturalist
-52287,Borago officinalis,"Non-established; planted. Known on Galiano only from nine records in gardens and a farm field and one observation of a cultivated plant, all in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-54516,Brassica oleracea,non-established
-239653,Brassica oleracea capitata,non-established
-53271,Brassica rapa,non-established
-75931,Calendula officinalis,"Non-established; planted. Known on Galiano only from three records in a garden, in 2018, and one observation of a cultivated plant, in 2022. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-820904,Callitropsis nootkatensis,non-established
-53723,Calocedrus decurrens,known only from plants marked as captive or cultivated on iNaturalist
+75363,Allium sativum,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+name:Ammi visnaga,Ammi visnaga,"Non-established; planted (A. Simon, 2026-12-26)"
+75430,Anchusa officinalis,cultivated (iNaturalist)
+75445,Anethum graveolens,"Non-established; planted (A. Simon, 2026-12-26)"
+48969,Antirrhinum majus,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+75500,Arceuthobium douglasii,"Rejected; FL - doubtful (A. Simon, 2026-12-25)"
+83902,Baptisia australis,cultivated (iNaturalist)
+58727,Berberis thunbergii,cultivated (iNaturalist)
+53723,Calocedrus decurrens,cultivated (iNaturalist)
 75998,Cardamine angulata,This might be Cardamine nuttallii but cannot be certain
 121763,Castanea sativa,non-established
-56617,Ceanothus thyrsiflorus,"Non-established; planted. Known on Galiano only from six records on a garden terrace and a farm lawn, in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-69820,Cedrus deodara,known only from plants marked as captive or cultivated on iNaturalist
-287309,Choisya ternata,known only from plants marked as captive or cultivated on iNaturalist
-62778,Clematis virginiana,"Non-established; planted. Known on Galiano only from one specimen, from a garden (G. B. Straley, UBC V200557, 1989). Excluded by the curator's decision (A. Simon, 2026-12-26)"
-131586,Colchicum autumnale,non-established
+61236,Chaenomeles japonica,cultivated (iNaturalist)
+287309,Choisya ternata,cultivated (iNaturalist)
+62778,Clematis virginiana,"Non-established; planted (A. Simon, 2026-12-26)"
 48206,Convallaria majalis,non-established
 64240,Cortaderia selloana,non-established
 54770,Corylus americana,non-established
 54491,Corylus avellana,non-established
-411074,Cotoneaster coriaceus,"Non-established; on E-Flora BC's list of plants not established in the province, as Cotoneaster lacteus. Known on Galiano from a single large shrub on a sea cliff near Sturdies Bay (F. Lomer 13039, 2022). Excluded by the curator's decision (A. Simon, 2026-12-25)"
-54428,Crataegus laevigata,known only from plants marked as captive or cultivated on iNaturalist
-977901,Crocosmia masoniorum × paniculata,known only from plants marked as captive or cultivated on iNaturalist
-1371920,Crocus vernus,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from one observation, in 2019. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-487126,Crocus × stellaris,non-established
+54428,Crataegus laevigata,cultivated (iNaturalist)
+977901,Crocosmia masoniorum × paniculata,cultivated (iNaturalist)
+1371920,Crocus vernus,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
 82853,Cydonia oblonga,non-established
-76606,Dasiphora fruticosa,known only from plants marked as captive or cultivated on iNaturalist
-161664,Delphinium elatum,known only from plants marked as captive or cultivated on iNaturalist
-857164,Doronicum caucasicum,known only from plants marked as captive or cultivated on iNaturalist
-76704,Draba nemorosa,"Rejected; doubtful report. Listed for Galiano by H. Janszen (2003), citing Newcombe and the museum in Victoria, and taken off the checklist in 2024. No specimen of it from Galiano was found at the museum; all that was found was a Newcombe collection of Arabis from Galiano, of April 1930."
-48627,Echinacea purpurea,known only from plants marked as captive or cultivated on iNaturalist
-76762,Echinops sphaerocephalus,known only from plants marked as captive or cultivated on iNaturalist
+76606,Dasiphora fruticosa,cultivated (iNaturalist)
+161664,Delphinium elatum,cultivated (iNaturalist)
+857164,Doronicum caucasicum,cultivated (iNaturalist)
+76704,Draba nemorosa,Rejected; doubtful report; no specimen found
+48627,Echinacea purpurea,cultivated (iNaturalist)
+76762,Echinops sphaerocephalus,cultivated (iNaturalist)
 64697,Elaeagnus umbellata,non-established
-162281,Elymus hirsutus,Rejected; likely misapplied to E. glaucus
 522953,Epimedium × versicolor,non-established
 47745,Equisetum fluviatile,Rejected; likely misreport of a species otherwise not known from Galiano Island
-284707,Eruca sativa,"Non-established; on E-Flora BC's list of plants not established in the province, as Eruca vesicaria subsp. sativa. Known on Galiano only from one record, in a garden, in 2018, and two observations, in May 2025, identified only as Eruca vesicaria. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-181594,Euphorbia characias,non-established
-414340,Euphorbia characias ssp. wulfenii,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano from one specimen, of a single clump near the Sturdies Bay ferry dock, apparently a garden escape (F. Lomer, UBC V241924, 2014), and from A. Wright's list at the Galiano BioBlitz of 2017, as north of the ferry dock and reseeding at the Mount Sutil house. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-54227,Fagus sylvatica,known only from plants marked as captive or cultivated on iNaturalist
-77128,Fallopia baldschuanica,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from two observations, on one day in 2024. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-126735,Fatsia japonica,known only from plants marked as captive or cultivated on iNaturalist
+54227,Fagus sylvatica,cultivated (iNaturalist)
+126735,Fatsia japonica,cultivated (iNaturalist)
 53052,Foeniculum vulgare,non-established
-411276,Forsythia × intermedia,known only from plants marked as captive or cultivated on iNaturalist
-77155,Fragaria virginiana,known only from plants marked as captive or cultivated on iNaturalist
-55366,Fragaria × ananassa,known only from plants marked as captive or cultivated on iNaturalist
+411276,Forsythia × intermedia,cultivated (iNaturalist)
+77155,Fragaria virginiana,cultivated (iNaturalist)
+55366,Fragaria × ananassa,cultivated (iNaturalist)
 63878,Fraxinus latifolia,Not known to southern Gulf Islands; likely misidentified
-55797,Fritillaria meleagris,known only from plants marked as captive or cultivated on iNaturalist
-53403,Genista monspessulana,"Non-established; on E-Flora BC's list of plants not established in the province, as Cytisus monspessulanus and Teline monspessulana. Known on Galiano only from one observation, in 2025. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-77253,Geranium columbinum,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from one observation, in 2023. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-320685,Geranium macrorrhizum,non-established
+55797,Fritillaria meleagris,cultivated (iNaturalist)
+77253,Geranium columbinum,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
 55722,Geranium pratense,non-established
-77259,Geranium pyrenaicum,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from one observation, in 2025. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-82271,Gunnera manicata,known only from plants marked as captive or cultivated on iNaturalist
+77259,Geranium pyrenaicum,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+82271,Gunnera manicata,cultivated (iNaturalist)
 82572,Gymnocarpium dryopteris,Rejected; likely misidentification
-55827,Helleborus foetidus,known only from plants marked as captive or cultivated on iNaturalist
-126583,Hemerocallis fulva,non-established
+55827,Helleborus foetidus,cultivated (iNaturalist)
 163663,Hemerocallis lilioasphodelus,non-established
-53094,Heracleum maximum,non-established
-77373,Hesperocyparis abramsiana,known only from plants marked as captive or cultivated on iNaturalist
-163812,Hippophae rhamnoides,non-established
-320809,Hottonia palustris,known only from plants marked as captive or cultivated on iNaturalist
-1527029,Humulus neomexicanus,known only from plants marked as captive or cultivated on iNaturalist
-56132,Hyacinthoides non-scripta,non-established
-863646,Hyacinthoides × massartiana,"Non-established; adventive. “It is commonly naturalized in the LM and is a persistent relic of cult in SGI. Both H. hispanica and H. non-scripta are cultivated in BC but I have never seen them naturalized” (Quentin Cronk, of a photo identified as this hybrid; LM: Lower Mainland, SGI: Southern Gulf Islands). Reported from Galiano as Hyacinthoides hispanica by Angela Wood (RBCM V097149, 1975), Gerald Straley (UBC V178670, 1983) and Terry Taylor (2012), and as Scilla nonscripta by Harvey Janszen (2003). The two specimens have not been examined again. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-126637,Hyacinthus orientalis,non-established
-77493,Ipheion uniflorum,known only from plants marked as captive or cultivated on iNaturalist
-128728,Iris reticulata,known only from plants marked as captive or cultivated on iNaturalist
-357682,Jacobaea maritima,"Non-established; planted. Known on Galiano only from two records on a garden terrace, in 2018, and three observations of cultivated plants, from 2016 to 2021. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-63935,Juglans regia,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from a survey of Quadra Hill in 2023 and two observations, in 2022 and 2023, the first of a cultivated plant. Excluded by the curator's decision (A. Simon, 2026-12-25)"
+77373,Hesperocyparis abramsiana,cultivated (iNaturalist)
+1527029,Humulus neomexicanus,cultivated (iNaturalist)
+77493,Ipheion uniflorum,cultivated (iNaturalist)
+128728,Iris reticulata,cultivated (iNaturalist)
 77584,Juncus mertensianus,Rejected; likely misidentification
-56035,Kniphofia uvaria,known only from plants marked as captive or cultivated on iNaturalist
-52501,Kolkwitzia amabilis,known only from plants marked as captive or cultivated on iNaturalist
-122976,Lactuca sativa,known only from plants marked as captive or cultivated on iNaturalist
-204340,Lamprocapnos spectabilis,known only from plants marked as captive or cultivated on iNaturalist
-59747,Larix decidua,known only from plants marked as captive or cultivated on iNaturalist
-77641,Lathyrus odoratus,"Non-established; planted. Known on Galiano only from one record in a garden and one observation of a cultivated plant, both in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-133395,Lavandula angustifolia,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from two records, both on a garden terrace, in 2018. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-61904,Lavandula stoechas,known only from plants marked as captive or cultivated on iNaturalist
+204340,Lamprocapnos spectabilis,cultivated (iNaturalist)
+59747,Larix decidua,cultivated (iNaturalist)
+61904,Lavandula stoechas,cultivated (iNaturalist)
 50876,Layia platyglossa,non-established
-77719,Leucanthemum maximum,non-established
-170837,Leucanthemum × superbum,non-established
-55809,Leucojum aestivum,"Non-established; planted. Known on Galiano only from one record on a garden terrace and one observation of a cultivated plant, both in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-59432,Levisticum officinale,known only from plants marked as captive or cultivated on iNaturalist
-77741,Ligustrum ovalifolium,non-established
+59432,Levisticum officinale,cultivated (iNaturalist)
 223669,Lilium longiflorum,non-established
-223938,Liriope muscari,known only from plants marked as captive or cultivated on iNaturalist
-223964,Litchi chinensis,known only from plants marked as captive or cultivated on iNaturalist
-77805,Lomatium dissectum,"Rejected; doubtful report. Known on Galiano only from the plant inventory of the Millard Learning Centre (Fairbarns, 2012), where it is marked to be checked. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-881177,Lonicera caerulea edulis,known only from plants marked as captive or cultivated on iNaturalist
-143688,Lupinus arcticus,known only from plants marked as captive or cultivated on iNaturalist
-67379,Lupinus latifolius,known only from plants marked as captive or cultivated on iNaturalist
-143698,Melica smithii,"Rejected; misidentification. Reported from one specimen, W. J. Crins 7329 (UBC V191357), collected west of Stockade Hill on 16 August 1986 and once redetermined as a hybrid with Melica subulata. Frank Lomer found it to match Bromus vulgaris, and annotated it so on 16 February 2023 (F. Lomer, pers. comm., 25 February 2023), when the name was removed from the checklist. Also on Harvey Janszen's list of 2003, for Galiano alone, with no other specimen known to support it. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-181525,Mentha × piperita,"Non-established; planted. Known on Galiano only from one record in a garden, in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-59771,Mertensia virginica,known only from plants marked as captive or cultivated on iNaturalist
-69150,Metasequoia glyptostroboides,known only from plants marked as captive or cultivated on iNaturalist
-52735,Monarda didyma,known only from plants marked as captive or cultivated on iNaturalist
-85320,Monarda fistulosa,known only from plants marked as captive or cultivated on iNaturalist
-126741,Morus nigra,known only from plants marked as captive or cultivated on iNaturalist
-1555489,Mutarda nigra,known only from plants marked as captive or cultivated on iNaturalist
-48622,Nepeta cataria,"Non-established; planted. Known on Galiano only from one record on a garden terrace, in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
+223938,Liriope muscari,cultivated (iNaturalist)
+223964,Litchi chinensis,cultivated (iNaturalist)
+77805,Lomatium dissectum,"Rejected; doubtful report (A. Simon, 2026-12-26)"
+881177,Lonicera caerulea var. edulis,cultivated (iNaturalist)
+143688,Lupinus arcticus,cultivated (iNaturalist)
+67379,Lupinus latifolius,cultivated (iNaturalist)
+56162,Malva sylvestris,cultivated (iNaturalist)
+143698,Melica smithii,"Rejected; specimen is Bromus vulgaris (F. Lomer) (A. Simon, 2026-12-25)"
+181525,Mentha × piperita,"Non-established; planted (A. Simon, 2026-12-26)"
+59771,Mertensia virginica,cultivated (iNaturalist)
+52735,Monarda didyma,cultivated (iNaturalist)
+85320,Monarda fistulosa,cultivated (iNaturalist)
+126741,Morus nigra,cultivated (iNaturalist)
+1555489,Mutarda nigra,cultivated (iNaturalist)
+48622,Nepeta cataria,"Non-established; planted (A. Simon, 2026-12-26)"
 62313,Nigella damascena,non-established
 78257,Olsynium douglasii,"Rejected; either misidentification, or planted"
 83914,Oplopanax horridus,non-established
 404400,Osmanthus heterophyllus,non-established
 57805,Oxalis articulata,non-established
-61963,Oxalis debilis,"Non-established; on E-Flora BC's list of plants not established in the province, as Oxalis debilis var. corymbosa. Known on Galiano only from one specimen, from two small patches on a grassy track, apparently a garden escape (F. Lomer 13450, 2023). Excluded by the curator's decision (A. Simon, 2026-12-25)"
-47757,Oxalis oregana,non-established
-59778,Pastinaca sativa,"Non-established; planted. Known on Galiano only from one record in a farm field and one observation of a cultivated plant, both in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-62831,Persea americana,known only from plants marked as captive or cultivated on iNaturalist
-78465,Petroselinum crispum,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano from one specimen, of several plants near the Sturdies Bay ferry dock, probably from garden escape (F. Lomer, UBC V241923, 2014), A. Wright's list at the Galiano BioBlitz of 2017, and four observations, 2019 to 2025. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-58185,Phacelia tanacetifolia,"Non-established; on E-Flora BC's list of plants not established in the province. Garden escape (Quentin Cronk). Known on Galiano from one specimen, collected in a private garden and labelled as cultivated (G. B. Straley, UBC V193704, 1987). Excluded by the curator's decision (A. Simon, 2026-12-25)"
-52468,Philadelphus coronarius,known only from plants marked as captive or cultivated on iNaturalist
-181681,Photinia × fraseri,known only from plants marked as captive or cultivated on iNaturalist
-63567,Picea abies,known only from plants marked as captive or cultivated on iNaturalist
-81248,Pinus ponderosa var. ponderosa,"Non-established; planted. Known on Galiano only from eight observations of cultivated trees, from 2016 to 2023, and from Harvey Janszen's lists of 2003 and of the Galiano BioBlitz of 2017, which give no place and are taken to be of planted trees. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-58722,Pinus sylvestris,known only from plants marked as captive or cultivated on iNaturalist
-54522,Pisum sativum,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from one record in a garden and two observations of cultivated plants, all in 2018. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-57287,Plectritis macrocera,"Rejected; doubtful report. Likely Plectritis congesta ssp. brachystemon, abundant on Bodega Ridge (May 13, 2004), misreported as P. macrocera. Known only from H. Janszen's list of 2003, which has it for Galiano with a question mark. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-47570,Populus alba,non-established
-name:Populus trichocarpa × deltoides,Populus trichocarpa × deltoides,"Non-established. Known on Galiano only from the plant inventory of the Millard Learning Centre (Erickson, 2012), as a likely hybrid, marked to be checked. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-170939,Populus × canescens,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from one observation, in 2021. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-56136,Primula vulgaris,known only from plants marked as captive or cultivated on iNaturalist
+61963,Oxalis debilis,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+62831,Persea americana,cultivated (iNaturalist)
+58185,Phacelia tanacetifolia,"Non-established (E-Flora BC); garden escape –QC (A. Simon, 2026-12-25)"
+52468,Philadelphus coronarius,cultivated (iNaturalist)
+181681,Photinia × fraseri,cultivated (iNaturalist)
+58722,Pinus sylvestris,cultivated (iNaturalist)
+57287,Plectritis macrocera,"Rejected; abundant on Bodega Ridge May 13, 2004; likely Plectritis congesta ssp. brachystemon misreported as P. macrocera (A. Simon, 2026-12-25)"
+name:Populus trichocarpa × deltoides,Populus trichocarpa × deltoides,"Non-established (A. Simon, 2026-12-26)"
+170939,Populus × canescens,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+56136,Primula vulgaris,cultivated (iNaturalist)
 63735,Prunus domestica,non-established
-name:Prunus dulcis,Prunus dulcis,"Non-established; planted. Known on Galiano only from one record in a garden, in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-127529,Prunus lusitanica,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano from two observations, in 2022 and 2024, the first of a cultivated plant. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-56133,Quercus robur,known only from plants marked as captive or cultivated on iNaturalist
-51251,Rheum rhabarbarum,"Non-established; likely adventive. Known on Galiano only from A. Wright's list at the Galiano BioBlitz of 2017, which gives no place. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-57360,Rhododendron macrophyllum,known only from plants marked as captive or cultivated on iNaturalist
-83059,Rhododendron maximum,known only from plants marked as captive or cultivated on iNaturalist
-60365,Rhododendron ponticum ponticum,known only from plants marked as captive or cultivated on iNaturalist
-54430,Ribes nigrum,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from two observations, in 2018 and 2025, the first of a cultivated plant. Excluded by the curator's decision (A. Simon, 2026-12-25)"
+name:Prunus dulcis,Prunus dulcis,"Non-established; planted (A. Simon, 2026-12-26)"
+56133,Quercus robur,cultivated (iNaturalist)
+51251,Rheum rhabarbarum,"Non-established; likely adventive (A. Simon, 2026-12-26)"
+83059,Rhododendron maximum,cultivated (iNaturalist)
+60365,Rhododendron ponticum ssp. ponticum,cultivated (iNaturalist)
 78882,Rosa multiflora,non-established
-78885,Rosa pisocarpa,"Rejected; doubtful report. Known on Galiano only from an entry as Rosa cf pisocarpa in the Pebble Beach plant list of 1998 and one observation, in 2025, not confirmed. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-54436,Rubus idaeus,known only from plants marked as captive or cultivated on iNaturalist
-636795,Salvia rosmarinus,"Non-established; planted. Known on Galiano only from cultivated plants and one record on a garden terrace, in 2018. Kept as planted by the curator's decision (A. Simon, 2026-12-24)"
-765394,Sambucus nigra,known only from plants marked as captive or cultivated on iNaturalist
+54436,Rubus idaeus,cultivated (iNaturalist)
+765394,Sambucus nigra,cultivated (iNaturalist)
 53778,Santolina chamaecyparissus,non-established
-244100,Scilla luciliae,"Non-established; on E-Flora BC's list of plants not established in the province, as Chionodoxa luciliae. Known on Galiano from two observations, in 2016. Flowers big (3.5 cm) in S. luciliae; if smaller, S. forbesii. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-79030,Sedum oreganum,"Rejected; doubtful report. Known on Galiano only from a survey of Mount Sutil in 2016 (R. Zich). Excluded by the curator's decision (A. Simon, 2026-12-26)"
-47372,Sequoia sempervirens,known only from plants marked as captive or cultivated on iNaturalist
-59567,Sequoiadendron giganteum,"Non-established; planted. Known on Galiano only from one observation of a cultivated plant, in 2022, and the survey of Quadra Hill in 2023. Excluded by the curator's decision (A. Simon, 2026-12-26)"
-359466,Silaum silaus,"Non-established; “waif from Eurasia” (F. Lomer). Known on Galiano only from a single clump on an old soil pile at Lions Park (F. Lomer 13439, 2023). Excluded by the curator's decision (A. Simon, 2026-12-26)"
-49918,Sisyrinchium bellum,known only from plants marked as captive or cultivated on iNaturalist
-128909,Skimmia japonica,"Non-established; planted. Known on Galiano only from one record on a garden terrace and one observation of a cultivated plant, both in 2018. Excluded by the curator's decision (A. Simon, 2026-12-26)"
+79030,Sedum oreganum,"Rejected; doubtful report (A. Simon, 2026-12-26)"
+359466,Silaum silaus,"Non-established; waif (F. Lomer) (A. Simon, 2026-12-26)"
+49918,Sisyrinchium bellum,cultivated (iNaturalist)
 48583,Sorbus sitchensis,Rejected; name misapplied to S. aucuparia
-47406,Spartium junceum,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from one observation, in 2024. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-169474,Symphyotrichum novi-belgii,"Non-established; on E-Flora BC's list of plants not established in the province. Reported from Galiano in 2020, but with no record now known to support it. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-326761,Thymus × citriodorus,known only from plants marked as captive or cultivated on iNaturalist
-128848,Tolmiea menziesii,"Rejected; doubtful report. Likely misreported (= Tellima grandiflora?). Reported once, at the Galiano BioBlitz of 27 May 2017, with no specimen, photograph or other record known to support it. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-169856,Trachelospermum jasminoides,known only from plants marked as captive or cultivated on iNaturalist
-130991,Tradescantia virginiana,known only from plants marked as captive or cultivated on iNaturalist
-49463,Trillium ovatum,known only from plants marked as captive or cultivated on iNaturalist
-51085,Triteleia laxa,known only from plants marked as captive or cultivated on iNaturalist
-54329,Tropaeolum majus,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from four records in a garden and an orchard and one observation of a cultivated plant, all in 2018. Excluded by the curator's decision (A. Simon, 2026-12-25)"
+47406,Spartium junceum,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+326761,Thymus × citriodorus,cultivated (iNaturalist)
+128848,Tolmiea menziesii,"Rejected; Likely misreported (=Tellima grandiflora?) (A. Simon, 2026-12-25)"
+169856,Trachelospermum jasminoides,cultivated (iNaturalist)
+130991,Tradescantia virginiana,cultivated (iNaturalist)
+49463,Trillium ovatum,cultivated (iNaturalist)
 79461,Ulmus minor,non-established
-56160,Valeriana officinalis,known only from plants marked as captive or cultivated on iNaturalist
-123050,Vallisneria americana,"Rejected; doubtful report. Known on Galiano only from four observations, in May 2025. Excluded by the curator's decision (A. Simon, 2026-12-26)"
+56160,Valeriana officinalis,cultivated (iNaturalist)
 124741,Viburnum lantana,Non-established
-55969,Viburnum opulus,non-established
-205878,Viburnum opulus americanum,known only from plants marked as captive or cultivated on iNaturalist
-82666,Viburnum tinus,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano from five observations, 2015 to 2025. Excluded by the curator's decision (A. Simon, 2026-12-25)"
-171203,Viola × wittrockiana,"Non-established; on E-Flora BC's list of plants not established in the province. Known on Galiano only from one record in a farm field, in 2018, and one observation of a cultivated plant, in 2022. Excluded by the curator's rule for the plants on that list (A. Simon, 2026-12-25)"
-81605,Yucca filamentosa,known only from plants marked as captive or cultivated on iNaturalist
-1515671,× Hesperotropsis leylandii,known only from plants marked as captive or cultivated on iNaturalist
+205878,Viburnum opulus var. americanum,cultivated (iNaturalist)
+81605,Yucca filamentosa,cultivated (iNaturalist)
+1515671,× Hesperotropsis leylandii,cultivated (iNaturalist)
+239653,Brassica oleracea capitata,non-established
+53403,Genista monspessulana,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"
+169474,Symphyotrichum novi-belgii,"Non-established (E-Flora BC) (A. Simon, 2026-12-25)"

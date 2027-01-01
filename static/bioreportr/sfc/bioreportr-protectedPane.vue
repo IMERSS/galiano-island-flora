@@ -999,7 +999,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <section class="mxcw-pa-card-summary" data-key="" style="--pa-colour: #eefaff">
 <h3 class="mxcw-pa-summary-title">All protected and conserved areas</h3>
-<p class="mxcw-pa-summary-text">Based on our current knowledge, 84 percent of the 449 native vascular plant species known to the island have been reported within its protected and conserved areas, from provincial parks and its ecological reserve to the lands held by the Galiano Conservancy Association, the Islands Trust Conservancy, the Galiano Club and other conservancies. The other 70 have so far been recorded only outside them.</p>
+<p class="mxcw-pa-summary-text">Based on our current knowledge, 83 percent of the 446 native vascular plant species known to the island have been reported within its protected and conserved areas, from provincial parks and its ecological reserve to the lands held by the Galiano Conservancy Association, the Islands Trust Conservancy, the Galiano Club and other conservancies. The other 78 have so far been recorded only outside them.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat">
 <b>25</b>
@@ -1010,8 +1010,8 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>hectares</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Protected areas · native species" role="button" tabindex="0">
-<b>379</b>
-<span>native species · 84% of the native flora</span>
+<b>368</b>
+<span>native species · 83% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Protected areas · species of conservation concern" role="button" tabindex="0">
 <b>11</b>
@@ -1021,12 +1021,12 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </section>
 <section class="mxcw-pa-card-summary" data-key="Unprotected native plant diversity" hidden style="--pa-colour: #e07a5f">
 <h3 class="mxcw-pa-summary-title">Unprotected native plant diversity</h3>
-<p class="mxcw-pa-summary-subtitle">70 species · 121 records</p>
-<p class="mxcw-pa-summary-text">70 native species, 16 percent of the native plant diversity known to the island, have so far been reported only outside its protected and conserved areas. The map's grid shows where their records lie - the places where protection does not yet reach this part of the flora, or where it has yet to be looked for within the protected areas.</p>
+<p class="mxcw-pa-summary-subtitle">78 species · 145 records</p>
+<p class="mxcw-pa-summary-text">78 native species have so far been reported only outside protected and conserved areas. The grid on the map shows where they have been recorded.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Unprotected native plant diversity" role="button" tabindex="0">
-<b>70</b>
-<span>native species · 16% of the native flora</span>
+<b>78</b>
+<span>native species · 17% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Unprotected native plant diversity · species of conservation concern" role="button" tabindex="0">
 <b>2</b>
@@ -1037,10 +1037,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Ecological reserve" hidden style="--pa-colour: #decb90">
 <h3 class="mxcw-pa-summary-title">Ecological reserve</h3>
 <p class="mxcw-pa-summary-subtitle">1 area · 25 hectares</p>
-<p class="mxcw-pa-summary-text">The ecological reserve holds 25 percent of the native plant diversity known to the island: 111 of its 449 native vascular plant species have been reported within it.</p>
+<p class="mxcw-pa-summary-text">113 of the 446 native vascular plant species have been reported within the ecological reserve.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Ecological reserve · native species" role="button" tabindex="0">
-<b>111</b>
+<b>113</b>
 <span>native species · 25% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1048,11 +1048,11 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Ecological reserve · found in no other category" role="button" tabindex="0">
-<b>28</b>
+<b>29</b>
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>468</b>
+<b>476</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1060,22 +1060,22 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Provincial park" hidden style="--pa-colour: #8cc084">
 <h3 class="mxcw-pa-summary-title">Provincial parks</h3>
 <p class="mxcw-pa-summary-subtitle">5 areas · 665 hectares</p>
-<p class="mxcw-pa-summary-text">Provincial parks hold 56 percent of the native plant diversity known to the island: 253 of its 449 native vascular plant species have been reported within them.</p>
+<p class="mxcw-pa-summary-text">256 of the 446 native vascular plant species have been reported within provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Provincial park · native species" role="button" tabindex="0">
-<b>253</b>
-<span>native species · 56% of the native flora</span>
+<b>256</b>
+<span>native species · 57% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Provincial park · species of conservation concern" role="button" tabindex="0">
 <b>7</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Provincial park · found in no other category" role="button" tabindex="0">
-<b>41</b>
+<b>46</b>
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>3,707</b>
+<b>4,071</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1084,15 +1084,15 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <ol class="mxcw-pa-richest">
 <li>
 <span class="mxcw-pa-link" data-select="Bodega Ridge Park" role="button" tabindex="0">Bodega Ridge Park</span>
-<b>151</b>
+<b>157</b>
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="Montague Harbour Marine Park" role="button" tabindex="0">Montague Harbour Marine Park</span>
-<b>149</b>
+<b>152</b>
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="Dionisio Point Park" role="button" tabindex="0">Dionisio Point Park</span>
-<b>121</b>
+<b>124</b>
 </li>
 </ol>
 </div>
@@ -1100,22 +1100,22 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Regional park" hidden style="--pa-colour: #4fae98">
 <h3 class="mxcw-pa-summary-title">Regional park</h3>
 <p class="mxcw-pa-summary-subtitle">1 area · 25 hectares</p>
-<p class="mxcw-pa-summary-text">The regional park holds 14 percent of the native plant diversity known to the island: 65 of its 449 native vascular plant species have been reported within it.</p>
+<p class="mxcw-pa-summary-text">68 of the 446 native vascular plant species have been reported within the regional park.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Regional park · native species" role="button" tabindex="0">
-<b>65</b>
-<span>native species · 14% of the native flora</span>
+<b>68</b>
+<span>native species · 15% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Regional park · species of conservation concern" role="button" tabindex="0">
 <b>1</b>
 <span>species of conservation concern</span>
 </div>
-<div class="mxcw-pa-stat" data-select="Regional park · found in no other category" role="button" tabindex="0">
-<b>1</b>
+<div class="mxcw-pa-stat">
+<b>0</b>
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>150</b>
+<b>167</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1123,22 +1123,22 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <section class="mxcw-pa-card-summary" data-key="Private conservation land" hidden style="--pa-colour: #a593d8">
 <h3 class="mxcw-pa-summary-title">Private conservation lands</h3>
 <p class="mxcw-pa-summary-subtitle">18 areas · 713 hectares</p>
-<p class="mxcw-pa-summary-text">Private conservation lands hold 68 percent of the native plant diversity known to the island: 304 of its 449 native vascular plant species have been reported within them.</p>
+<p class="mxcw-pa-summary-text">286 of the 446 native vascular plant species have been reported within private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Private conservation land · native species" role="button" tabindex="0">
-<b>304</b>
-<span>native species · 68% of the native flora</span>
+<b>286</b>
+<span>native species · 64% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Private conservation land · species of conservation concern" role="button" tabindex="0">
-<b>8</b>
+<b>9</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Private conservation land · found in no other category" role="button" tabindex="0">
-<b>69</b>
+<b>55</b>
 <span>species reported in no other category</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>5,266</b>
+<b>4,656</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1147,15 +1147,15 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <ol class="mxcw-pa-richest">
 <li>
 <span class="mxcw-pa-link" data-select="Galiano Ecological Learning Centre" role="button" tabindex="0">Galiano Ecological Learning Centre</span>
-<b>204</b>
-</li>
-<li>
-<span class="mxcw-pa-link" data-select="Mt. Sutil" role="button" tabindex="0">Mt. Sutil</span>
-<b>168</b>
+<b>201</b>
 </li>
 <li>
 <span class="mxcw-pa-link" data-select="Bluffs Park" role="button" tabindex="0">Bluffs Park</span>
-<b>154</b>
+<b>143</b>
+</li>
+<li>
+<span class="mxcw-pa-link" data-select="Mount Galiano Park" role="button" tabindex="0">Mount Galiano Park</span>
+<b>107</b>
 </li>
 </ol>
 </div>
@@ -1166,10 +1166,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Bellhouse Park</h3>
 <p class="mxcw-pa-summary-subtitle">Provincial park · 3 hectares</p>
-<p class="mxcw-pa-summary-text">80 native species, 18 percent of the native plant diversity known to the island, have been reported within Bellhouse Park, the 4th richest of its 5 provincial parks.</p>
+<p class="mxcw-pa-summary-text">82 native species have been reported within Bellhouse Park, the 4th richest of the 5 provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Bellhouse Park · native species" role="button" tabindex="0">
-<b>80</b>
+<b>82</b>
 <span>native species · 18% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1177,7 +1177,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>700</b>
+<b>758</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1188,18 +1188,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Bluffs Park</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Galiano Club · 139 hectares</p>
-<p class="mxcw-pa-summary-text">154 native species, 34 percent of the native plant diversity known to the island, have been reported within Bluffs Park, the 3rd richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">143 native species have been reported within Bluffs Park, the 2nd richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Bluffs Park · native species" role="button" tabindex="0">
-<b>154</b>
-<span>native species · 34% of the native flora</span>
+<b>143</b>
+<span>native species · 32% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Bluffs Park · species of conservation concern" role="button" tabindex="0">
 <b>2</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,096</b>
+<b>1,079</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1210,18 +1210,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Bodega Ridge Park</h3>
 <p class="mxcw-pa-summary-subtitle">Provincial park · 397 hectares</p>
-<p class="mxcw-pa-summary-text">151 native species, 34 percent of the native plant diversity known to the island, have been reported within Bodega Ridge Park, the richest of its 5 provincial parks.</p>
+<p class="mxcw-pa-summary-text">157 native species have been reported within Bodega Ridge Park, the richest of the 5 provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Bodega Ridge Park · native species" role="button" tabindex="0">
-<b>151</b>
-<span>native species · 34% of the native flora</span>
+<b>157</b>
+<span>native species · 35% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Bodega Ridge Park · species of conservation concern" role="button" tabindex="0">
 <b>4</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,057</b>
+<b>1,163</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1232,18 +1232,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Collinson Point Park</h3>
 <p class="mxcw-pa-summary-subtitle">Provincial park · 23 hectares</p>
-<p class="mxcw-pa-summary-text">37 native species, 8 percent of the native plant diversity known to the island, have been reported within Collinson Point Park, the 5th richest of its 5 provincial parks.</p>
+<p class="mxcw-pa-summary-text">40 native species have been reported within Collinson Point Park, the 5th richest of the 5 provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Collinson Point Park · native species" role="button" tabindex="0">
-<b>37</b>
-<span>native species · 8% of the native flora</span>
+<b>40</b>
+<span>native species · 9% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Collinson Point Park · species of conservation concern" role="button" tabindex="0">
 <b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>70</b>
+<b>75</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1254,18 +1254,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Dionisio Point Park</h3>
 <p class="mxcw-pa-summary-subtitle">Provincial park · 141 hectares</p>
-<p class="mxcw-pa-summary-text">121 native species, 27 percent of the native plant diversity known to the island, have been reported within Dionisio Point Park, the 3rd richest of its 5 provincial parks.</p>
+<p class="mxcw-pa-summary-text">124 native species have been reported within Dionisio Point Park, the 3rd richest of the 5 provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Dionisio Point Park · native species" role="button" tabindex="0">
-<b>121</b>
-<span>native species · 27% of the native flora</span>
+<b>124</b>
+<span>native species · 28% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Dionisio Point Park · species of conservation concern" role="button" tabindex="0">
 <b>3</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>434</b>
+<b>510</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1276,18 +1276,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Finlay Lake Nature Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Galiano Conservancy Association · 7 hectares</p>
-<p class="mxcw-pa-summary-text">5 native species, 1 percent of the native plant diversity known to the island, have been reported within Finlay Lake Nature Reserve, the 15th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">7 native species have been reported within Finlay Lake Nature Reserve, the 15th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Finlay Lake Nature Reserve · native species" role="button" tabindex="0">
-<b>5</b>
-<span>native species · 1% of the native flora</span>
+<b>7</b>
+<span>native species · 2% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
 <b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>5</b>
+<b>7</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1298,10 +1298,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Galiano Ecological Learning Centre</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Galiano Conservancy Association · 76 hectares</p>
-<p class="mxcw-pa-summary-text">204 native species, 45 percent of the native plant diversity known to the island, have been reported within Galiano Ecological Learning Centre, the richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">201 native species have been reported within Galiano Ecological Learning Centre, the richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Galiano Ecological Learning Centre · native species" role="button" tabindex="0">
-<b>204</b>
+<b>201</b>
 <span>native species · 45% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Galiano Ecological Learning Centre · species of conservation concern" role="button" tabindex="0">
@@ -1309,7 +1309,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,783</b>
+<b>1,817</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1320,18 +1320,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Galiano Heritage Forest DL 30 &amp; DL 31</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Galiano Club · 78 hectares</p>
-<p class="mxcw-pa-summary-text">47 native species, 10 percent of the native plant diversity known to the island, have been reported within Galiano Heritage Forest DL 30 &amp; DL 31, the 9th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">52 native species have been reported within Galiano Heritage Forest DL 30 &amp; DL 31, the 8th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Galiano Heritage Forest DL 30 & DL 31 · native species" role="button" tabindex="0">
-<b>47</b>
-<span>native species · 10% of the native flora</span>
+<b>52</b>
+<span>native species · 12% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Galiano Heritage Forest DL 30 & DL 31 · species of conservation concern" role="button" tabindex="0">
 <b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>137</b>
+<b>147</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1342,10 +1342,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Galiano Heritage Forest DL 32</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Galiano Club · 48 hectares</p>
-<p class="mxcw-pa-summary-text">1 native species, 0 percent of the native plant diversity known to the island, have been reported within Galiano Heritage Forest DL 32, the 17th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">2 native species have been reported within Galiano Heritage Forest DL 32, the 16th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Galiano Heritage Forest DL 32 · native species" role="button" tabindex="0">
-<b>1</b>
+<b>2</b>
 <span>native species · 0% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1353,7 +1353,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1</b>
+<b>2</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1364,18 +1364,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Galiano Island - Qw'xwulwis - Cable Bay</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Nature Trust of British Columbia · 27 hectares</p>
-<p class="mxcw-pa-summary-text">29 native species, 6 percent of the native plant diversity known to the island, have been reported within Galiano Island - Qw'xwulwis - Cable Bay, the 11th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">12 native species have been reported within Galiano Island - Qw'xwulwis - Cable Bay, the 14th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Galiano Island - Qw'xwulwis - Cable Bay · native species" role="button" tabindex="0">
-<b>29</b>
-<span>native species · 6% of the native flora</span>
+<b>12</b>
+<span>native species · 3% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
 <b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>100</b>
+<b>19</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1386,10 +1386,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Galiano Island Ecological Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Ecological reserve · 25 hectares</p>
-<p class="mxcw-pa-summary-text">111 native species, 25 percent of the native plant diversity known to the island, have been reported within Galiano Island Ecological Reserve.</p>
+<p class="mxcw-pa-summary-text">113 native species have been reported within Galiano Island Ecological Reserve.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Galiano Island Ecological Reserve · native species" role="button" tabindex="0">
-<b>111</b>
+<b>113</b>
 <span>native species · 25% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1397,7 +1397,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>468</b>
+<b>476</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1408,18 +1408,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Great Beaver Swamp Nature Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Galiano Conservancy Association · 18 hectares</p>
-<p class="mxcw-pa-summary-text">33 native species, 7 percent of the native plant diversity known to the island, have been reported within Great Beaver Swamp Nature Reserve, the 10th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">41 native species have been reported within Great Beaver Swamp Nature Reserve, the 9th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Great Beaver Swamp Nature Reserve · native species" role="button" tabindex="0">
-<b>33</b>
-<span>native species · 7% of the native flora</span>
+<b>41</b>
+<span>native species · 9% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Great Beaver Swamp Nature Reserve · species of conservation concern" role="button" tabindex="0">
 <b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>109</b>
+<b>127</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1430,7 +1430,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Laughlin Lake</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Galiano Conservancy Association · 11 hectares</p>
-<p class="mxcw-pa-summary-text">82 native species, 18 percent of the native plant diversity known to the island, have been reported within Laughlin Lake, the 7th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">82 native species have been reported within Laughlin Lake, the 5th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Laughlin Lake · native species" role="button" tabindex="0">
 <b>82</b>
@@ -1441,7 +1441,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>356</b>
+<b>357</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1452,7 +1452,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Laughlin Lake Nature Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Islands Trust Conservancy · 1 hectares</p>
-<p class="mxcw-pa-summary-text">2 native species, 0 percent of the native plant diversity known to the island, have been reported within Laughlin Lake Nature Reserve, the 16th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">2 native species have been reported within Laughlin Lake Nature Reserve, the 16th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Laughlin Lake Nature Reserve · native species" role="button" tabindex="0">
 <b>2</b>
@@ -1474,18 +1474,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Matthews Point Regional Park</h3>
 <p class="mxcw-pa-summary-subtitle">Regional park · 25 hectares</p>
-<p class="mxcw-pa-summary-text">65 native species, 14 percent of the native plant diversity known to the island, have been reported within Matthews Point Regional Park.</p>
+<p class="mxcw-pa-summary-text">68 native species have been reported within Matthews Point Regional Park.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Matthews Point Regional Park · native species" role="button" tabindex="0">
-<b>65</b>
-<span>native species · 14% of the native flora</span>
+<b>68</b>
+<span>native species · 15% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Matthews Point Regional Park · species of conservation concern" role="button" tabindex="0">
 <b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>150</b>
+<b>167</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1496,10 +1496,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Mid-Island Protected Network DL58</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Islands Trust Conservancy · 40 hectares</p>
-<p class="mxcw-pa-summary-text">26 native species, 6 percent of the native plant diversity known to the island, have been reported within Mid-Island Protected Network DL58, the 13th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">25 native species have been reported within Mid-Island Protected Network DL58, the 13th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Mid-Island Protected Network DL58 · native species" role="button" tabindex="0">
-<b>26</b>
+<b>25</b>
 <span>native species · 6% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1507,7 +1507,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>29</b>
+<b>28</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1518,18 +1518,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Montague Harbour Marine Park</h3>
 <p class="mxcw-pa-summary-subtitle">Provincial park · 102 hectares</p>
-<p class="mxcw-pa-summary-text">149 native species, 33 percent of the native plant diversity known to the island, have been reported within Montague Harbour Marine Park, the 2nd richest of its 5 provincial parks.</p>
+<p class="mxcw-pa-summary-text">152 native species have been reported within Montague Harbour Marine Park, the 2nd richest of the 5 provincial parks.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Montague Harbour Marine Park · native species" role="button" tabindex="0">
-<b>149</b>
-<span>native species · 33% of the native flora</span>
+<b>152</b>
+<span>native species · 34% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Montague Harbour Marine Park · species of conservation concern" role="button" tabindex="0">
 <b>1</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1,446</b>
+<b>1,565</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1540,18 +1540,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Mount Galiano Park</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · The Galiano Club · 81 hectares</p>
-<p class="mxcw-pa-summary-text">101 native species, 22 percent of the native plant diversity known to the island, have been reported within Mount Galiano Park, the 4th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">107 native species have been reported within Mount Galiano Park, the 3rd richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Mount Galiano Park · native species" role="button" tabindex="0">
-<b>101</b>
-<span>native species · 22% of the native flora</span>
+<b>107</b>
+<span>native species · 24% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Mount Galiano Park · species of conservation concern" role="button" tabindex="0">
 <b>2</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>233</b>
+<b>318</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1562,18 +1562,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Mt. Sutil</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Galiano Conservancy Association · 17 hectares</p>
-<p class="mxcw-pa-summary-text">168 native species, 37 percent of the native plant diversity known to the island, have been reported within Mt. Sutil, the 2nd richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">85 native species have been reported within Mt. Sutil, the 4th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Mt. Sutil · native species" role="button" tabindex="0">
-<b>168</b>
-<span>native species · 37% of the native flora</span>
+<b>85</b>
+<span>native species · 19% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Mt. Sutil · species of conservation concern" role="button" tabindex="0">
 <b>3</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>787</b>
+<b>310</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1584,10 +1584,10 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Mt. Sutil, Galiano Island</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · BC Parks Foundation · 4 hectares</p>
-<p class="mxcw-pa-summary-text">1 native species, 0 percent of the native plant diversity known to the island, have been reported within Mt. Sutil, Galiano Island, the 17th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">2 native species have been reported within Mt. Sutil, Galiano Island, the 16th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Mt. Sutil, Galiano Island · native species" role="button" tabindex="0">
-<b>1</b>
+<b>2</b>
 <span>native species · 0% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
@@ -1595,7 +1595,7 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>1</b>
+<b>2</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1606,18 +1606,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Pebble Beach Nature Reserve (DL 63)</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Galiano Conservancy Association · 62 hectares</p>
-<p class="mxcw-pa-summary-text">82 native species, 18 percent of the native plant diversity known to the island, have been reported within Pebble Beach Nature Reserve (DL 63), the 7th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">74 native species have been reported within Pebble Beach Nature Reserve (DL 63), the 6th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Pebble Beach Nature Reserve (DL 63) · native species" role="button" tabindex="0">
-<b>82</b>
-<span>native species · 18% of the native flora</span>
+<b>74</b>
+<span>native species · 17% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
 <b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>193</b>
+<b>165</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1628,18 +1628,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Quadra Hill Nature Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Galiano Conservancy Association · 47 hectares</p>
-<p class="mxcw-pa-summary-text">85 native species, 19 percent of the native plant diversity known to the island, have been reported within Quadra Hill Nature Reserve, the 6th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">60 native species have been reported within Quadra Hill Nature Reserve, the 7th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Quadra Hill Nature Reserve · native species" role="button" tabindex="0">
-<b>85</b>
-<span>native species · 19% of the native flora</span>
+<b>60</b>
+<span>native species · 13% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
 <b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>151</b>
+<b>92</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1650,18 +1650,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Retreat Island Nature Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Galiano Conservancy Association · 2 hectares</p>
-<p class="mxcw-pa-summary-text">27 native species, 6 percent of the native plant diversity known to the island, have been reported within Retreat Island Nature Reserve, the 12th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">29 native species have been reported within Retreat Island Nature Reserve, the 11th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Retreat Island Nature Reserve · native species" role="button" tabindex="0">
-<b>27</b>
-<span>native species · 6% of the native flora</span>
+<b>29</b>
+<span>native species · 7% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
 <b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>73</b>
+<b>90</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1672,18 +1672,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Talking Trees Nature Reserve</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Galiano Conservancy Association · 42 hectares</p>
-<p class="mxcw-pa-summary-text">20 native species, 4 percent of the native plant diversity known to the island, have been reported within Talking Trees Nature Reserve, the 14th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">37 native species have been reported within Talking Trees Nature Reserve, the 10th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Talking Trees Nature Reserve · native species" role="button" tabindex="0">
-<b>20</b>
-<span>native species · 4% of the native flora</span>
+<b>37</b>
+<span>native species · 8% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat">
 <b>0</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>29</b>
+<b>52</b>
 <span>records of native species</span>
 </div>
 </div>
@@ -1694,18 +1694,18 @@ bioreportr.protectedAreas.showSelection = function (selectedRegion, baseRegion, 
 </nav>
 <h3 class="mxcw-pa-summary-title">Trincomali Nature Sanctuary</h3>
 <p class="mxcw-pa-summary-subtitle">Private conservation land · Islands Trust Conservancy · 14 hectares</p>
-<p class="mxcw-pa-summary-text">90 native species, 20 percent of the native plant diversity known to the island, have been reported within Trincomali Nature Sanctuary, the 5th richest of its 18 private conservation lands.</p>
+<p class="mxcw-pa-summary-text">29 native species have been reported within Trincomali Nature Sanctuary, the 11th richest of the 18 private conservation lands.</p>
 <div class="mxcw-pa-stats">
 <div class="mxcw-pa-stat" data-select="Trincomali Nature Sanctuary · native species" role="button" tabindex="0">
-<b>90</b>
-<span>native species · 20% of the native flora</span>
+<b>29</b>
+<span>native species · 7% of the native flora</span>
 </div>
 <div class="mxcw-pa-stat" data-select="Trincomali Nature Sanctuary · species of conservation concern" role="button" tabindex="0">
-<b>1</b>
+<b>2</b>
 <span>species of conservation concern</span>
 </div>
 <div class="mxcw-pa-stat">
-<b>181</b>
+<b>42</b>
 <span>records of native species</span>
 </div>
 </div>

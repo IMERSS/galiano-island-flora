@@ -1,17 +1,18 @@
 scientificName,eventDate,recordedBy,occurrenceID,catalogNumber,decimalLatitude,decimalLongitude
-Acer macrophyllum,2023-05-29,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/164585886,164585886,48.85984,-123.33936
-Acer macrophyllum,2023-05-29,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/164585888,164585888,48.859375,-123.336235
+Acer macrophyllum,2023-05-29,Jackson W.F. Chu,https://www.inaturalist.org/observations/164585886,164585886,48.85984,-123.33936
+Acer macrophyllum,2023-05-29,Jackson W.F. Chu,https://www.inaturalist.org/observations/164585888,164585888,48.859375,-123.336235
 Acer macrophyllum,2025-05-18,leewarren,https://www.inaturalist.org/observations/284119708,284119708,48.8599333333,-123.3282
 Acer macrophyllum,2025-05-18,leewarren,https://www.inaturalist.org/observations/284119709,284119709,48.86095,-123.3335
 Acer macrophyllum,2025-05-18,leewarren,https://www.inaturalist.org/observations/284119716,284119716,48.8610916667,-123.3341527778
 Acer macrophyllum,2025-06-20,Brian Starzomski,https://www.inaturalist.org/observations/295550999,295550999,48.8599090001,-123.340134
+Acer macrophyllum,2026-03-30,Ian Cruickshank,https://www.inaturalist.org/observations/346354949,346354949,48.8597716667,-123.3406
 Achlys triphylla,2019-05-07,gsabraham,https://www.inaturalist.org/observations/24870726,24870726,48.8905859637,-123.4067457403
 Aesculus hippocastanum,2025-05-09,Adiella Manduri,https://www.inaturalist.org/observations/279819983,279819983,48.9022578812,-123.3403545416
 Agoseris heterophylla ssp. heterophylla,1961-05-08,James A. Calder | K.T. MacKay,V103326,V103326,48.916667,-123.333333
 Agoseris heterophylla ssp. heterophylla,1988-04-23,Gerald B. Straley,V194354,V194354,48.916667,-123.333333
 Arbutus menziesii,2017-02-13,glasskat,https://www.inaturalist.org/observations/5108068,5108068,48.8985809704,-123.4094238281
-Arbutus menziesii,2022-03-20,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/109104049,109104049,48.859444,-123.346695
-Arbutus menziesii,2022-03-20,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/109104050,109104050,48.858757,-123.34877
+Arbutus menziesii,2022-03-20,Jackson W.F. Chu,https://www.inaturalist.org/observations/109104049,109104049,48.859444,-123.346695
+Arbutus menziesii,2022-03-20,Jackson W.F. Chu,https://www.inaturalist.org/observations/109104050,109104050,48.858757,-123.34877
 Arbutus menziesii,2024-02-19,Laura,https://www.inaturalist.org/observations/199930152,199930152,48.859707,-123.3266579722
 Arbutus menziesii,2023-07-15,Sam,https://www.inaturalist.org/observations/203029067,203029067,48.873066,-123.300407
 Arbutus menziesii,2025-05-17,leewarren,https://www.inaturalist.org/observations/283857559,283857559,48.8574333333,-123.3500222222
@@ -23,28 +24,39 @@ Arbutus menziesii,2025-06-20,Brian Starzomski,https://www.inaturalist.org/observ
 Arbutus menziesii,2025-06-20,Brian Starzomski,https://www.inaturalist.org/observations/295551020,295551020,48.868168,-123.306679
 Arbutus menziesii,2025-09-28,Justin Chan,https://www.inaturalist.org/observations/318034859,318034859,48.85678,-123.35079
 Arbutus menziesii,2025-09-28,Justin Chan,https://www.inaturalist.org/observations/318034866,318034866,48.8587466667,-123.3481616667
+Arbutus menziesii,2026-02-14,leewarren,https://www.inaturalist.org/observations/343006357,343006357,48.8571194444,-123.3215027778
+Arbutus menziesii,2026-02-14,leewarren,https://www.inaturalist.org/observations/343006359,343006359,48.8570555556,-123.318025
+Arbutus menziesii,2026-05-21,kairune,https://www.inaturalist.org/observations/363854763,363854763,48.85603,-123.3502583333
+Arbutus menziesii,2026-07-17,Trevin Whiteley,https://www.inaturalist.org/observations/387431884,387431884,48.8758666667,-123.3122416667
 Argentina pacifica,1974-07-14,S. Keene,V104942,V104942,48.883333,-123.4
+Atriplex dioica,1989-10-08,B.A. Bennett,BABY-02988,BABY-02988,48.91667,-123.4667
+Atriplex dioica,1989-10-08,B.A. Bennett,BABY-02989,BABY-02989,48.91667,-123.4667
 Bellis perennis,1989-04-06,Gerald B. Straley | K. Wilf Nicholls,V197707,V197707,48.883333,-123.4
 Berberis aquifolium,2020-07-14,sylviehawkes,https://www.inaturalist.org/observations/53377536,53377536,48.931330102,-123.4875871518
 Berberis aquifolium,2025-09-25,kathq,https://www.inaturalist.org/observations/316616389,316616389,48.9328226965,-123.4928891435
 Berberis nervosa,2020-07-04,Jason Headley,https://www.inaturalist.org/observations/62010861,62010861,48.9755783333,-123.4510033333
+Berberis nervosa,2026-06-12,Max Bailey,https://www.inaturalist.org/observations/372005104,372005104,48.8939925979,-123.3974107097
 Bromus sterilis,1974-07-14,S. Keene,V104977,V104977,48.883333,-123.4
 Camassia leichtlinii ssp. suksdorfii,1961-05-08,James A. Calder | K.T. MacKay,V103416,V103416,48.933333,-123.5
-Carex leporina,1966-08-24,B. Turner | D. Barber,3172755,BABY-00131,49.01667,-123.5833
+Cardamine hirsuta,1961-05-08,"Calder, J.A. & MacKay, K.T.",4808,4808,49.016667,-123.583333
 Castilleja hispida,2025-05-06,David Clements,https://www.inaturalist.org/observations/279370120,279370120,48.9395263537,-123.5086243521
+Cirsium arvense,2026-07-19,bog_laurel,https://www.inaturalist.org/observations/383142289,383142289,48.946055,-123.5259633333
 Clarkia amoena,2025-06-13,insectelisabeth,https://www.inaturalist.org/observations/289475338,289475338,48.9427275726,-123.5179108009
 Claytonia perfoliata,2019-05-05,Geneviève Reynolds,https://www.inaturalist.org/observations/24690167,24690167,48.9691555556,-123.5085222222
 Corallorhiza maculata,2023-05-28,Scott Gilmore,https://www.inaturalist.org/observations/164423065,164423065,48.9022333333,-123.413155
-Cytisus scoparius,2023-05-29,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/164585875,164585875,48.852333,-123.35542
-Cytisus scoparius,2023-05-29,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/164585876,164585876,48.852722,-123.35518
-Cytisus scoparius,2023-05-29,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/164585891,164585891,48.858936,-123.3336
-Cytisus scoparius,2023-05-29,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/164585892,164585892,48.858795,-123.3329
-Cytisus scoparius,2023-05-29,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/164585893,164585893,48.857407,-123.32093
+Corallorhiza maculata,2026-05-26,ernthomson,https://www.inaturalist.org/observations/372022377,372022377,48.894845,-123.4002133333
+Cornus sericea ssp. occidentalis,2025-05-07,Adiella Manduri,https://www.inaturalist.org/observations/279327169,279327169,48.9034322728,-123.3412449679
+Cytisus scoparius,2023-05-29,Jackson W.F. Chu,https://www.inaturalist.org/observations/164585875,164585875,48.852333,-123.35542
+Cytisus scoparius,2023-05-29,Jackson W.F. Chu,https://www.inaturalist.org/observations/164585876,164585876,48.852722,-123.35518
+Cytisus scoparius,2023-05-29,Jackson W.F. Chu,https://www.inaturalist.org/observations/164585891,164585891,48.858936,-123.3336
+Cytisus scoparius,2023-05-29,Jackson W.F. Chu,https://www.inaturalist.org/observations/164585892,164585892,48.858795,-123.3329
+Cytisus scoparius,2023-05-29,Jackson W.F. Chu,https://www.inaturalist.org/observations/164585893,164585893,48.857407,-123.32093
 Cytisus scoparius,2024-02-19,Laura,https://www.inaturalist.org/observations/199930066,199930066,48.8602849722,-123.331394
 Cytisus scoparius,2025-05-17,leewarren,https://www.inaturalist.org/observations/283857561,283857561,48.8600305556,-123.3432222222
 Cytisus scoparius,2025-05-18,leewarren,https://www.inaturalist.org/observations/284119710,284119710,48.8594722222,-123.3196333333
 Delphinium menziesii,2018-04-27,Brian Starzomski,https://www.inaturalist.org/observations/11579050,11579050,48.8610583333,-123.3750383333
 Digitalis purpurea,2025-06-20,Brian Starzomski,https://www.inaturalist.org/observations/295550984,295550984,48.859375,-123.347206
+Echinochloa crus-galli,1989-10-08,B.A. Bennett,BABY-00467,BABY-00467,48.91667,-123.4667
 Epilobium minutum,1988-04-23,Gerald B. Straley,V194248,V194248,48.916667,-123.333333
 Eriophyllum lanatum var. leucophyllum,2025-05-11,David Clements,https://www.inaturalist.org/observations/280723573,280723573,48.927716082,-123.4756698271
 Erodium cicutarium,2025-04-17,Judith Lyn Arney,https://www.inaturalist.org/observations/271072682,271072682,48.9761303011,-123.444737792
@@ -55,6 +67,7 @@ Galium aparine,2019-05-05,Geneviève Reynolds,https://www.inaturalist.org/observ
 Gaultheria shallon,2025-12-19,Matthew Syvenky,https://www.inaturalist.org/observations/331580018,331580018,48.9580722222,-123.4433361111
 Gnaphalium palustre,1986-08-03,Gerald B. Straley,V190608,V190608,48.916667,-123.333333
 Goodyera oblongifolia,2022-10-12,Sara Gottlieb,https://www.inaturalist.org/observations/138563378,138563378,48.9765105612,-123.4953110762
+Goodyera oblongifolia,2026-07-13,fishers_finds,https://www.inaturalist.org/observations/381559734,381559734,49.0111416667,-123.5675416667
 Hedera helix,2019-05-04,Lori Weidenhammer,https://www.inaturalist.org/observations/24755393,24755393,48.8766993,-123.3151268
 Holodiscus discolor var. discolor,2025-06-20,Brian Starzomski,https://www.inaturalist.org/observations/295550979,295550979,48.860142,-123.341965
 Holodiscus discolor var. discolor,2025-06-20,Brian Starzomski,https://www.inaturalist.org/observations/295550991,295550991,48.8595090001,-123.336662
@@ -67,20 +80,24 @@ Lupinus bicolor,2019-05-04,Brian Starzomski,https://www.inaturalist.org/observat
 Lysichiton americanus,2025-05-06,David Clements,https://www.inaturalist.org/observations/279370129,279370129,48.9408349691,-123.509736524
 Montia fontana,2022-04-08,Caitlin Robinson,https://www.inaturalist.org/observations/111118469,111118469,48.87169667,-123.30827167
 Montia linearis,1988-04-23,Gerald B. Straley,V194247,V194247,48.916667,-123.333333
+Perideridia gairdneri,1989,Gerald B. Straley,20033042,NAS00605973,48.92,-123.33
 Perideridia gairdneri,1989-08-22,Gerald B. Straley,V200558,V200558,48.916667,-123.333333
 Pinus contorta ssp. contorta,2024-05-10,abbeyy888,https://www.inaturalist.org/observations/215424478,215424478,48.9112958632,-123.3698926144
 Polypodium glycyrrhiza,2023-05-14,Mike Keefer,https://www.inaturalist.org/observations/161860018,161860018,48.983305,-123.5294866667
+Polypodium glycyrrhiza,2024-12-23,Andrew Vickerson,https://www.inaturalist.org/observations/256023265,256023265,48.98233,-123.513445
 Primula hendersonii,2024-04-21,ssilverman,https://www.inaturalist.org/observations/208576837,208576837,49.0144840876,-123.5681776624
 Pseudotsuga menziesii var. menziesii,2019-08-09,Hannah Mews,https://www.inaturalist.org/observations/31481265,31481265,48.8610572057,-123.321321927
-Pseudotsuga menziesii var. menziesii,2022-03-20,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/109104042,109104042,48.860134,-123.3301
-Pseudotsuga menziesii var. menziesii,2022-04-18,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/111994733,111994733,48.862316,-123.310196
-Pseudotsuga menziesii var. menziesii,2022-04-18,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/111994770,111994770,48.86033,-123.34553
-Pseudotsuga menziesii var. menziesii,2023-05-29,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/164585873,164585873,48.85167325,-123.3557675
-Pseudotsuga menziesii var. menziesii,2023-05-29,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/164585887,164585887,48.85975,-123.33875
+Pseudotsuga menziesii var. menziesii,2022-03-20,Jackson W.F. Chu,https://www.inaturalist.org/observations/109104042,109104042,48.860134,-123.3301
+Pseudotsuga menziesii var. menziesii,2022-04-18,Jackson W.F. Chu,https://www.inaturalist.org/observations/111994733,111994733,48.862316,-123.310196
+Pseudotsuga menziesii var. menziesii,2022-04-18,Jackson W.F. Chu,https://www.inaturalist.org/observations/111994770,111994770,48.86033,-123.34553
+Pseudotsuga menziesii var. menziesii,2023-05-29,Jackson W.F. Chu,https://www.inaturalist.org/observations/164585873,164585873,48.85167325,-123.3557675
+Pseudotsuga menziesii var. menziesii,2023-05-29,Jackson W.F. Chu,https://www.inaturalist.org/observations/164585887,164585887,48.85975,-123.33875
 Pseudotsuga menziesii var. menziesii,2025-04-27,Aiva Noringseth,https://www.inaturalist.org/observations/275294632,275294632,48.859705,-123.340225
 Pseudotsuga menziesii var. menziesii,2025-05-03,lukabevanda,https://www.inaturalist.org/observations/279062886,279062886,48.8597866667,-123.3257533333
 Pseudotsuga menziesii var. menziesii,2025-06-20,Brian Starzomski,https://www.inaturalist.org/observations/295550973,295550973,48.860142,-123.341965
 Pseudotsuga menziesii var. menziesii,2025-10-02,Paige Whitehead,https://www.inaturalist.org/observations/318701643,318701643,48.8587944381,-123.333565382
+Pseudotsuga menziesii var. menziesii,2026-02-14,leewarren,https://www.inaturalist.org/observations/343006358,343006358,48.8571444444,-123.3169027778
+Pseudotsuga menziesii var. menziesii,2026-03-30,Ian Cruickshank,https://www.inaturalist.org/observations/346354968,346354968,48.8599333333,-123.3420416667
 Puccinellia nuttalliana,1975-07-18,T. Brayshaw,V097097,V097097,48.883333,-123.4
 Quercus garryana var. garryana,2025-05-06,Adiella Manduri,https://www.inaturalist.org/observations/279148565,279148565,48.9036041008,-123.3402163126
 Rosa gymnocarpa,2019-05-05,Geneviève Reynolds,https://www.inaturalist.org/observations/24690271,24690271,48.9636472222,-123.5112083333
@@ -99,30 +116,45 @@ Salicornia depressa,2006-06-30,Andy Lamb,PMLS2021:6,PMLS2021:6,49.01333,-123.583
 Sedum spathulifolium,2025-05-06,LunktheHunk,https://www.inaturalist.org/observations/279147256,279147256,48.9029181648,-123.3412507515
 Stachys chamissonis var. cooleyae,2022-10-12,Sara Gottlieb,https://www.inaturalist.org/observations/138563858,138563858,48.9636697818,-123.4828579925
 Symphoricarpos albus var. laevigatus,2021-07-26,David Blaeser,https://www.inaturalist.org/observations/88628300,88628300,48.8768107,-123.3156228
-Symphyotrichum chilense,1966-08-25,DB | BT,3172756,BABY-00566,49.01667,-123.5833
-Symphyotrichum subspicatum,1966-08-25,DB | BT,3172757,BABY-00561,49.01667,-123.5833
+Symphyotrichum chilense,1966-08-25,DB | BT,BABY-00566,BABY-00566,49.01667,-123.5833
+Symphyotrichum subspicatum,1966-08-25,DB | BT,BABY-00561,BABY-00561,49.01667,-123.5833
 Thuja plicata,2025-06-20,Brian Starzomski,https://www.inaturalist.org/observations/295550990,295550990,48.8595090001,-123.336662
-Tiarella trifoliata,2025-05-07,dianek13,https://www.inaturalist.org/observations/279399327,279399327,48.9420887031,-123.4477032394
+Thuja plicata,2026-05-21,kairune,https://www.inaturalist.org/observations/363853224,363853224,48.8589633333,-123.317055
+Thuja plicata,2026-05-21,kairune,https://www.inaturalist.org/observations/363853234,363853234,48.8590166667,-123.3172916667
 Toxicoscordion venenosum,2024-04-21,ssilverman,https://www.inaturalist.org/observations/208643161,208643161,49.0132434955,-123.5707639448
+Turritis glabra,1961-05-08,"Calder, J.A. & MacKay, K.T.",16877,16877,48.933333,-123.5
 Ulex europaeus,2022-06-28,figtwig,https://www.inaturalist.org/observations/124841912,124841912,48.8843134365,-123.3169145132
+Uropappus lindleyi,2003-04-30,F. Lomer,MG222202,CCDB-23364-D12,48.86,-123.33
 Urtica gracilis ssp. gracilis,2025-05-10,David Clements,https://www.inaturalist.org/observations/280069827,280069827,48.9846449774,-123.577416554
+Vaccinium ovatum,2026-02-19,juliekanuka,https://www.inaturalist.org/observations/348162886,348162886,48.8768466667,-123.3151166667
 Vaccinium parvifolium,2025-12-19,Matthew Syvenky,https://www.inaturalist.org/observations/331580020,331580020,48.9626194444,-123.4356611111
 Vicia sativa,2019-05-04,Geneviève Reynolds,https://www.inaturalist.org/observations/24676862,24676862,48.8986138889,-123.4116138889
+Wolffia columbiana,2014-05-14,Frank Lomer,0f3fc56c-77fe-4586-a42c-9856ff69522f,422102,49,-123.5
+Wolffia columbiana,2014-05-14,Frank Lomer,cd7ddc54-0ce4-4360-914e-e035680b8f90,412191,49,-123.5
 Zostera japonica,2021-04-14,Andrew Simon,https://www.inaturalist.org/observations/74014927,74014927,48.9002625625,-123.4093437305
 Zostera marina,2016-08-17,Andrew Simon,https://www.inaturalist.org/observations/3910119,3910119,48.8701029033,-123.3950042725
 Zostera marina,2017-05-19,Andrew Simon,https://www.inaturalist.org/observations/6425120,6425120,48.990581062,-123.5484695435
 Zostera marina,2019-05-04,Emily Adamczyk,https://www.inaturalist.org/observations/24696444,24696444,48.900302,-123.409324
-Zostera marina,2022-08-04,greywhalen,https://www.inaturalist.org/observations/129639235,129639235,48.9166656695,-123.446530672
-Zostera marina,2022-08-04,greywhalen,https://www.inaturalist.org/observations/129639236,129639236,48.9166656695,-123.446530672
-Betulaceae,2022-04-18,dr. Jackson W.F. Chu,https://www.inaturalist.org/observations/111994731,111994731,48.86024,-123.31307
+Zostera marina,2022-08-04,Matt Whalen,https://www.inaturalist.org/observations/129639235,129639235,48.9166656695,-123.446530672
+Zostera marina,2022-08-04,Matt Whalen,https://www.inaturalist.org/observations/129639236,129639236,48.9166656695,-123.446530672
+Anemonoides grayi,2026-07-08,nadiafish,https://www.inaturalist.org/observations/379516285,379516285,48.9605666667,-123.4849916667
+Betulaceae,2022-04-18,Jackson W.F. Chu,https://www.inaturalist.org/observations/111994731,111994731,48.86024,-123.31307
 Brodiaea,2023-05-27,insectelisabeth,https://www.inaturalist.org/observations/164371376,164371376,48.9369354167,-123.5141677778
+Carex,1966-08-24,B. Turner | D. Barber,BABY-00131,BABY-00131,49.01667,-123.5833
 Centaurea stoebe,2025-05-15,Hardik Raheja,https://www.inaturalist.org/observations/281337512,281337512,48.9162616667,-123.48368
-Cornus,2025-05-07,Adiella Manduri,https://www.inaturalist.org/observations/279327169,279327169,48.9034322728,-123.3412449679
+Cupressoideae,2026-05-21,kairune,https://www.inaturalist.org/observations/363853318,363853318,48.859,-123.3181
 Hedera,2025-06-20,Brian Starzomski,https://www.inaturalist.org/observations/295551005,295551005,48.857361,-123.324196
 Hyacinthoides × massartiana,1983-05-01,Gerald B. Straley,V178670,V178670,48.833333,-123.416667
 Litchi chinensis,2020-07-24,bmooreintheloop,https://www.inaturalist.org/observations/54174507,54174507,48.9,-123.41
 Myosotis,2025-05-09,Adiella Manduri,https://www.inaturalist.org/observations/279813702,279813702,48.9049732023,-123.3407431642
-Polypodium,2024-12-23,Andrew Vickerson,https://www.inaturalist.org/observations/256023265,256023265,48.98233,-123.513445
+Pinaceae,2026-05-31,amiethest,https://www.inaturalist.org/observations/408656750,408656750,48.9421728881,-123.4481950366
+Pinoideae,2026-05-21,kairune,https://www.inaturalist.org/observations/363853050,363853050,48.880295,-123.298295
+Pinopsida,2026-05-21,kairune,https://www.inaturalist.org/observations/363853543,363853543,48.8589966667,-123.3182216667
+Pinopsida,2026-05-21,kairune,https://www.inaturalist.org/observations/363853636,363853636,48.858995,-123.3184583333
+Pinopsida,2026-05-21,kairune,https://www.inaturalist.org/observations/363853761,363853761,48.859,-123.3185716667
+Pinopsida,2026-05-21,kairune,https://www.inaturalist.org/observations/363853861,363853861,48.85902,-123.3189383333
+Pinopsida,2026-05-21,kairune,https://www.inaturalist.org/observations/363853916,363853916,48.859025,-123.3190616667
+Pinopsida,2026-05-21,kairune,https://www.inaturalist.org/observations/363854003,363854003,48.8590366667,-123.31958
 Populus alba,2019-05-04,Lori Weidenhammer,https://www.inaturalist.org/observations/24755300,24755300,48.8766993,-123.3151268
 Ribes uva-crispa,2025-05-06,Adiella Manduri,https://www.inaturalist.org/observations/279149054,279149054,48.9038193269,-123.3406271258
 Rumex,2017-11-13,Adam Huggins,https://www.inaturalist.org/observations/8828259,8828259,48.9018383333,-123.41555

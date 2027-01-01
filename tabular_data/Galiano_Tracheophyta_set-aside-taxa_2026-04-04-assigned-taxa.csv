@@ -1,0 +1,827 @@
+id,parentId,iNaturalistTaxonName,commonName,rank,iNaturalistTaxonImage
+863646,56095,Hyacinthoides × massartiana,Hybrid bluebell,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/34158242/medium.jpg
+47126,48460,Plantae,Plants,kingdom,https://static.inaturalist.org/photos/221143410/medium.jpeg
+211194,47126,Tracheophyta,Vascular Plants,phylum,https://inaturalist-open-data.s3.amazonaws.com/photos/301768574/medium.jpg
+47125,211194,Angiospermae,flowering plants,subphylum,https://inaturalist-open-data.s3.amazonaws.com/photos/6943609/medium.jpg
+47163,47125,Liliopsida,monocots,class,https://inaturalist-open-data.s3.amazonaws.com/photos/274224/medium.jpg
+47218,47163,Asparagales,"Agaves, Orchids, Irises, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/272455964/medium.jpg
+47599,47218,Asparagaceae,agave and allies,family,https://inaturalist-open-data.s3.amazonaws.com/photos/3721262/medium.JPG
+507998,47599,Scilloideae,Hyacinth subfamily,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/14649046/medium.jpg
+1427976,507998,Hyacintheae,hyacinth tribe,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/63489507/medium.jpg
+56095,1427976,Hyacinthoides,Bluebells,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/34750997/medium.jpg
+181594,975162,Euphorbia characias,Mediterranean spurge,species,https://static.inaturalist.org/photos/22204861/medium.jpeg
+47124,47125,Magnoliopsida,Dicots,class,https://inaturalist-open-data.s3.amazonaws.com/photos/98056702/medium.jpeg
+51820,47124,Malpighiales,"Nances, Willows, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/57932018/medium.jpg
+51821,51820,Euphorbiaceae,Spurge Family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/10222510/medium.jpg
+779191,51821,Euphorbioideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/76163583/medium.jpg
+1244656,779191,Euphorbieae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/10222514/medium.jpg
+1244731,1244656,Euphorbiinae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/75607322/medium.jpeg
+51822,1244731,Euphorbia,Spurges,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/10222514/medium.jpg
+785083,51822,Esula,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/171830879/medium.jpg
+975162,785083,Patellares,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/70722430/medium.jpeg
+47570,1430522,Populus alba,white poplar,species,https://static.inaturalist.org/photos/83341124/medium.jpeg
+47567,51820,Salicaceae,willow family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/79452056/medium.jpeg
+47566,47567,Populus,"poplars, cottonwoods, and aspens",genus,https://static.inaturalist.org/photos/369142208/medium.jpg
+1430522,47566,Populus,aspens and allies,section,https://static.inaturalist.org/photos/110656213/medium.jpeg
+81248,48461,Pinus ponderosa ponderosa,North Plateau Ponderosa Pine,variety,https://inaturalist-open-data.s3.amazonaws.com/photos/8702067/medium.jpeg
+136329,211194,Pinopsida,conifers,class,https://inaturalist-open-data.s3.amazonaws.com/photos/8663621/medium.jpg
+47375,136329,Pinales,conifers,order,https://inaturalist-open-data.s3.amazonaws.com/photos/170033792/medium.jpg
+47562,47375,Pinaceae,pine family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/275129245/medium.jpg
+1456301,47562,Pinoideae,"pines, spruces, larches, and allies",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/8464342/medium.jpg
+47561,1456301,Pinus,pines,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/54643374/medium.jpeg
+790732,47561,Pinus,hard pines,subgenus,https://static.inaturalist.org/photos/40050791/medium.jpeg
+790770,790732,Trifoliae,American hard pines,section,https://inaturalist-open-data.s3.amazonaws.com/photos/189342685/medium.jpeg
+1569093,790770,Ponderosae,ponderosa pines and allies,subsection,https://static.inaturalist.org/photos/27419169/medium.jpeg
+48461,1569093,Pinus ponderosa,Western Ponderosa Pine,species,https://inaturalist-open-data.s3.amazonaws.com/photos/3790446/medium.JPG
+52287,52288,Borago officinalis,Borage,species,https://inaturalist-open-data.s3.amazonaws.com/photos/60861953/medium.jpg
+523723,47124,Boraginales,borages,order,https://inaturalist-open-data.s3.amazonaws.com/photos/66417631/medium.jpeg
+48150,523723,Boraginaceae,borage family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/31342774/medium.jpg
+795681,48150,Boraginoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/334405953/medium.jpg
+795682,795681,Boragineae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/16671339/medium.jpeg
+1446651,795682,Boragininae,"",subtribe,https://static.inaturalist.org/photos/250095754/medium.jpeg
+52288,1446651,Borago,Borages,genus,https://static.inaturalist.org/photos/481301404/medium.jpeg
+636795,82927,Salvia rosmarinus,Rosemary,species,https://static.inaturalist.org/photos/87326219/medium.jpg
+48151,47124,Lamiales,"Mints, Plantains, Olives, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/45809243/medium.jpeg
+48623,48151,Lamiaceae,Mint Family,family,https://static.inaturalist.org/photos/9018542/medium.jpg
+520502,48623,Nepetoideae,"",subfamily,https://static.inaturalist.org/photos/177009/medium.jpg
+918917,520502,Mentheae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/94194655/medium.jpg
+919182,918917,Salviinae,Melissas and sages,subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/54085493/medium.jpeg
+50644,919182,Salvia,Sages,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/62072406/medium.jpeg
+82927,50644,Rosmarinus,rosemaries,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/195669585/medium.jpeg
+78465,72290,Petroselinum crispum,garden parsley,species,https://inaturalist-open-data.s3.amazonaws.com/photos/395413717/medium.jpg
+48700,47124,Apiales,"carrots, ivies, and allies",order,https://static.inaturalist.org/photos/39794882/medium.jpeg
+48699,48700,Apiaceae,carrot family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/8872/medium.jpg
+790553,48699,Apioideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/60015952/medium.jpeg
+790576,790553,Apieae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/394632759/medium.jpeg
+72290,790576,Petroselinum,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/2869732/medium.JPG
+950617,950583,Anemonoides blanda,Greek Anemone,species,https://static.inaturalist.org/photos/1943040/medium.JPG
+48232,47124,Ranunculales,"Buttercups, Poppies, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/10459/medium.jpg
+48231,48232,Ranunculaceae,buttercup family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/3063606/medium.jpg
+746709,48231,Ranunculoideae,"Anemones, buttercups, larkspurs and allies",subfamily,https://static.inaturalist.org/photos/455181201/medium.jpeg
+746724,746709,Anemoneae,anemones and allies,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/171445183/medium.jpeg
+950583,746724,Anemonoides,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/620917016/medium.jpg
+163812,157648,Hippophae rhamnoides,Sea-buckthorn,species,https://inaturalist-open-data.s3.amazonaws.com/photos/358631916/medium.jpg
+47132,47124,Rosales,"Roses, Elms, Figs, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/11763754/medium.jpg
+64695,47132,Elaeagnaceae,oleaster family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/20487/medium.jpg
+157648,64695,Hippophae,Sea buckthorns,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/358631916/medium.jpg
+56617,1191150,Ceanothus thyrsiflorus,blueblossom,species,https://inaturalist-open-data.s3.amazonaws.com/photos/33683206/medium.jpg
+49041,47132,Rhamnaceae,buckthorn family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/80456202/medium.jpg
+49674,49041,Ceanothus,Ceanothus,genus,https://static.inaturalist.org/photos/115875111/medium.jpg
+1191150,49674,Ceanothus,Ceanothus subg. Ceanothus,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/7787658/medium.jpg
+320685,964910,Geranium macrorrhizum,Rock Crane's-bill,species,https://static.inaturalist.org/photos/79094219/medium.jpeg
+47690,47124,Geraniales,"geraniums, bridal wreaths, and allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/70283238/medium.jpg
+47689,47690,Geraniaceae,Geranium family,family,https://static.inaturalist.org/photos/21874983/medium.jpeg
+47701,47689,Geranium,geraniums and cranesbills,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/402530865/medium.jpg
+964902,47701,Robertium,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/70283238/medium.jpg
+964910,964902,Unguiculata,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/279776277/medium.jpg
+170837,1404861,Leucanthemum × superbum,Shasta Daisy,hybrid,https://static.inaturalist.org/photos/3893205/medium.jpg
+47605,47124,Asterales,"Sunflowers, Bellflowers, Fanflowers, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/355753987/medium.jpg
+47604,47605,Asteraceae,"Sunflowers, Daisies, Asters, and Allies",family,https://inaturalist-open-data.s3.amazonaws.com/photos/72961012/medium.jpg
+632790,47604,Asteroideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/55028542/medium.jpg
+373844,632790,Anthemideae,"Chamomiles, yarrows, and allies",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/29480892/medium.jpeg
+900981,373844,Leucantheminae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/204568722/medium.jpeg
+56058,900981,Leucanthemum,Oxeye Daisies,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/73086618/medium.jpg
+1404861,56058,Leucanthemum vulgare,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/40713926/medium.jpeg
+53094,53095,Heracleum maximum,common cowparsnip,species,https://inaturalist-open-data.s3.amazonaws.com/photos/137558496/medium.jpg
+790594,790553,Tordylieae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/11168625/medium.jpg
+53095,790594,Heracleum,hogweeds,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/7984388/medium.jpeg
+357682,62499,Jacobaea maritima,Dusty miller,species,https://inaturalist-open-data.s3.amazonaws.com/photos/153641253/medium.jpg
+568270,632790,Senecioneae,groundsels and allies,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/2653647/medium.JPG
+901794,568270,Senecioninae,"",subtribe,https://static.inaturalist.org/photos/21571592/medium.jpg
+62499,901794,Jacobaea,ragworts,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/48635936/medium.jpeg
+77719,1404861,Leucanthemum maximum,max chrysanthemum,species,https://inaturalist-open-data.s3.amazonaws.com/photos/80768719/medium.jpg
+54329,1680522,Tropaeolum majus,garden nasturtium,species,https://static.inaturalist.org/photos/30477591/medium.jpeg
+71275,47124,Brassicales,"Mustards, Capers, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/355338008/medium.jpeg
+54330,71275,Tropaeolaceae,nasturtium family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/135865025/medium.jpg
+54331,54330,Tropaeolum,Nasturtiums,genus,https://static.inaturalist.org/photos/56170959/medium.jpeg
+1680522,54331,Tropaeolum,Tropaeolum section Tropaeolum,section,https://inaturalist-open-data.s3.amazonaws.com/photos/565998573/medium.jpg
+82666,54774,Viburnum tinus,Laurustinus viburnum,species,https://inaturalist-open-data.s3.amazonaws.com/photos/11569121/medium.jpg
+48526,47124,Dipsacales,"honeysuckles, moschatels, and allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/5417/medium.jpg
+781703,48526,Viburnaceae,elder family,family,https://static.inaturalist.org/photos/2419980/medium.jpg
+54774,781703,Viburnum,viburnums,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/1089094/medium.JPG
+75931,59261,Calendula officinalis,pot marigold,species,https://inaturalist-open-data.s3.amazonaws.com/photos/633270916/medium.jpg
+632791,632790,Calenduleae,marigolds and allies,tribe,https://static.inaturalist.org/photos/14600245/medium.jpg
+59261,632791,Calendula,marigolds,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/182596247/medium.jpeg
+69820,69821,Cedrus deodara,Deodar cedar,species,https://inaturalist-open-data.s3.amazonaws.com/photos/666318631/medium.jpg
+1456299,47562,Abietoideae,"firs, hemlocks, cedars, and allies",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/259738118/medium.jpg
+69821,1456299,Cedrus,Cedars,genus,https://static.inaturalist.org/photos/60632739/medium.jpeg
+63935,54495,Juglans regia,Persian walnut,species,https://inaturalist-open-data.s3.amazonaws.com/photos/146867462/medium.jpg
+47853,47124,Fagales,"beeches, oaks, walnuts, and allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/2305595/medium.JPG
+54497,47853,Juglandaceae,walnut family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/49858650/medium.jpeg
+54495,54497,Juglans,Walnuts,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/131203016/medium.jpeg
+47372,47373,Sequoia sempervirens,coast redwood,species,https://static.inaturalist.org/photos/61295436/medium.jpeg
+47374,47375,Cupressaceae,cypress family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/164349061/medium.jpg
+1150916,47374,Sequoioideae,Redwoods and Sequoias,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/155543257/medium.jpg
+47373,1150916,Sequoia,Redwoods,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/44560/medium.jpg
+48258,1466300,Acer circinatum,Vine Maple,species,https://inaturalist-open-data.s3.amazonaws.com/photos/78597312/medium.jpeg
+47729,47124,Sapindales,"Soapberries, Cashews, Mahoganies, and Allies",order,https://static.inaturalist.org/photos/58699945/medium.jpg
+58321,47729,Sapindaceae,soapberry family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/27342760/medium.jpeg
+47727,58321,Acer,maples,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/99147747/medium.jpg
+1466299,47727,Palmata,Acer sect. Palmata,section,https://inaturalist-open-data.s3.amazonaws.com/photos/299167234/medium.jpg
+1466300,1466299,Acer palmatum,Acer ser. Palmata,complex,https://inaturalist-open-data.s3.amazonaws.com/photos/2651499/medium.jpg
+710266,1420777,Actinidia kolomikta,Kolomicta,species,https://inaturalist-open-data.s3.amazonaws.com/photos/56206683/medium.jpeg
+47181,47124,Ericales,"Heathers, Balsams, Primroses, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/121441132/medium.jpeg
+55150,47181,Actinidiaceae,Chinese gooseberries and kiwifruits,family,https://inaturalist-open-data.s3.amazonaws.com/photos/87049/medium.jpg
+55151,55150,Actinidia,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/42406179/medium.jpeg
+1420777,55151,Leiocarpae,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/31360162/medium.jpeg
+60265,60271,Asparagus officinalis,wild asparagus,species,https://inaturalist-open-data.s3.amazonaws.com/photos/285678052/medium.jpg
+508840,47599,Asparagoideae,Asparagus subfamily,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/472277696/medium.jpg
+60271,508840,Asparagus,Asparagus,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/203493658/medium.jpeg
+53271,1183876,Brassica rapa,field mustard,species,https://static.inaturalist.org/photos/179299209/medium.jpeg
+47204,71275,Brassicaceae,mustard family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/17880512/medium.jpg
+1473853,47204,Brassicoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/120672913/medium.jpeg
+1473856,1473853,Brassicodae,"",supertribe,https://static.inaturalist.org/photos/67505180/medium.jpg
+574731,1473856,Brassiceae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/31686756/medium.jpeg
+53113,574731,Brassica,cabbages and mustards,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/6441380/medium.jpg
+1183876,53113,Brassica,Brassica subgen. Brassica,subgenus,https://static.inaturalist.org/photos/112339350/medium.jpeg
+487126,55770,Crocus × stellaris,Dutch Yellow Crocus,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/256490814/medium.jpg
+47781,47218,Iridaceae,iris family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/3777403/medium.jpg
+559804,47781,Crocoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/58570892/medium.jpeg
+1608469,559804,Ixieae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/50146076/medium.jpeg
+1608476,1608469,Crocinae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/111457045/medium.jpeg
+55770,1608476,Crocus,Crocuses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/111025487/medium.jpeg
+284707,72123,Eruca sativa,Rocket Salad,species,https://inaturalist-open-data.s3.amazonaws.com/photos/71386719/medium.jpeg
+72123,574731,Eruca,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/3031599/medium.JPG
+77128,1502282,Fallopia baldschuanica,Bukhara Fleeceflower,species,https://inaturalist-open-data.s3.amazonaws.com/photos/28315035/medium.jpg
+47366,47124,Caryophyllales,"pinks, cactuses, and allies",order,https://static.inaturalist.org/photos/606031199/medium.jpg
+48382,47366,Polygonaceae,knotweed family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/6818849/medium.jpg
+922206,48382,Polygonoideae,"",subfamily,https://static.inaturalist.org/photos/13240785/medium.jpg
+922238,922206,Polygoneae,"",tribe,https://static.inaturalist.org/photos/574000946/medium.jpg
+922240,922238,Reynoutriinae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/43393406/medium.jpg
+72133,922240,Fallopia,Fallopias,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/46628104/medium.jpg
+1502282,72133,Sarmentosae,Perennial Fallopias,section,https://inaturalist-open-data.s3.amazonaws.com/photos/28315035/medium.jpg
+126637,126638,Hyacinthus orientalis,Hyacinth,species,https://inaturalist-open-data.s3.amazonaws.com/photos/42029432/medium.jpg
+126638,1427976,Hyacinthus,Hyacinths,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/261517102/medium.jpg
+52501,52502,Kolkwitzia amabilis,Beauty Bush,species,https://inaturalist-open-data.s3.amazonaws.com/photos/44278471/medium.jpg
+48527,48526,Caprifoliaceae,honeysuckle family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/29884886/medium.jpg
+345606,48527,Linnaeoideae,"abelias, twinflowers and allies",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/43363/medium.jpg
+52502,345606,Kolkwitzia,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/129910658/medium.jpeg
+122976,53106,Lactuca sativa,lettuce,species,https://inaturalist-open-data.s3.amazonaws.com/photos/75790/medium.jpg
+447425,47604,Cichorioideae,"chicories, dandelions, and allies",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/98484504/medium.jpg
+359450,447425,Cichorieae,"Lettuce, Chicory, Dandelion and Salsify Tribe",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/119865085/medium.jpeg
+632704,359450,Lactucinae,Lettuce subtribe,subtribe,https://static.inaturalist.org/photos/250184550/medium.jpeg
+53106,632704,Lactuca,wild lettuces,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/91403681/medium.jpg
+133395,1680850,Lavandula angustifolia,Common Lavender,species,https://inaturalist-open-data.s3.amazonaws.com/photos/157057/medium.jpg
+520501,520502,Ocimeae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/6927501/medium.jpeg
+919153,520501,Lavandulinae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/607921937/medium.jpg
+61905,919153,Lavandula,Lavenders,genus,https://static.inaturalist.org/photos/480789509/medium.jpeg
+1680848,61905,Lavandula,Lavandula subgenus Lavandula,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/653844594/medium.jpg
+1680850,1680848,Lavandula,Lavandula section Lavandula,section,https://static.inaturalist.org/photos/456194468/medium.jpeg
+54522,54523,Pisum sativum,Common Pea,species,https://static.inaturalist.org/photos/135114132/medium.jpeg
+47123,47124,Fabales,"Legumes, Milkworts, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/73034071/medium.jpg
+47122,47123,Fabaceae,Legumes,family,https://inaturalist-open-data.s3.amazonaws.com/photos/167983252/medium.jpeg
+507502,47122,Faboideae,"",subfamily,https://static.inaturalist.org/photos/606031749/medium.jpg
+633087,507502,Fabeae,"Peas, Vetches, and Allies",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/277437418/medium.jpg
+54523,633087,Pisum,Peas,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/313782726/medium.jpg
+51085,51086,Triteleia laxa,Ithuriel's Spear,species,https://inaturalist-open-data.s3.amazonaws.com/photos/60796/medium.jpg
+508839,47599,Brodiaeoideae,Brodiaea subfamily,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/2641/medium.jpg
+51086,508839,Triteleia,triplet lilies,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/200077190/medium.jpg
+123050,123043,Vallisneria americana,American eelgrass,species,https://inaturalist-open-data.s3.amazonaws.com/photos/94069220/medium.jpeg
+48073,47163,Alismatales,"Aroids, Water Plantains, Seagrass, and allies",order,https://static.inaturalist.org/photos/107900/medium.jpg
+50361,48073,Hydrocharitaceae,tape-grass family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/209371645/medium.jpg
+123043,50361,Vallisneria,tapegrasses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/221042822/medium.jpeg
+55969,1622164,Viburnum opulus,guelder-rose,species,https://inaturalist-open-data.s3.amazonaws.com/photos/600790807/medium.jpg
+1622164,54774,Viburnum opulus,Guelder-rose complex,complex,https://inaturalist-open-data.s3.amazonaws.com/photos/38959696/medium.jpeg
+54763,1466315,Acer platanoides,Norway maple,species,https://inaturalist-open-data.s3.amazonaws.com/photos/87307303/medium.jpeg
+1466315,47727,Platanoidea,Acer sect. Platanoidea,section,https://inaturalist-open-data.s3.amazonaws.com/photos/67037018/medium.jpg
+51807,1042772,Aquilegia vulgaris,common columbine,species,https://inaturalist-open-data.s3.amazonaws.com/photos/82182940/medium.jpg
+746708,48231,Thalictroideae,Columbines and Meadow-Rues,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/74708103/medium.jpg
+48245,746708,Aquilegia,columbines,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/245963537/medium.jpg
+1042772,48245,Aquilegia vulgaris,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/82182940/medium.jpg
+54516,1183893,Brassica oleracea,"cabbage, broccoli, and allies",species,https://inaturalist-open-data.s3.amazonaws.com/photos/2057374/medium.jpg
+1183893,1183876,Brassica oleracea,"Cabbage, Broccoli, and Allies Complex",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/159421391/medium.jpeg
+820904,820900,Callitropsis nootkatensis,Alaska yellow cedar,species,https://inaturalist-open-data.s3.amazonaws.com/photos/13109420/medium.jpg
+1150915,47374,Cupressoideae,"Cypresses, Cedars, Junipers, and Allies",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/61302561/medium.jpg
+820900,1150915,Callitropsis,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/89432627/medium.jpg
+131586,1193207,Colchicum autumnale,Autumn Crocus,species,https://inaturalist-open-data.s3.amazonaws.com/photos/730800059/medium.jpg
+47329,47163,Liliales,"lilies, supplejacks, and allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/274224/medium.jpg
+67773,47329,Colchicaceae,Bellworts and allies,family,https://inaturalist-open-data.s3.amazonaws.com/photos/22875700/medium.jpg
+131587,67773,Colchicum,Naked Ladies,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/59399208/medium.jpg
+1193197,131587,Colchicum,Colchicum subgen. Colchicum,subgenus,https://static.inaturalist.org/photos/153267427/medium.jpg
+1534149,1193197,Colchicum,Colchicum sect. Colchicum,section,https://inaturalist-open-data.s3.amazonaws.com/photos/232886559/medium.jpeg
+1193207,1534149,Colchicum autumnale,Autumn Crocus Complex,complex,https://inaturalist-open-data.s3.amazonaws.com/photos/118641054/medium.jpeg
+411074,1728972,Cotoneaster coriaceus,Late cotoneaster,species,https://inaturalist-open-data.s3.amazonaws.com/photos/6155423/medium.jpeg
+47148,47132,Rosaceae,rose family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/2066379/medium.JPG
+922110,47148,Amygdaloideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/18293394/medium.jpg
+723302,922110,Maleae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/118540408/medium.jpeg
+53376,723302,Cotoneaster,Cotoneasters,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/87746968/medium.jpeg
+1728972,53376,Chaenopetalum,"",subgenus,""
+162281,52792,Elymus hirsutus,Boreal Wild Rye,species,https://inaturalist-open-data.s3.amazonaws.com/photos/464248404/medium.jpeg
+47162,47163,Poales,"grasses, sedges, cattails, and allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/54589881/medium.jpg
+47434,47162,Poaceae,grasses,family,https://inaturalist-open-data.s3.amazonaws.com/photos/76692662/medium.jpg
+514989,47434,Pooideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/62230495/medium.jpg
+709543,514989,Triticeae,"Wheats, ryes, barleys and relatives",tribe,https://static.inaturalist.org/photos/25587300/medium.jpg
+1138150,709543,Hordeinae,"barleys, ryes, and relatives",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/220501141/medium.jpg
+52792,1138150,Elymus,wild ryes and wheatgrasses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/376585/medium.jpg
+414340,181594,Euphorbia characias wulfenii,Wulfen spurge,subspecies,https://static.inaturalist.org/photos/186907478/medium.jpg
+126583,82826,Hemerocallis fulva,orange day-lily,species,https://inaturalist-open-data.s3.amazonaws.com/photos/82351245/medium.jpg
+71400,47218,Asphodelaceae,Aloe family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/3235627/medium.JPG
+476088,71400,Hemerocallidoideae,daylilies and allies,subfamily,https://static.inaturalist.org/photos/76319188/medium.jpeg
+82826,476088,Hemerocallis,daylilies,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/82351245/medium.jpg
+56132,56095,Hyacinthoides non-scripta,bluebell,species,https://inaturalist-open-data.s3.amazonaws.com/photos/10647/medium.jpg
+56035,56036,Kniphofia uvaria,Red Hot Poker,species,https://inaturalist-open-data.s3.amazonaws.com/photos/32371726/medium.jpg
+465618,71400,Asphodeloideae,Aloes and allies,subfamily,https://static.inaturalist.org/photos/372083060/medium.jpeg
+56036,465618,Kniphofia,Pokers,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/178096930/medium.jpg
+77641,1393772,Lathyrus odoratus,Sweet pea,species,https://static.inaturalist.org/photos/43533310/medium.jpeg
+50321,633087,Lathyrus,sweet peas and vetchlings,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/91675201/medium.jpg
+1393770,50321,Lathyrus,"",subgenus,https://static.inaturalist.org/photos/140624856/medium.jpg
+1393772,1393770,Lathyrus,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/60427192/medium.jpg
+55809,55810,Leucojum aestivum,Summer snowflake,species,https://inaturalist-open-data.s3.amazonaws.com/photos/349353226/medium.jpeg
+55849,47218,Amaryllidaceae,"amaryllis, onions, and allies",family,https://inaturalist-open-data.s3.amazonaws.com/photos/9537450/medium.jpeg
+924654,55849,Amaryllidoideae,amaryllis subfamily,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/175068918/medium.jpg
+924776,924654,Galantheae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/31966317/medium.jpeg
+55810,924776,Leucojum,snowflakes,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/57163240/medium.jpeg
+77741,69819,Ligustrum ovalifolium,garden privet,species,https://inaturalist-open-data.s3.amazonaws.com/photos/63213435/medium.jpeg
+47733,48151,Oleaceae,olive family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/7363/medium.jpg
+69819,47733,Ligustrum,privets,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/126520804/medium.jpeg
+69150,69152,Metasequoia glyptostroboides,dawn redwood,species,https://inaturalist-open-data.s3.amazonaws.com/photos/285729025/medium.jpeg
+69152,1150916,Metasequoia,dawn redwoods,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/510600200/medium.jpg
+47757,1023136,Oxalis oregana,Oregon woodsorrel,species,https://inaturalist-open-data.s3.amazonaws.com/photos/75262332/medium.jpg
+70233,47124,Oxalidales,"Woodsorrels, Quandongs, and Allies",order,https://static.inaturalist.org/photos/36921206/medium.jpeg
+47759,70233,Oxalidaceae,Woodsorrel Family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/95604542/medium.jpeg
+47758,47759,Oxalis,Woodsorrels,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/178040648/medium.jpg
+864989,47758,Oxalis,palmate-leaved Oxalis,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/111611008/medium.jpg
+1023136,864989,Oxalis,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/60226313/medium.jpg
+59778,54899,Pastinaca sativa,wild parsnip,species,https://inaturalist-open-data.s3.amazonaws.com/photos/170345028/medium.jpeg
+54899,790594,Pastinaca,parsnips,genus,https://static.inaturalist.org/photos/9702364/medium.jpg
+63567,63573,Picea abies,Norway spruce,species,https://static.inaturalist.org/photos/21333741/medium.jpeg
+63573,1456301,Picea,spruces,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/10967638/medium.jpeg
+127529,483776,Prunus lusitanica,Portuguese laurel,species,https://static.inaturalist.org/photos/428364516/medium.jpeg
+922113,922110,Amygdaleae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/31959710/medium.jpg
+47351,922113,Prunus,"plums, cherries, and allies",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/93584919/medium.jpg
+483776,47351,Padus,Bird Cherries,subgenus,https://static.inaturalist.org/photos/98507418/medium.jpeg
+57360,1459471,Rhododendron macrophyllum,Pacific rhododendron,species,https://inaturalist-open-data.s3.amazonaws.com/photos/396805527/medium.jpeg
+133387,47181,Ericaceae,heath family,family,https://static.inaturalist.org/photos/27053770/medium.jpg
+634911,133387,Ericoideae,"typical heathers, azaleas, and allies",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/146882114/medium.jpg
+920521,634911,Rhodoreae,"",tribe,https://static.inaturalist.org/photos/74231358/medium.jpg
+49487,920521,Rhododendron,rhododendrons and azaleas,genus,https://static.inaturalist.org/photos/132769155/medium.jpg
+855418,49487,Hymenanthes,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/128851416/medium.jpg
+1459469,855418,Pontica,Section Pontica,section,https://inaturalist-open-data.s3.amazonaws.com/photos/2012349/medium.jpg
+1459471,1459469,Pontica,Subsection Pontica,subsection,https://inaturalist-open-data.s3.amazonaws.com/photos/62721230/medium.jpeg
+54430,47130,Ribes nigrum,Blackcurrant,species,https://inaturalist-open-data.s3.amazonaws.com/photos/130495402/medium.jpg
+71289,47124,Saxifragales,"saxifrages, stonecrops, and allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/1539441/medium.jpg
+47131,71289,Grossulariaceae,Gooseberry Family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/50463241/medium.jpg
+47130,47131,Ribes,currants and gooseberries,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/117502191/medium.jpeg
+78885,1511486,Rosa pisocarpa,cluster rose,species,https://inaturalist-open-data.s3.amazonaws.com/photos/32223/medium.jpg
+415343,47148,Rosoideae,"brambles, roses, strawberries, and allies",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/128386918/medium.jpeg
+922173,415343,Roseae,rose tribe,tribe,https://static.inaturalist.org/photos/45353703/medium.jpg
+53438,922173,Rosa,roses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/128386918/medium.jpeg
+1607579,53438,Rosa,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/394868328/medium.jpg
+1511486,1607579,Rosa,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/26494477/medium.jpeg
+244100,49149,Scilla luciliae,Boissier's Glory-of-the-snow,species,https://inaturalist-open-data.s3.amazonaws.com/photos/64008549/medium.jpg
+49149,1427976,Scilla,Squills,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/114184611/medium.jpeg
+59567,59531,Sequoiadendron giganteum,giant sequoia,species,https://static.inaturalist.org/photos/119771254/medium.jpg
+59531,1150916,Sequoiadendron,giant sequoias,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/12476593/medium.jpeg
+128909,128917,Skimmia japonica,Japanese Skimmia,species,https://inaturalist-open-data.s3.amazonaws.com/photos/58652898/medium.jpeg
+50623,47729,Rutaceae,citrus family,family,https://static.inaturalist.org/photos/68276241/medium.jpg
+1363294,50623,Zanthoxyloideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/171649643/medium.jpg
+128917,1363294,Skimmia,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/198956073/medium.jpg
+171203,1392780,Viola × wittrockiana,garden pansy,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/11140676/medium.jpg
+50828,51820,Violaceae,Violet Family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/19508334/medium.jpeg
+50829,50828,Viola,Violets,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/462612393/medium.jpg
+743180,50829,Viola,pansies and violets,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/64934830/medium.jpg
+976331,743180,Melanium,Pansies,section,https://inaturalist-open-data.s3.amazonaws.com/photos/11654351/medium.jpeg
+1392780,976331,Bracteolatae,"",subsection,https://inaturalist-open-data.s3.amazonaws.com/photos/110778865/medium.jpeg
+60214,53864,Abutilon theophrasti,velvetleaf,species,https://inaturalist-open-data.s3.amazonaws.com/photos/219718400/medium.jpeg
+48796,47124,Malvales,"Mallows, Rock Roses, and Allies",order,https://static.inaturalist.org/photos/3035871/medium.JPG
+48797,48796,Malvaceae,Mallow and Hibiscus Family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/338212054/medium.jpg
+860115,48797,Malvoideae,"",subfamily,https://static.inaturalist.org/photos/156490931/medium.jpeg
+860842,860115,Malveae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/6714943/medium.jpg
+53864,860842,Abutilon,Indian mallows,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/6261687/medium.jpeg
+48098,1466321,Acer rubrum,red maple,species,https://inaturalist-open-data.s3.amazonaws.com/photos/371065093/medium.jpg
+1466321,47727,Rubra,Acer sect. Rubra,section,https://inaturalist-open-data.s3.amazonaws.com/photos/52152387/medium.jpeg
+158005,1420777,Actinidia arguta,Hardy kiwifruit,species,https://static.inaturalist.org/photos/282105648/medium.jpg
+55149,55151,Actinidia chinensis,Chinese gooseberry,species,https://inaturalist-open-data.s3.amazonaws.com/photos/574625191/medium.jpg
+56022,1366782,Alchemilla mollis,Garden Lady's-mantle,species,https://static.inaturalist.org/photos/18954987/medium.jpg
+885411,415343,Potentilleae,"strawberries, cinquefoils, and allies",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/8009082/medium.jpg
+975959,885411,Fragariinae,strawberry subtribe,subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/91052/medium.jpg
+56023,975959,Alchemilla,Lady's-mantles,genus,https://static.inaturalist.org/photos/200085309/medium.jpeg
+1366782,56023,Erectae,Alchemilla Sect. Erectae,section,https://inaturalist-open-data.s3.amazonaws.com/photos/77781261/medium.jpg
+75363,1080360,Allium sativum,Garlic,species,https://static.inaturalist.org/photos/533119870/medium.jpg
+924653,55849,Allioideae,onion subfamily,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/18601039/medium.jpeg
+924696,924653,Allieae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/63724908/medium.jpeg
+47357,924696,Allium,onions,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/13632/medium.jpg
+899552,47357,Allium,Allium Subg. Allium,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/287155826/medium.jpeg
+1080313,899552,Allium,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/287605418/medium.jpeg
+1080360,1080313,Allium,Allium subsection Allium,subsection,https://static.inaturalist.org/photos/126311853/medium.jpg
+75430,1639439,Anchusa officinalis,common alkanet,species,https://inaturalist-open-data.s3.amazonaws.com/photos/80878006/medium.jpg
+61789,1446651,Anchusa,Alkanets,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/3359951/medium.jpg
+1639439,61789,Anchusa,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/512059983/medium.jpg
+75445,71969,Anethum graveolens,Dill,species,https://inaturalist-open-data.s3.amazonaws.com/photos/400755541/medium.jpeg
+71969,790576,Anethum,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/36978/medium.jpg
+48969,1654329,Antirrhinum majus,Snapdragon,species,https://inaturalist-open-data.s3.amazonaws.com/photos/202870263/medium.jpeg
+50638,48151,Plantaginaceae,Plantain Family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/11147978/medium.jpg
+556743,50638,Antirrhineae,Toadflaxes and Allies,tribe,https://static.inaturalist.org/photos/22167164/medium.jpeg
+48970,556743,Antirrhinum,Snapdragons,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/563659125/medium.jpg
+1654329,48970,Antirrhinum,Snapdragon Complex,subsection,https://inaturalist-open-data.s3.amazonaws.com/photos/444915445/medium.jpg
+75500,1609634,Arceuthobium douglasii,Douglas-Fir Dwarf-Mistletoe,species,https://inaturalist-open-data.s3.amazonaws.com/photos/160120009/medium.jpg
+49669,47124,Santalales,"sandalwoods, mistletoes, and allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/250082551/medium.jpg
+59992,49669,Santalaceae,sandalwood family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/250082606/medium.jpg
+1731528,59992,Viscoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/196654724/medium.jpg
+577688,1731528,Visceae,viscaceous mistletoes,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/250082606/medium.jpg
+50259,577688,Arceuthobium,Dwarf-Mistletoes,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/9166/medium.jpg
+1609634,50259,Minuta,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/160120029/medium.jpg
+83902,51723,Baptisia australis,tall blue wild indigo,species,https://inaturalist-open-data.s3.amazonaws.com/photos/666203490/medium.jpg
+746869,507502,Sophoreae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/25665961/medium.jpg
+51723,746869,Baptisia,wild indigos,genus,https://static.inaturalist.org/photos/78318246/medium.jpeg
+58727,58728,Berberis thunbergii,Japanese barberry,species,https://inaturalist-open-data.s3.amazonaws.com/photos/37811889/medium.jpeg
+49289,48232,Berberidaceae,barberry family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/14991/medium.jpg
+923936,49289,Berberidoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/185172364/medium.jpg
+923971,923936,Berberideae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/61289621/medium.jpg
+58728,923971,Berberis,Barberries,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/48462428/medium.jpg
+53723,53727,Calocedrus decurrens,California incense-cedar,species,https://inaturalist-open-data.s3.amazonaws.com/photos/52181671/medium.jpg
+53727,1150915,Calocedrus,incense-cedars,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/55616553/medium.jpeg
+75998,49652,Cardamine angulata,seaside bittercress,species,https://inaturalist-open-data.s3.amazonaws.com/photos/126536881/medium.jpeg
+1473859,1473853,Camelinodae,"",supertribe,https://inaturalist-open-data.s3.amazonaws.com/photos/33319499/medium.jpeg
+902567,1473859,Cardamineae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/13441397/medium.jpg
+49652,902567,Cardamine,Bittercresses and Toothworts,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/17401/medium.jpg
+121763,49187,Castanea sativa,Sweet Chestnut,species,https://static.inaturalist.org/photos/12739074/medium.jpg
+47852,47853,Fagaceae,beech family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/281236060/medium.jpeg
+49187,47852,Castanea,Chestnuts,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/1479218/medium.JPG
+61236,61237,Chaenomeles japonica,Japanese Quince,species,https://inaturalist-open-data.s3.amazonaws.com/photos/45557810/medium.jpeg
+61237,723302,Chaenomeles,Flowering quinces,genus,https://static.inaturalist.org/photos/28354356/medium.jpeg
+287309,157161,Choisya ternata,Mexican orange,species,https://inaturalist-open-data.s3.amazonaws.com/photos/1501311/medium.jpg
+157161,1363294,Choisya,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/1540963/medium.jpg
+62778,1697193,Clematis virginiana,virgin's-bower,species,https://inaturalist-open-data.s3.amazonaws.com/photos/150498198/medium.jpg
+49877,746724,Clematis,Clematis and leatherflowers,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/25083605/medium.jpeg
+1697193,49877,Clematis,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/618176205/medium.jpg
+48206,48210,Convallaria majalis,European lily of the valley,species,https://inaturalist-open-data.s3.amazonaws.com/photos/129833718/medium.jpeg
+508722,47599,Nolinoideae,Dragon tree subfamily,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/5690332/medium.jpg
+1415176,508722,Convallarieae,cast-iron plants and lilies of the valley,tribe,https://static.inaturalist.org/photos/13010698/medium.jpg
+48210,1415176,Convallaria,lilies of the valley,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/3721262/medium.JPG
+64240,52715,Cortaderia selloana,Pampas Grass,species,https://inaturalist-open-data.s3.amazonaws.com/photos/173109660/medium.jpg
+897782,47434,Danthonioideae,"Oatgrasses, Pampasgrasses, and allies",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/176947457/medium.jpg
+373845,897782,Danthonieae,"Oatgrasses, Pampasgrasses, and allies",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/258634284/medium.jpeg
+52715,373845,Cortaderia,Pampas grasses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/19012/medium.jpg
+54770,53373,Corylus americana,American hazelnut,species,https://inaturalist-open-data.s3.amazonaws.com/photos/9733349/medium.jpg
+49155,47853,Betulaceae,birch family,family,https://static.inaturalist.org/photos/8119202/medium.jpg
+53373,49155,Corylus,hazels,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/158366483/medium.jpg
+54491,53373,Corylus avellana,common hazel,species,https://inaturalist-open-data.s3.amazonaws.com/photos/249644515/medium.jpg
+54428,1437599,Crataegus laevigata,midland hawthorn,species,https://inaturalist-open-data.s3.amazonaws.com/photos/48288/medium.jpg
+51148,723302,Crataegus,hawthorns,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/76382616/medium.jpg
+1437484,51148,Crataegus,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/53630441/medium.jpeg
+1437522,1437484,Crataegus,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/11544044/medium.jpeg
+1577961,1437522,Crataegus,"",subsection,https://inaturalist-open-data.s3.amazonaws.com/photos/157934231/medium.jpeg
+1437599,1577961,Crataegus laevigata,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/243552143/medium.jpeg
+977901,61186,Crocosmia masoniorum × paniculata,Giant Zigzag Montbretia,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/57942982/medium.jpg
+1608472,1608469,Freesiinae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/15102146/medium.jpg
+61186,1608472,Crocosmia,Montbretias,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/43084170/medium.jpg
+1371920,1044768,Crocus vernus,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/116400542/medium.jpg
+1044768,55770,Crocus,Section Crocus,section,https://static.inaturalist.org/photos/45883217/medium.jpeg
+82853,82855,Cydonia oblonga,Quince,species,https://inaturalist-open-data.s3.amazonaws.com/photos/123379615/medium.jpg
+82855,723302,Cydonia,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/31538854/medium.jpeg
+76606,72087,Dasiphora fruticosa,shrubby cinquefoil,species,https://inaturalist-open-data.s3.amazonaws.com/photos/48197684/medium.jpg
+72087,975959,Dasiphora,shrubby cinquefoils,genus,https://static.inaturalist.org/photos/21599193/medium.jpeg
+161664,1445551,Delphinium elatum,Alpine Larkspur,species,https://inaturalist-open-data.s3.amazonaws.com/photos/45762201/medium.jpeg
+738998,746709,Delphinieae,larkspurs and monkshoods,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/110217930/medium.jpeg
+48493,738998,Delphinium,larkspurs,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/62164336/medium.jpg
+1445551,48493,Delphinastrum,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/45762201/medium.jpeg
+857164,61305,Doronicum caucasicum,Oriental Leopard's-bane,species,https://static.inaturalist.org/photos/130422222/medium.jpeg
+61305,568270,Doronicum,Leopard's-banes,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/34068716/medium.jpg
+76704,55824,Draba nemorosa,Wood Whitlow-grass,species,https://inaturalist-open-data.s3.amazonaws.com/photos/41110459/medium.jpeg
+1473854,1473853,Arabodae,"",supertribe,https://inaturalist-open-data.s3.amazonaws.com/photos/14551076/medium.jpg
+792384,1473854,Arabideae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/38271682/medium.jpg
+55824,792384,Draba,Drabas,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/267431236/medium.jpeg
+48627,48628,Echinacea purpurea,purple coneflower,species,https://inaturalist-open-data.s3.amazonaws.com/photos/433818/medium.jpg
+605446,632790,Heliantheae,Sunflowers and Allies,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/23811700/medium.jpg
+960953,605446,Zinniinae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/8323954/medium.jpeg
+48628,960953,Echinacea,coneflowers,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/43428875/medium.jpeg
+76762,72109,Echinops sphaerocephalus,Glandular Globe-thistle,species,https://inaturalist-open-data.s3.amazonaws.com/photos/706138321/medium.jpg
+201654,47604,Carduoideae,Thistles and Allies,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/10571895/medium.jpg
+632883,201654,Cardueae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/64956619/medium.jpg
+632888,632883,Echinopsidinae,"",subtribe,https://static.inaturalist.org/photos/211800647/medium.jpg
+72109,632888,Echinops,Globe thistles,genus,https://static.inaturalist.org/photos/211800647/medium.jpg
+64697,64696,Elaeagnus umbellata,autumn olive,species,https://inaturalist-open-data.s3.amazonaws.com/photos/231426654/medium.jpg
+64696,64695,Elaeagnus,oleasters,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/65337500/medium.jpg
+522953,127940,Epimedium × versicolor,Hybrid Barrenwort,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/5163933/medium.jpeg
+1605761,49289,Podophylloideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/196434804/medium.jpg
+1605765,1605761,Epimedieae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/129521020/medium.jpeg
+127940,1605765,Epimedium,barrenworts,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/936365/medium.jpg
+47745,1423802,Equisetum fluviatile,water horsetail,species,https://inaturalist-open-data.s3.amazonaws.com/photos/75685875/medium.jpeg
+121943,211194,Polypodiopsida,Ferns,class,https://inaturalist-open-data.s3.amazonaws.com/photos/383134769/medium.jpg
+764793,121943,Equisetidae,Horsetails,subclass,https://inaturalist-open-data.s3.amazonaws.com/photos/66906129/medium.jpeg
+47748,764793,Equisetales,horsetails,order,https://inaturalist-open-data.s3.amazonaws.com/photos/20163/medium.jpg
+47747,47748,Equisetaceae,horsetail family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/50758026/medium.jpg
+47746,47747,Equisetum,horsetails,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/67590226/medium.jpg
+1423802,47746,Equisetum,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/39251273/medium.jpeg
+54227,49203,Fagus sylvatica,European beech,species,https://static.inaturalist.org/photos/199420434/medium.jpg
+49203,47852,Fagus,beeches,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/281236060/medium.jpeg
+126735,126736,Fatsia japonica,Japanese aralia,species,https://inaturalist-open-data.s3.amazonaws.com/photos/110993233/medium.jpg
+52849,48700,Araliaceae,ivy family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/8874/medium.jpg
+525719,52849,Aralioideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/112932282/medium.jpeg
+126736,525719,Fatsia,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/59714411/medium.jpg
+53052,53053,Foeniculum vulgare,fennel,species,https://static.inaturalist.org/photos/50868492/medium.jpg
+53053,790576,Foeniculum,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/340076603/medium.jpeg
+411276,60580,Forsythia × intermedia,Border Forsythia,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/3369427/medium.jpg
+60580,47733,Forsythia,Forsythias,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/1181774/medium.jpg
+77155,50299,Fragaria virginiana,Virginia strawberry,species,https://inaturalist-open-data.s3.amazonaws.com/photos/600014255/medium.jpg
+50299,975959,Fragaria,strawberries,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/56019786/medium.jpg
+55366,50299,Fragaria × ananassa,garden strawberry,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/177727316/medium.jpeg
+63878,1324541,Fraxinus latifolia,Oregon Ash,species,https://inaturalist-open-data.s3.amazonaws.com/photos/475505/medium.jpg
+54806,47733,Fraxinus,ashes,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/74674308/medium.jpeg
+1324541,54806,Melioides,"",section,https://static.inaturalist.org/photos/111504605/medium.jpeg
+55797,1444133,Fritillaria meleagris,snake's-head fritillary,species,https://inaturalist-open-data.s3.amazonaws.com/photos/9668/medium.jpg
+47328,47329,Liliaceae,lily family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/4233595/medium.jpg
+859160,47328,Lilioideae,true lily subfamily,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/95182091/medium.jpg
+859161,859160,Lilieae,true lilies and allies,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/4233595/medium.jpg
+50619,859161,Fritillaria,Fritillaries,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/6272/medium.jpg
+1444133,50619,Fritillaria,Fritillaria subgen. Fritillaria,subgenus,https://static.inaturalist.org/photos/211160999/medium.jpg
+77253,964919,Geranium columbinum,Long-stalked Crane's-bill,species,https://inaturalist-open-data.s3.amazonaws.com/photos/41724648/medium.jpeg
+964896,47701,Geranium,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/8416265/medium.jpeg
+964919,964896,Geranium,Section Geranium,section,https://inaturalist-open-data.s3.amazonaws.com/photos/8416265/medium.jpeg
+55722,964919,Geranium pratense,Meadow Crane's-bill,species,https://inaturalist-open-data.s3.amazonaws.com/photos/212095179/medium.jpeg
+77259,964904,Geranium pyrenaicum,Hedgerow Crane's-bill,species,https://inaturalist-open-data.s3.amazonaws.com/photos/386399097/medium.jpg
+964904,964902,Batrachioidea,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/226849497/medium.jpeg
+82271,1432862,Gunnera manicata,giant rhubarb,species,https://inaturalist-open-data.s3.amazonaws.com/photos/26318999/medium.jpg
+71283,47124,Gunnerales,Gunneras and resurrection plants,order,https://inaturalist-open-data.s3.amazonaws.com/photos/330779826/medium.jpg
+71411,71283,Gunneraceae,Gunnera family,family,https://static.inaturalist.org/photos/243416913/medium.jpg
+72154,71411,Gunnera,Gunneras,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/100577056/medium.jpeg
+1432862,72154,Panke,Giant Rhubarbs,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/9721696/medium.jpeg
+82572,63054,Gymnocarpium dryopteris,northern oak fern,species,https://static.inaturalist.org/photos/293657946/medium.jpeg
+764796,121943,Polypodiidae,Leptosporangiate Ferns,subclass,https://static.inaturalist.org/photos/7329138/medium.jpeg
+47754,764796,Polypodiales,Polypod Ferns,order,https://inaturalist-open-data.s3.amazonaws.com/photos/76066835/medium.jpg
+1224540,47754,Aspleniinae,eupolypods II,suborder,https://inaturalist-open-data.s3.amazonaws.com/photos/21500141/medium.jpeg
+332916,1224540,Cystopteridaceae,"",family,https://static.inaturalist.org/photos/45118360/medium.jpg
+63054,332916,Gymnocarpium,oak ferns,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/18388/medium.jpg
+55827,1452062,Helleborus foetidus,Stinking hellebore,species,https://inaturalist-open-data.s3.amazonaws.com/photos/259328598/medium.jpeg
+746718,746709,Helleboreae,hellebores and Lenten roses,tribe,https://static.inaturalist.org/photos/21649094/medium.jpg
+55842,746718,Helleborus,Hellebores,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/106752636/medium.jpg
+1452062,55842,Griphopus,"",section,https://static.inaturalist.org/photos/22041858/medium.jpeg
+163663,82826,Hemerocallis lilioasphodelus,yellow daylily,species,https://inaturalist-open-data.s3.amazonaws.com/photos/9011873/medium.jpeg
+77373,325545,Hesperocyparis abramsiana,santa cruz cypress,species,https://inaturalist-open-data.s3.amazonaws.com/photos/15031378/medium.jpeg
+325545,1150915,Hesperocyparis,western cypresses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/144024290/medium.jpeg
+1527029,1603987,Humulus neomexicanus,western hop,species,https://inaturalist-open-data.s3.amazonaws.com/photos/418733288/medium.jpeg
+53781,47132,Cannabaceae,Hackberry Family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/37853509/medium.jpeg
+53782,53781,Humulus,Hops,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/16500/medium.jpg
+1603987,53782,Humulus lupulus,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/90572769/medium.jpg
+77493,72194,Ipheion uniflorum,Spring starflower,species,https://inaturalist-open-data.s3.amazonaws.com/photos/12001/medium.jpg
+924656,924653,Gilliesieae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/48608724/medium.jpg
+924671,924656,Leucocoryninae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/48608724/medium.jpg
+72194,924671,Ipheion,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/576166348/medium.jpg
+128728,1557184,Iris reticulata,Netted Iris,species,https://inaturalist-open-data.s3.amazonaws.com/photos/12540107/medium.jpg
+790617,47781,Iridoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/71099739/medium.jpeg
+790633,790617,Irideae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/25107224/medium.jpg
+47780,790633,Iris,Irises,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/58969251/medium.jpeg
+1526153,47780,Xiphion,Bulbous Irises,subgenus,https://static.inaturalist.org/photos/38615649/medium.jpeg
+1557184,1526153,Iridodictyum,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/115569796/medium.jpg
+77584,1437010,Juncus mertensianus,mertens' rush,species,https://inaturalist-open-data.s3.amazonaws.com/photos/160067533/medium.jpg
+52642,47162,Juncaceae,Rushes and Allies,family,https://inaturalist-open-data.s3.amazonaws.com/photos/306524062/medium.jpg
+52643,52642,Juncus,Rushes,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/403792468/medium.jpeg
+1437005,52643,Juncus,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/15159574/medium.jpeg
+1437010,1437005,Ozophyllum,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/566749431/medium.jpg
+204340,204217,Lamprocapnos spectabilis,Asian Bleeding-heart,species,https://inaturalist-open-data.s3.amazonaws.com/photos/487625794/medium.jpg
+47332,48232,Papaveraceae,Poppy Family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/178340187/medium.jpg
+868775,47332,Fumarioideae,Fumitory subfamily,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/59665121/medium.jpg
+1614099,868775,Lamprocapneae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/172749916/medium.jpeg
+204217,1614099,Lamprocapnos,"",genus,https://static.inaturalist.org/photos/19121831/medium.jpg
+59747,55571,Larix decidua,European larch,species,https://inaturalist-open-data.s3.amazonaws.com/photos/4252042/medium.JPG
+55571,1456301,Larix,larches,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/4827033/medium.jpeg
+61904,1680849,Lavandula stoechas,topped lavender,species,https://inaturalist-open-data.s3.amazonaws.com/photos/660488975/medium.jpg
+1680849,1680848,Stoechas,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/562232758/medium.jpg
+50876,50877,Layia platyglossa,tidy tips,species,https://inaturalist-open-data.s3.amazonaws.com/photos/2826/medium.jpg
+179978,632790,Madieae,"tarweeds, silverswords, and allies",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/201612397/medium.jpg
+50877,179978,Layia,Tidytips,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/35831/medium.jpg
+59432,59434,Levisticum officinale,Lovage,species,https://inaturalist-open-data.s3.amazonaws.com/photos/142335753/medium.jpg
+59434,790553,Levisticum,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/929366/medium.jpg
+223669,1542834,Lilium longiflorum,Easter lily,species,https://static.inaturalist.org/photos/71246658/medium.jpg
+48928,859161,Lilium,true lilies,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/210060579/medium.jpg
+1542834,48928,Leucolirion,Lilium sect. Leucolirion,section,https://inaturalist-open-data.s3.amazonaws.com/photos/216161137/medium.jpeg
+223938,142103,Liriope muscari,Liriope,species,https://static.inaturalist.org/photos/217883338/medium.jpeg
+1415175,508722,Ophiopogoneae,lilyturf tribe,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/60636169/medium.jpg
+142103,1415175,Liriope,Liliturfs,genus,https://static.inaturalist.org/photos/25023994/medium.jpeg
+223964,156827,Litchi chinensis,Lychee,species,https://static.inaturalist.org/photos/133754991/medium.jpg
+156827,58321,Litchi,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/1298222/medium.jpg
+77805,55343,Lomatium dissectum,Fernleaf Biscuitroot,species,https://inaturalist-open-data.s3.amazonaws.com/photos/345539788/medium.jpeg
+790592,790553,Selineae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/75570349/medium.jpeg
+55343,790592,Lomatium,Biscuitroots,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/8867/medium.jpg
+881177,164761,Lonicera caerulea edulis,Haskap,variety,https://inaturalist-open-data.s3.amazonaws.com/photos/68012150/medium.jpeg
+345605,48527,Caprifolioideae,honeysuckle subfamily,subfamily,https://static.inaturalist.org/photos/1730229/medium.jpg
+51874,345605,Lonicera,honeysuckles,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/120273217/medium.jpg
+1072552,51874,Chamaecerasus,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/212219523/medium.jpeg
+1072556,1072552,Isika,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/62612116/medium.jpg
+1072566,1072556,Coeruleae,"",subsection,https://static.inaturalist.org/photos/40387361/medium.jpg
+164761,1072566,Lonicera caerulea,Sweetberry Honeysuckle,species,https://static.inaturalist.org/photos/379325018/medium.jpg
+143688,47121,Lupinus arcticus,Arctic Lupine,species,https://inaturalist-open-data.s3.amazonaws.com/photos/52228583/medium.jpeg
+548591,507502,Genisteae,"brooms, lupines, and allies",tribe,https://static.inaturalist.org/photos/89006224/medium.jpeg
+47121,548591,Lupinus,lupines,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/249761150/medium.jpeg
+67379,47121,Lupinus latifolius,Broadleaf Lupine,species,https://inaturalist-open-data.s3.amazonaws.com/photos/207278364/medium.jpg
+56162,55978,Malva sylvestris,Common Mallow,species,https://inaturalist-open-data.s3.amazonaws.com/photos/608220986/medium.jpg
+55978,860842,Malva,Mallows,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/7691700/medium.jpg
+143698,52803,Melica smithii,Smith's Melicgrass,species,https://inaturalist-open-data.s3.amazonaws.com/photos/136050289/medium.jpg
+1111718,514989,Meliceae,"melic grasses, manna grasses, and relatives",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/76692662/medium.jpg
+52803,1111718,Melica,melicgrasses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/20894945/medium.jpeg
+181525,54570,Mentha × piperita,Peppermint,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/226081574/medium.jpg
+919178,918917,Menthinae,"balms, mints, and thymes",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/71561433/medium.jpg
+54570,919178,Mentha,mints,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/1186003/medium.jpg
+59771,59772,Mertensia virginica,Virginia bluebells,species,https://inaturalist-open-data.s3.amazonaws.com/photos/358541879/medium.jpg
+796031,48150,Cynoglossoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/11843725/medium.jpg
+796047,796031,Asperugeae,"",tribe,https://static.inaturalist.org/photos/30921081/medium.jpg
+59772,796047,Mertensia,Bluebells,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/93374/medium.jpg
+52735,1693638,Monarda didyma,Scarlet Beebalm,species,https://static.inaturalist.org/photos/4383433/medium.jpg
+52736,919178,Monarda,beebalms and bergamots,genus,https://static.inaturalist.org/photos/143013156/medium.jpeg
+1693638,52736,Monarda,"",subgenus,https://static.inaturalist.org/photos/270367840/medium.jpeg
+85320,1693638,Monarda fistulosa,wild bergamot,species,https://inaturalist-open-data.s3.amazonaws.com/photos/301795454/medium.jpg
+126741,56091,Morus nigra,black mulberry,species,https://inaturalist-open-data.s3.amazonaws.com/photos/260207304/medium.jpg
+50998,47132,Moraceae,mulberry and fig family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/68686108/medium.jpeg
+1529488,50998,Moreae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/51588931/medium.jpeg
+56091,1529488,Morus,Mulberries,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/1911357/medium.jpg
+1555489,1555488,Mutarda nigra,Black Mustard,species,https://inaturalist-open-data.s3.amazonaws.com/photos/20673079/medium.jpeg
+1555488,574731,Mutarda,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/80331856/medium.jpeg
+48622,48624,Nepeta cataria,Catnip,species,https://inaturalist-open-data.s3.amazonaws.com/photos/4209829/medium.JPG
+919180,918917,Nepetinae,"catmints, ground ivies, and hyssops",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/65404695/medium.jpg
+48624,919180,Nepeta,catmints,genus,https://static.inaturalist.org/photos/24782442/medium.jpeg
+62313,1673501,Nigella damascena,love-in-a-mist,species,https://static.inaturalist.org/photos/199310420/medium.jpg
+746717,746709,Nigelleae,"",tribe,https://static.inaturalist.org/photos/25694162/medium.jpg
+62314,746717,Nigella,Love-in-a-mist,genus,https://static.inaturalist.org/photos/82552938/medium.jpeg
+1673501,62314,Erobatos,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/149608641/medium.jpeg
+78257,72262,Olsynium douglasii,grasswidow,species,https://static.inaturalist.org/photos/83362532/medium.jpeg
+790635,790617,Sisyrinchieae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/2655532/medium.jpg
+72262,790635,Olsynium,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/99896857/medium.jpg
+83914,83915,Oplopanax horridus,Devil's Club,species,https://inaturalist-open-data.s3.amazonaws.com/photos/88963272/medium.jpg
+83915,525719,Oplopanax,Devil's Clubs and Walking Sticks,genus,https://static.inaturalist.org/photos/93922262/medium.jpg
+404400,156674,Osmanthus heterophyllus,holly olive,species,https://static.inaturalist.org/photos/68823225/medium.jpeg
+156674,47733,Osmanthus,Sweet olives,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/1472053/medium.jpg
+57805,865006,Oxalis articulata,pink-sorrel,species,https://static.inaturalist.org/photos/80751692/medium.jpg
+865006,864989,Articulatae,"",section,https://static.inaturalist.org/photos/32832773/medium.jpg
+61963,865007,Oxalis debilis,Largeflower pink-sorrel,species,https://inaturalist-open-data.s3.amazonaws.com/photos/62296833/medium.jpeg
+865007,864989,Ionoxalis,scaly-bulbed Oxalis,section,https://inaturalist-open-data.s3.amazonaws.com/photos/25365865/medium.jpeg
+62831,62848,Persea americana,Avocado,species,https://static.inaturalist.org/photos/188938346/medium.jpg
+48808,47124,Laurales,"laurels, spicebushes, and allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/190737422/medium.jpg
+48809,48808,Lauraceae,laurels,family,https://inaturalist-open-data.s3.amazonaws.com/photos/190737330/medium.jpg
+62848,48809,Persea,"",genus,https://static.inaturalist.org/photos/73624628/medium.jpg
+58185,1605688,Phacelia tanacetifolia,Lacy phacelia,species,https://inaturalist-open-data.s3.amazonaws.com/photos/140399548/medium.jpeg
+795678,48150,Hydrophylloideae,"baby blue eyes, Phacelias, and waterleaves",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/10984131/medium.jpg
+49347,795678,Phacelia,Scorpionweeds,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/32535473/medium.jpg
+1605661,49347,Phacelia,Subgenus Phacelia,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/203819181/medium.jpeg
+1605688,1605661,Ramosissimae,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/67800665/medium.jpeg
+52468,52470,Philadelphus coronarius,Sweet Mock Orange,species,https://static.inaturalist.org/photos/79457044/medium.jpg
+47195,47124,Cornales,"dogwoods, hydrangeas, and allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/79182087/medium.jpg
+52469,47195,Hydrangeaceae,hydrangea family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/154345374/medium.jpeg
+52470,52469,Philadelphus,mock oranges,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/83023833/medium.jpeg
+181681,126186,Photinia × fraseri,Red Tip Photinia,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/5188983/medium.jpeg
+126186,723302,Photinia,Christmas berries,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/18293379/medium.jpg
+58722,1606839,Pinus sylvestris,Scots pine,species,https://static.inaturalist.org/photos/60121428/medium.jpeg
+790771,790732,Pinus,"Eurasian, red, and tropical pines",section,https://inaturalist-open-data.s3.amazonaws.com/photos/8753738/medium.jpg
+1606839,790771,Pinus,"",subsection,https://inaturalist-open-data.s3.amazonaws.com/photos/64504368/medium.jpg
+57287,57285,Plectritis macrocera,Longhorn Seablush,species,https://inaturalist-open-data.s3.amazonaws.com/photos/481001266/medium.jpg
+345609,48527,Valerianoideae,Valerians and Allies,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/251633183/medium.jpeg
+57285,345609,Plectritis,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/127587312/medium.jpeg
+170939,1430522,Populus × canescens,Grey Poplar,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/166474818/medium.jpg
+56136,742870,Primula vulgaris,Primrose,species,https://static.inaturalist.org/photos/114356129/medium.jpg
+48064,47181,Primulaceae,primrose family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/15229725/medium.jpeg
+791934,48064,Primuloideae,primrose subfamily,subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/62300076/medium.jpg
+791968,791934,Primuleae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/638490/medium.JPG
+55820,791968,Primula,Primroses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/64504107/medium.jpg
+742749,55820,Primula,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/54702529/medium.jpeg
+742870,742749,Primula,Section Primula,section,https://static.inaturalist.org/photos/259502265/medium.jpeg
+63735,1205922,Prunus domestica,Plum,species,https://inaturalist-open-data.s3.amazonaws.com/photos/340356965/medium.jpg
+886531,47351,Prunus,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/40183935/medium.jpg
+1205922,886531,Prunus,Old World Plums,section,https://inaturalist-open-data.s3.amazonaws.com/photos/141125964/medium.jpeg
+56133,1520309,Quercus robur,English oak,species,https://inaturalist-open-data.s3.amazonaws.com/photos/110607739/medium.jpeg
+47851,47852,Quercus,oaks,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/90880312/medium.jpg
+861029,47851,Quercus,high-latitude oaks,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/56307945/medium.jpg
+861033,861029,Quercus,white oaks,section,https://inaturalist-open-data.s3.amazonaws.com/photos/34920545/medium.jpg
+1709094,861033,Quercus,Eurasian White Oaks,subsection,https://static.inaturalist.org/photos/734292371/medium.jpg
+1520309,1709094,Quercus robur,Pedunculate Oak Complex,complex,https://inaturalist-open-data.s3.amazonaws.com/photos/482832455/medium.jpg
+51251,51250,Rheum rhabarbarum,Rhubarb,species,https://static.inaturalist.org/photos/117044857/medium.jpeg
+922242,922206,Rumiceae,"Docks, Sorrels and Rhubarbs",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/54802051/medium.jpeg
+51250,922242,Rheum,Rhubarbs,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/527510842/medium.jpg
+83059,1459471,Rhododendron maximum,great rhododendron,species,https://inaturalist-open-data.s3.amazonaws.com/photos/44459098/medium.jpeg
+60365,60364,Rhododendron ponticum ponticum,"",subspecies,https://inaturalist-open-data.s3.amazonaws.com/photos/273157845/medium.jpg
+60364,1459471,Rhododendron ponticum,Pontic Rhododendron,species,https://inaturalist-open-data.s3.amazonaws.com/photos/136245/medium.jpg
+78882,1511489,Rosa multiflora,multiflora rose,species,https://inaturalist-open-data.s3.amazonaws.com/photos/4170732/medium.jpg
+1511489,1607579,Synstylae,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/200661007/medium.jpeg
+54436,1449387,Rubus idaeus,red raspberry,species,https://inaturalist-open-data.s3.amazonaws.com/photos/85705150/medium.jpeg
+922171,415343,Rubeae,Brambles,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/37349706/medium.jpeg
+47544,922171,Rubus,brambles,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/1148035/medium.JPG
+1360635,47544,Idaeobatus,raspberries,subgenus,https://static.inaturalist.org/photos/3009694/medium.jpg
+1449387,1360635,Idaei,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/10905979/medium.jpg
+765394,1665961,Sambucus nigra,European black elderberry,species,https://inaturalist-open-data.s3.amazonaws.com/photos/39872800/medium.jpeg
+52689,781703,Sambucus,elders,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/138654790/medium.jpeg
+1665961,52689,Sambucus nigra,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/104695913/medium.jpg
+53778,1504284,Santolina chamaecyparissus,Lavender-cotton,species,https://inaturalist-open-data.s3.amazonaws.com/photos/571199/medium.jpg
+900993,373844,Santolininae,"",subtribe,https://static.inaturalist.org/photos/296682674/medium.jpg
+53780,900993,Santolina,Lavender-cottons,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/82715221/medium.jpg
+1504284,53780,Santolina chamaecyparissus,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/52699902/medium.jpg
+79030,1447323,Sedum oreganum,Oregon Stonecrop,species,https://inaturalist-open-data.s3.amazonaws.com/photos/47196326/medium.jpg
+51890,71289,Crassulaceae,stonecrop family,family,https://static.inaturalist.org/photos/76474024/medium.jpg
+889256,51890,Sempervivoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/26707624/medium.jpg
+1092926,889256,Sedeae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/7155161/medium.jpg
+55735,1092926,Sedum,stonecrops,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/137304118/medium.jpeg
+1447323,55735,Gormania,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/40749126/medium.jpeg
+359466,359467,Silaum silaus,Pepper-saxifrage,species,https://inaturalist-open-data.s3.amazonaws.com/photos/929205/medium.jpg
+359467,790553,Silaum,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/929205/medium.jpg
+49918,1439845,Sisyrinchium bellum,western blue-eyed grass,species,https://inaturalist-open-data.s3.amazonaws.com/photos/754399453/medium.jpg
+49917,790635,Sisyrinchium,blue-eyed grasses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/34172354/medium.jpeg
+1439845,49917,Sisyrinchium,"",section,https://static.inaturalist.org/photos/6636612/medium.jpg
+48583,48582,Sorbus sitchensis,Sitka Mountain-Ash,species,https://inaturalist-open-data.s3.amazonaws.com/photos/145542514/medium.jpg
+48582,723302,Sorbus,Rowans and Mountain Ashes,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/327388047/medium.jpg
+47406,47408,Spartium junceum,Spanish Broom,species,https://static.inaturalist.org/photos/79942240/medium.jpeg
+47408,548591,Spartium,Spanish Brooms,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/122896976/medium.jpeg
+326761,81754,Thymus × citriodorus,Lemon Thyme,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/238138741/medium.jpeg
+81754,919178,Thymus,Thymes,genus,https://static.inaturalist.org/photos/167107445/medium.jpg
+128848,53303,Tolmiea menziesii,Youth-on-Age,species,https://inaturalist-open-data.s3.amazonaws.com/photos/381398891/medium.jpeg
+48386,71289,Saxifragaceae,saxifrage family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/32017311/medium.jpeg
+1424203,48386,Heuchereae,alumroot tribe,tribe,https://static.inaturalist.org/photos/96979988/medium.jpg
+53303,1424203,Tolmiea,piggyback plants and youth-on-ages,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/6254/medium.jpg
+169856,155898,Trachelospermum jasminoides,Star jasmine,species,https://inaturalist-open-data.s3.amazonaws.com/photos/65041960/medium.jpeg
+47363,47124,Gentianales,"Gentians, Dogbanes, Madders, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/6232/medium.jpg
+47362,47363,Apocynaceae,"dogbanes, milkweeds, and allies",family,https://inaturalist-open-data.s3.amazonaws.com/photos/138510430/medium.jpeg
+427366,47362,Apocynoideae,"",subfamily,https://static.inaturalist.org/photos/70009679/medium.jpeg
+632335,427366,Apocyneae,"",tribe,https://static.inaturalist.org/photos/106225/medium.jpg
+632341,632335,Chonemorphinae,"",subtribe,https://static.inaturalist.org/photos/10503760/medium.jpg
+155898,632341,Trachelospermum,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/2344578/medium.JPG
+130991,1556345,Tradescantia virginiana,Virginia spiderwort,species,https://inaturalist-open-data.s3.amazonaws.com/photos/198713059/medium.jpeg
+49146,47163,Commelinales,Spiderworts and Allies,order,https://inaturalist-open-data.s3.amazonaws.com/photos/13524791/medium.jpeg
+49147,49146,Commelinaceae,Spiderworts,family,https://static.inaturalist.org/photos/1475331/medium.jpg
+1432346,49147,Commelinoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/1860338/medium.jpg
+1276252,1432346,Tradescantieae,"",tribe,https://static.inaturalist.org/photos/21658795/medium.jpeg
+1685391,1276252,Tradescantiinae,Spiderworts and relatives,subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/260984006/medium.jpg
+49145,1685391,Tradescantia,Spiderworts,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/35495789/medium.jpeg
+1374155,49145,Tradescantia,Grass Spiderworts,subgenus,https://static.inaturalist.org/photos/100260611/medium.jpg
+1556345,1374155,Tradescantia virginiana,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/21373805/medium.jpeg
+49463,1413207,Trillium ovatum,Pacific trillium,species,https://inaturalist-open-data.s3.amazonaws.com/photos/483944196/medium.jpg
+49464,47329,Melanthiaceae,"Herb-Paris, False Hellebores, Trilliums and allies",family,https://inaturalist-open-data.s3.amazonaws.com/photos/129437915/medium.jpg
+858333,49464,Parideae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/57996302/medium.jpg
+49465,858333,Trillium,trilliums,genus,https://static.inaturalist.org/photos/15296295/medium.jpg
+1413207,49465,Callipetalon,Trillium subgen. Callipetalon,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/112754225/medium.jpg
+79461,1567959,Ulmus minor,Field Elm,species,https://inaturalist-open-data.s3.amazonaws.com/photos/111979192/medium.jpg
+53548,47132,Ulmaceae,elm family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/14642890/medium.jpg
+53549,53548,Ulmus,elms,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/233093151/medium.jpg
+1664439,53549,Ulmus,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/541411704/medium.jpg
+1664442,1664439,Foliaceae,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/164092406/medium.jpg
+1567959,1664442,Ulmus minor,Field Elm complex,complex,https://inaturalist-open-data.s3.amazonaws.com/photos/179501003/medium.jpg
+56160,1105640,Valeriana officinalis,common valerian,species,https://inaturalist-open-data.s3.amazonaws.com/photos/135328682/medium.jpeg
+56161,345609,Valeriana,valerians,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/217362813/medium.jpg
+1105640,56161,Valeriana officinalis,Common Valerian Complex,complex,https://inaturalist-open-data.s3.amazonaws.com/photos/78028926/medium.jpeg
+124741,54774,Viburnum lantana,Wayfaring-tree,species,https://inaturalist-open-data.s3.amazonaws.com/photos/538587517/medium.jpg
+205878,55969,Viburnum opulus americanum,American Highbush Cranberry,variety,https://inaturalist-open-data.s3.amazonaws.com/photos/421160757/medium.jpg
+81605,47787,Yucca filamentosa,common yucca,species,https://static.inaturalist.org/photos/82597214/medium.jpg
+194780,47599,Agavoideae,Century plant subfamily,subfamily,https://static.inaturalist.org/photos/6737874/medium.png
+47787,194780,Yucca,Yuccas,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/77920143/medium.jpeg
+1515671,1515670,× Hesperotropsis leylandii,Leyland cypress,species,https://static.inaturalist.org/photos/352087339/medium.jpeg
+1515670,1150915,× Hesperotropsis,"",genushybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/1615780/medium.jpg
+169474,1416877,Symphyotrichum novi-belgii,New York aster,species,https://inaturalist-open-data.s3.amazonaws.com/photos/710143886/medium.jpg
+461542,632790,Astereae,asters and allies,tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/15416442/medium.jpg
+972608,461542,Symphyotrichinae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/97194729/medium.jpg
+56112,972608,Symphyotrichum,American asters,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/5044116/medium.jpg
+1416869,56112,Symphyotrichum,common American asters,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/182356953/medium.jpg
+1416875,1416869,Symphyotrichum,"bushy, eastern, heart-leaved, and old field asters",section,https://static.inaturalist.org/photos/54332233/medium.jpeg
+1416877,1416875,Symphyotrichum,eastern American asters,subsection,https://inaturalist-open-data.s3.amazonaws.com/photos/96378098/medium.jpeg
+60015,60001,Dianthus barbatus,Sweet-William,species,https://inaturalist-open-data.s3.amazonaws.com/photos/108907569/medium.jpg
+48567,47366,Caryophyllaceae,pink family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/7017/medium.jpg
+791473,48567,Caryophylloideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/96946225/medium.jpg
+791474,791473,Caryophylleae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/250900614/medium.jpeg
+60001,791474,Dianthus,carnations,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/141115670/medium.jpg
+320809,143763,Hottonia palustris,Water Violet,species,https://static.inaturalist.org/photos/132540807/medium.jpeg
+143763,791968,Hottonia,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/364316/medium.jpg
+79441,52843,Tripleurospermum inodorum,scentless mayweed,species,https://inaturalist-open-data.s3.amazonaws.com/photos/217137147/medium.jpg
+900982,373844,Anthemidinae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/20342429/medium.jpeg
+52843,900982,Tripleurospermum,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/9823/medium.jpg
+75938,1642302,Callitriche stagnalis,Pond water-starwort,species,https://inaturalist-open-data.s3.amazonaws.com/photos/306557901/medium.jpeg
+841014,50638,Callitricheae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/30624364/medium.jpg
+58096,841014,Callitriche,Water Starworts,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/12831256/medium.jpeg
+1642302,58096,Callitriche palustris,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/129564986/medium.jpg
+833580,1105043,Achillea roseoalba,Pink Rose Yarrow,species,https://inaturalist-open-data.s3.amazonaws.com/photos/23642512/medium.jpeg
+900988,373844,Matricariinae,"",subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/42536546/medium.jpg
+52818,900988,Achillea,yarrows,genus,https://static.inaturalist.org/photos/19971995/medium.jpeg
+1105043,52818,Achillea millefolium,common yarrow complex,complex,https://static.inaturalist.org/photos/19971995/medium.jpeg
+950609,1073068,Anemonoides grayi,Gray's anemone,species,https://static.inaturalist.org/photos/13386/medium.jpg
+1073068,950583,Anemonoides quinquefolia,wood anemone species complex,complex,https://inaturalist-open-data.s3.amazonaws.com/photos/66010721/medium.jpeg
+950603,950583,Anemonoides nemorosa,wood anemone,species,https://inaturalist-open-data.s3.amazonaws.com/photos/732011/medium.jpg
+119822,1649134,Arabis hirsuta,Hairy Rockcress,species,https://inaturalist-open-data.s3.amazonaws.com/photos/70387869/medium.jpg
+58068,792384,Arabis,Rock-cresses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/15158/medium.jpg
+1649134,58068,Arabis hirsuta,"",complex,https://inaturalist-open-data.s3.amazonaws.com/photos/292376479/medium.jpg
+124815,59571,Arctium tomentosum,Woolly Burdock,species,https://inaturalist-open-data.s3.amazonaws.com/photos/84746715/medium.jpg
+632885,632883,Carduinae,Thistles and Burdocks,subtribe,https://static.inaturalist.org/photos/21875073/medium.jpeg
+59571,632885,Arctium,burdocks,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/13564/medium.jpg
+204246,204204,Atocion armeria,Sweet William Catchfly,species,https://static.inaturalist.org/photos/83401547/medium.jpg
+791475,791473,Sileneae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/208805237/medium.jpeg
+204204,791475,Atocion,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/20412978/medium.jpeg
+68033,1089681,Bromus briziformis,rattlesnake brome,species,https://inaturalist-open-data.s3.amazonaws.com/photos/291693323/medium.jpg
+602023,514989,Bromeae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/35161127/medium.jpg
+52701,602023,Bromus,bromes,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/271464058/medium.jpg
+1089681,52701,Bromus,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/72133326/medium.jpeg
+160005,633264,Carex macloviana,Thickhead sedge,species,https://inaturalist-open-data.s3.amazonaws.com/photos/347497747/medium.jpeg
+47161,47162,Cyperaceae,Sedges,family,https://inaturalist-open-data.s3.amazonaws.com/photos/77571016/medium.jpg
+873509,47161,Cyperoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/18432491/medium.jpeg
+924136,873509,Cariceae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/48504168/medium.jpg
+48571,924136,Carex,true sedges,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/18432491/medium.jpeg
+1120853,48571,Vignea,Carex subg. Vignea,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/60966120/medium.jpg
+633264,1120853,Cyperoideae,Carex sect. Cyperoideae,section,https://inaturalist-open-data.s3.amazonaws.com/photos/11466840/medium.jpg
+64183,1459714,Carex tumulicola,foothill sedge,species,https://inaturalist-open-data.s3.amazonaws.com/photos/354873640/medium.jpg
+1459714,1120853,Carex disticha,Carex Disticha Clade,complex,https://inaturalist-open-data.s3.amazonaws.com/photos/411612985/medium.jpeg
+76214,972154,Centaurea stoebe,spotted knapweed,species,https://inaturalist-open-data.s3.amazonaws.com/photos/590005882/medium.jpg
+632887,632883,Centaureinae,Knapweeds and Allies,subtribe,https://inaturalist-open-data.s3.amazonaws.com/photos/342874422/medium.jpeg
+48160,632887,Centaurea,knapweeds,genus,https://static.inaturalist.org/photos/28956867/medium.jpg
+971683,48160,Centaurea,"",subgenus,https://static.inaturalist.org/photos/68544761/medium.jpg
+972154,971683,Centaurea,"",section,https://static.inaturalist.org/photos/77798831/medium.jpeg
+360164,1196065,Clinopodium menthifolium,Wood Calamint,species,https://static.inaturalist.org/photos/62287060/medium.jpg
+53204,919178,Clinopodium,Calamints,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/562378330/medium.jpg
+1613481,53204,Clinopodium,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/321020293/medium.jpeg
+1521553,1613481,Calamintha,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/167464329/medium.jpg
+1196065,1521553,Clinopodium nepeta,Lesser Calamint,complex,https://static.inaturalist.org/photos/28474816/medium.jpeg
+51048,51051,Dicentra formosa,Pacific Bleeding Heart,species,https://inaturalist-open-data.s3.amazonaws.com/photos/76022505/medium.jpg
+1614101,868775,Dicentreae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/8862789/medium.jpg
+51051,1614101,Dicentra,Bleedinghearts,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/8862789/medium.jpg
+50628,50630,Erysimum capitatum,Western Wallflower,species,https://inaturalist-open-data.s3.amazonaws.com/photos/42162834/medium.jpg
+903171,1473859,Erysimeae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/31387571/medium.jpeg
+50630,903171,Erysimum,Wallflowers,genus,https://static.inaturalist.org/photos/63101390/medium.jpeg
+57511,51607,Galanthus woronowii,Green Snowdrop,species,https://static.inaturalist.org/photos/288386/medium.jpg
+51607,924776,Galanthus,snowdrops,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/112148867/medium.jpg
+55967,1686739,Galeopsis bifida,Bifid Hemp-nettle,species,https://inaturalist-open-data.s3.amazonaws.com/photos/307945859/medium.jpg
+918903,48623,Lamioideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/46210916/medium.jpeg
+55968,918903,Galeopsis,Hempnettles,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/30162184/medium.jpg
+1686739,55968,Galeopsis,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/9464792/medium.jpg
+77288,61064,Glyceria declinata,low manna grass,species,https://inaturalist-open-data.s3.amazonaws.com/photos/665089/medium.jpeg
+61064,1111718,Glyceria,manna grasses,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/87781838/medium.jpeg
+163548,55883,Hedera colchica,Persian Ivy,species,https://inaturalist-open-data.s3.amazonaws.com/photos/54889769/medium.jpeg
+55883,525719,Hedera,ivies,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/63122305/medium.jpg
+164133,1557188,Iris sanguinea,Japanese Iris,species,https://inaturalist-open-data.s3.amazonaws.com/photos/139678079/medium.jpg
+1184311,47780,Limniris,Common Beardless Irises,subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/3581708/medium.jpeg
+1351803,1184311,Limniris,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/280029495/medium.jpeg
+1557188,1351803,Limniris,Siberian Irises,subsection,https://inaturalist-open-data.s3.amazonaws.com/photos/381101161/medium.jpg
+54504,54495,Juglans nigra,eastern black walnut,species,https://inaturalist-open-data.s3.amazonaws.com/photos/38351837/medium.jpg
+164262,1437014,Juncus filiformis,Thread Rush,species,https://inaturalist-open-data.s3.amazonaws.com/photos/82596547/medium.jpg
+1677195,52643,Agathryon,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/80707118/medium.jpg
+1437014,1677195,Juncotypus,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/208271570/medium.jpg
+135883,701533,Juniperus scopulorum,Rocky Mountain Juniper,species,https://inaturalist-open-data.s3.amazonaws.com/photos/681906930/medium.jpg
+47574,1150915,Juniperus,junipers,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/222457266/medium.jpg
+701533,47574,Sabina,scale-leaf junipers,section,https://inaturalist-open-data.s3.amazonaws.com/photos/179769384/medium.jpg
+77642,50321,Lathyrus palustris,marsh pea,species,https://inaturalist-open-data.s3.amazonaws.com/photos/4315670/medium.jpg
+403427,1404861,Leucanthemum ircutianum,"",species,https://inaturalist-open-data.s3.amazonaws.com/photos/83275334/medium.jpg
+164671,57185,Leymus arenarius,lyme grass,species,https://inaturalist-open-data.s3.amazonaws.com/photos/49571789/medium.jpg
+57185,1138150,Leymus,"",genus,https://inaturalist-open-data.s3.amazonaws.com/photos/11813/medium.jpg
+223666,1542814,Lilium candidum,Madonna lily,species,https://static.inaturalist.org/photos/166792719/medium.jpg
+1542814,48928,Liriotypus,Lilium sect. Liriotypus,section,https://static.inaturalist.org/photos/166793191/medium.jpg
+77776,1441533,Linaria dalmatica,Balkan toadflax,species,https://static.inaturalist.org/photos/280137127/medium.jpeg
+50791,556743,Linaria,Toadflaxes,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/607688611/medium.jpg
+1441533,50791,Speciosae,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/562364574/medium.jpg
+777723,1072562,Lonicera hispida,"",species,https://inaturalist-open-data.s3.amazonaws.com/photos/59374683/medium.jpeg
+1072562,1072556,Bracteatae,"",subsection,https://static.inaturalist.org/photos/64312543/medium.jpg
+60881,1072557,Lonicera involucrata,twinberry honeysuckle,species,https://inaturalist-open-data.s3.amazonaws.com/photos/52126544/medium.jpeg
+1072557,1072556,Distegiae,"",subsection,https://inaturalist-open-data.s3.amazonaws.com/photos/3359398/medium.jpg
+164834,1665464,Lotus pedunculatus,greater bird's-foot-trefoil,species,https://inaturalist-open-data.s3.amazonaws.com/photos/288053899/medium.jpeg
+533443,507502,Loteae,"",tribe,https://static.inaturalist.org/photos/2086190/medium.jpg
+47436,533443,Lotus,bird's-foot trefoils,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/82867006/medium.jpg
+1665464,47436,Lotus,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/129826667/medium.jpg
+51808,1629773,Lysimachia punctata,Dotted Loosestrife,species,https://static.inaturalist.org/photos/42493882/medium.jpg
+791932,48064,Myrsinoideae,Cape Myrtle subfamily,subfamily,https://static.inaturalist.org/photos/107049454/medium.jpg
+48063,791932,Lysimachia,Loosestrifes,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/24762031/medium.jpg
+1629773,48063,Nummularia,"",section,https://static.inaturalist.org/photos/42493882/medium.jpg
+127196,49131,Myosotis stricta,blue forget-me-not,species,https://inaturalist-open-data.s3.amazonaws.com/photos/285889948/medium.jpg
+796044,796031,Myosotideae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/79180679/medium.jpg
+49131,796044,Myosotis,Forget-me-nots,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/11134304/medium.jpg
+50648,50651,Nemophila menziesii,Menzies' baby blue eyes,species,https://inaturalist-open-data.s3.amazonaws.com/photos/486978334/medium.jpg
+50651,795678,Nemophila,baby blue eyes and allies,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/4795045/medium.jpg
+51119,1693360,Nymphaea odorata,American white waterlily,species,https://inaturalist-open-data.s3.amazonaws.com/photos/88047279/medium.jpg
+51120,47124,Nymphaeales,"Waterlilies, Fanworts, and Allies",order,https://inaturalist-open-data.s3.amazonaws.com/photos/3008652/medium.JPG
+51121,51120,Nymphaeaceae,Waterlily Family,family,https://inaturalist-open-data.s3.amazonaws.com/photos/115591053/medium.jpeg
+51122,51121,Nymphaea,Waterlilies,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/8612205/medium.jpg
+1693361,51122,Nymphaea,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/327084970/medium.jpeg
+1693360,1693361,Nymphaea,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/422128035/medium.jpg
+58960,1045684,Plantago coronopus,Buck's-horn Plantain,species,https://inaturalist-open-data.s3.amazonaws.com/photos/470612101/medium.jpg
+840983,50638,Plantagineae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/336156466/medium.jpeg
+50636,840983,Plantago,plantains,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/31254943/medium.jpg
+1045682,50636,Coronopus,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/155821760/medium.jpeg
+1045684,1045682,Coronopus,Section Coronopus,section,https://inaturalist-open-data.s3.amazonaws.com/photos/110987585/medium.jpeg
+58763,47752,Polystichum imbricans,Narrowleaf sword fern,species,https://inaturalist-open-data.s3.amazonaws.com/photos/207266310/medium.jpg
+961001,47754,Polypodiineae,eupolypods I,suborder,https://inaturalist-open-data.s3.amazonaws.com/photos/76066835/medium.jpg
+47753,961001,Dryopteridaceae,shieldfern family,family,https://static.inaturalist.org/photos/161285165/medium.jpg
+870758,47753,Dryopteridoideae,"",subfamily,https://inaturalist-open-data.s3.amazonaws.com/photos/11349490/medium.jpeg
+47752,870758,Polystichum,shield ferns,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/887917/medium.jpeg
+54838,1430521,Populus balsamifera,balsam poplar,species,https://static.inaturalist.org/photos/156783951/medium.jpg
+1430521,47566,Tacamahaca,balsam poplars,section,https://static.inaturalist.org/photos/29169578/medium.jpg
+850784,379255,Reynoutria × bohemica,Bohemian Knotweed,hybrid,https://inaturalist-open-data.s3.amazonaws.com/photos/229589421/medium.jpg
+379255,922240,Reynoutria,Rhizomatous Knotweeds,genus,https://static.inaturalist.org/photos/7065992/medium.jpg
+54429,47130,Ribes uva-crispa,European gooseberry,species,https://inaturalist-open-data.s3.amazonaws.com/photos/30123059/medium.jpg
+82110,1449411,Rubus allegheniensis,Allegheny blackberry,species,https://inaturalist-open-data.s3.amazonaws.com/photos/514262843/medium.jpg
+1360636,47544,Rubus,Blackberries,subgenus,https://static.inaturalist.org/photos/110952887/medium.jpeg
+1449411,1360636,Alleghenienses,Section Alleghenienses,section,https://inaturalist-open-data.s3.amazonaws.com/photos/171846558/medium.jpeg
+55821,1540587,Rumex acetosa,Common Sorrel,species,https://inaturalist-open-data.s3.amazonaws.com/photos/130014502/medium.jpeg
+53196,922242,Rumex,docks and sorrels,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/14989/medium.jpg
+1540583,53196,Acetosa,"",subgenus,https://static.inaturalist.org/photos/42079112/medium.jpg
+1540587,1540583,Acetosa,"",section,https://static.inaturalist.org/photos/411328937/medium.jpeg
+125790,48681,Spiraea japonica,Japanese Spirea,species,https://inaturalist-open-data.s3.amazonaws.com/photos/524079302/medium.jpg
+922116,922110,Spiraeeae,"",tribe,https://inaturalist-open-data.s3.amazonaws.com/photos/42274400/medium.jpeg
+48681,922116,Spiraea,meadowsweets,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/20524813/medium.jpeg
+125791,48681,Spiraea thunbergii,Thunberg's meadowsweet,species,https://inaturalist-open-data.s3.amazonaws.com/photos/1635994/medium.jpg
+429454,47732,Syringa meyeri,korean lilac,species,https://inaturalist-open-data.s3.amazonaws.com/photos/17596826/medium.jpeg
+47732,47733,Syringa,Lilacs,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/27079/medium.jpg
+60198,1582578,Trifolium cyathiferum,bowl clover,species,https://inaturalist-open-data.s3.amazonaws.com/photos/1042792/medium.jpg
+512504,507502,Trifolieae,"",tribe,https://static.inaturalist.org/photos/285473084/medium.jpg
+51876,512504,Trifolium,clovers,genus,https://static.inaturalist.org/photos/187688592/medium.jpg
+967289,51876,Trifolium,"",subgenus,https://inaturalist-open-data.s3.amazonaws.com/photos/417212223/medium.jpeg
+1582578,967289,Involucrarium,"",section,https://inaturalist-open-data.s3.amazonaws.com/photos/221239482/medium.jpeg
+62339,56165,Verbascum densiflorum,Dense-flowered Mullein,species,https://inaturalist-open-data.s3.amazonaws.com/photos/21561305/medium.jpg
+47151,48151,Scrophulariaceae,figwort family,family,https://static.inaturalist.org/photos/55578/medium.jpg
+941815,47151,Scrophularieae,"",tribe,https://static.inaturalist.org/photos/51834870/medium.jpeg
+56165,941815,Verbascum,mulleins,genus,https://static.inaturalist.org/photos/21060503/medium.jpg
+57307,1676371,Vicia pannonica,Hungarian vetch,species,https://inaturalist-open-data.s3.amazonaws.com/photos/302369/medium.jpg
+52472,633087,Vicia,Vetches,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/51639903/medium.jpg
+1676364,52472,Vicia,Vicia subgen. Vicia,subgenus,https://static.inaturalist.org/photos/488976744/medium.jpeg
+1676371,1676364,Hypechusa,Vicia sect. Hypechusa,section,https://inaturalist-open-data.s3.amazonaws.com/photos/121832467/medium.jpeg
+55739,1392780,Viola tricolor,Wild Pansy,species,https://inaturalist-open-data.s3.amazonaws.com/photos/9555/medium.jpg
+239653,54516,Brassica oleracea capitata,Cabbage,variety,https://inaturalist-open-data.s3.amazonaws.com/photos/65966455/medium.jpg
+53403,47407,Genista monspessulana,French broom,species,https://inaturalist-open-data.s3.amazonaws.com/photos/111354296/medium.jpg
+47407,548591,Genista,Brooms,genus,https://inaturalist-open-data.s3.amazonaws.com/photos/40488511/medium.jpeg

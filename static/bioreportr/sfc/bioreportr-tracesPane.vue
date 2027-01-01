@@ -771,6 +771,8 @@ bioreportr.traces.control = function (that, storyPage, map, events, active, load
 /* The map takes the whole column, dimmed so that the records stand out against it */
 .mxcw-leftPane.mxcw-traces-active .mxcw-map {
     height: 100% !important;
+    /* As dark as the dimmed imagery, so that the timeline can be read before it has loaded */
+    background-color: #10191d;
 }
 .mxcw-leftPane.mxcw-traces-active > .mxcw-data,
 .mxcw-leftPane.mxcw-traces-active > .resize-bar {
@@ -1137,17 +1139,16 @@ bioreportr.traces.control = function (that, storyPage, map, events, active, load
 <template>
 <div id="in-memory-of-plants" class="section level2 mxcw-paneKey-Traces"><h2>In Memory of Plants</h2><div class="mxcw-sectionInner"><div class="mxcw-sectionColumn">
 
-<!-- DRAFT acknowledgement for Galiano Island - to be confirmed by the project team before publication -->
-<p>Galiano Island lies within the unceded traditional territories of the
-Penelakut, Lamalcha, Hwlitsum and other Hul’q’umi’num-speaking peoples,
-who have cared for these lands and waters since time immemorial.</p>
+<p>Pune’luxutth’, Quw’utsun’, Lamalchi, W̱SÁNEĆ, Tsawwassen and other
+Coast Salish Peoples have cared for these lands and waters since time
+immemorial.</p>
 <p>The memory preserved here is much more limited: collected specimens,
 names written down on lists, and observations shared through
 iNaturalist, reaching back to 1928.</p>
 <p>Each record is a moment when someone stopped to take note of a
 plant.</p>
 <p>Some plants have long been recorded, while others have appeared only
-in more recent years. Still others have gone unseen for decades, <a href="#pane:LostPlants" class="mxcw-traces-next">quietly disappearing
+in more recent years. Still others have gone unreported for decades, <a href="#pane:LostPlants" class="mxcw-traces-next">quietly disappearing
 from the record.</a></p>
 </div></div></div>
 </template>

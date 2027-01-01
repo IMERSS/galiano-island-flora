@@ -1,34 +1,57 @@
-# Run the workflow for Galiano Island's vascular plants, from the digitized sources to the checklist, the scripts in scripts/,
-# each only if the one before it succeeded. Run it whenever a source, a decision or the reviewers' answers change.
+# Run the project's workflow, from the sources of its plant records to the list of every name reported with the decision on it. Run it whenever a
+# source, a key or the reviewers' answers change:
 #
-#   1. Normalize      one Darwin Core file for each source, its names resolved by the taxon key
-#   2. Consolidate    every source in one catalogue, and the records of names not on the checklist beside it, with the
-#                     decisions on single records applied, from keys/record_decisions.csv
-#   3. Pool           every decision and note in the common review key, and the open questions in the review sheet
-#   4. Working list   every reported name with its decision, filtered into the checklist, the excluded and those under review
-#   5. Review         the names in question in a list to fill in, in the format of Emma Menchions' review worksheet
+#   Rscript workflow/run_workflow.R        every step, from the project's root
+#   Rscript workflow/run_workflow.R 3      from step 3 on
 #
-# The review comes between one run and the next: the reviewers fill in keys/Galiano_Tracheophyta_review_list.xlsx, and every run
-# begins by collecting their answers from it, before any step, into keys/review_sheet_answered.csv.
-# So save and close the list, and run this again. To collect a copy returned by a reviewer, first run, from scripts/,
-# Rscript collect_review_answers.R path/to/copy.xlsx. Decisions on single records are made in keys/record_decisions.csv.
-# With Rscript, run from this script's directory. Give the number of a step to start from it, e.g. Rscript run_workflow.R 3
+#   1. sources       the project's own steps for reading its sources, those of project$workflow$sources in scripts/project.R, and one Darwin Core file
+#                    for each source, by its own workflow/scripts/write_one_DwC_file_per_source.R
+#   2. records       every source pooled, with the decisions on single records applied, by scripts/consolidate_records.R
+#   3. decisions     the project's own keys, and no others, gathered into its common review key, by its own workflow/scripts/pool_review_decisions.R,
+#                    after any steps of project$workflow$keys which prepare them
+#   4. working list  every name reported, with its records and the decision on it, by scripts/write_working_list.R, and any further steps of
+#                    project$workflow$lists
+#   5. review list   the names in question, for the reviewers to fill in, by scripts/write_review_list.R
+#
+# Whichever step it begins from, it first collects what the reviewers have filled in in the review list. So save and close that, and run this again:
+# from step 1 if they have given a name to another, so that its records follow. A project whose reviewers work elsewhere names no reviewList in
+# bioreportr-prep.yaml, and has neither step. Each one runs only if the one before it succeeded. The site's data are then prepared from what this
+# writes, by scripts/update_records.R, which runs this first.
+# The steps are the same in every project, and its sources, keys, decisions and settings are its own. This script is shared between the projects by
+# copyFrameworkOut.sh
 
-if (rstudioapi::isAvailable()) setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
+source("scripts/project.R")
+settings <- project$workflow
+reviewed_here <- !is.null(config$reviewList)
+own <- "workflow/scripts"
 
-steps <- c("write_one_DwC_file_per_source.R",
-           "Tracheophyta_consolidate_occurrence_records_DwC.R",
-           "pool_review_decisions.R",
-           "Tracheophyta_working_list.R",
-           "write_review_workbook.R")
-from <- as.integer(c(commandArgs(trailingOnly = TRUE), 1)[1])
+# Each step is a list of what runs side by side, and each of those the scripts which run one after another. Those which read the sources run from
+# workflow/scripts, and the rest from the project's root
+steps <- list(
+  sources = c(settings$sources, list(file.path(own, "write_one_DwC_file_per_source.R"))),
+  records = list("scripts/consolidate_records.R"),
+  decisions = c(settings$keys, list(file.path(own, "pool_review_decisions.R"))),
+  `working list` = c(list("scripts/write_working_list.R"), settings$lists),
+  `review list` = if (reviewed_here) list("scripts/write_review_list.R"))
 
-here <- getwd()
-run <- function(script, label = "") {
-  message("\n", label, script)
-  setwd(file.path(here, "scripts"))
-  on.exit(setwd(here))
-  if (system2(file.path(R.home("bin"), "Rscript"), shQuote(script)) != 0) stop(script, " failed: the steps after it were not run", call. = FALSE)
+run <- function (scripts) {
+  for (script in scripts) {
+    message("== ", script)
+    from_own <- script %in% unlist(steps$sources)
+    command <- paste(if (from_own) paste("cd", own, "&&"), shQuote(file.path(R.home("bin"), "Rscript")), if (from_own) basename(script) else script)
+    if (system(command) != 0) return(script)
+  }
+  ""
 }
-run("collect_review_answers.R")
-for (i in seq(from, length(steps))) run(steps[i], paste0(i, ". "))
+stop_if <- function (failed) if (any(failed != "")) stop(paste(failed[failed != ""], collapse = ", "), " failed: the steps after it were not run", call. = FALSE)
+
+from <- as.integer(c(commandArgs(trailingOnly = TRUE), 1)[1])
+stopifnot("There is no such step" = from %in% seq_along(steps))
+if (reviewed_here) stop_if(run("scripts/collect_review_answers.R"))
+for (step in names(steps)[from:length(steps)]) {
+  message("\n", match(step, names(steps)), ". ", step)
+  for (together in steps[[step]]) {
+    # Those to run side by side are a list within the step
+    stop_if(unlist(if (is.list(together)) parallel::mclapply(together, run, mc.cores = length(together), mc.preschedule = FALSE) else run(together)))
+  }
+}

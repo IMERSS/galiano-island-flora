@@ -3,15 +3,13 @@ library(stringr)
 
 source("scripts/utils.R")
 
-# Take from the working list of the vascular plant workflow the taxa of the checklist and those excluded from it, in the
+# Take from the working list of the vascular plant workflow the taxa of the checklist, those excluded from it and those under review, in the
 # shape of the working list of checklist-catalogue-alignment-workflow, which the shared scripts/prepare_excluded_taxa.R and
-# scripts/prepare_curation_history.R read for the Lost Plants gallery's Excluded tab. The list and its decisions are made
-# upstream, in workflow/scripts/Tracheophyta_working_list.R, and none is made here: this only chooses which of its names the gallery
-# shows. The note of an excluded name is the curator's reason for it.
+# scripts/prepare_curation_history.R read for the Lost Plants gallery's Excluded and Under review tabs. The list and its decisions are made
+# upstream, in scripts/write_working_list.R, and none is made here: this only chooses which of its names the gallery
+# shows. The note of an excluded name is the curator's reason for it, and that of one under review any note on it.
 #
 # Left out are:
-#   - the names still under review, mostly garden plants known from a single record, which a gallery of taxa awaiting
-#     review would only confuse - so the gallery has no Under review tab
 #   - the names which are no taxon of their own: those above species, and species held above their infrataxa
 #   - an excluded name whose taxon the checklist recognizes under another: as an infrataxon of its species, as a synonym
 #     of one of its taxa, or as iNaturalist's taxonomy resolves it - e.g. Triteleia howellii, which iNaturalist treats as
@@ -29,7 +27,9 @@ resolutions_file <- file.path("tabular_data", prep$nameResolutions)
 
 blank <- function (x) is.na(x) | x == ""
 
-upstream <- timedFread(upstream_file)
+# Under the names of the columns of the Biodiversity Galiano summary, with which it is read as one
+upstream <- timedFread(upstream_file) %>%
+  rename(Taxon = scientificName, ID = taxonID, verbatim_taxon_name = verbatimIdentification, common_name = vernacularName, Notes = taxonRemarks)
 listed <- upstream %>% filter(goes_to == "checklist") %>% mutate(Notes = "")
 excluded <- upstream %>% filter(goes_to == "excluded", str_detect(Taxon, " "), !str_detect(Taxon, " sp\\.?$")) %>% mutate(Notes = reason)
 
@@ -63,6 +63,8 @@ resolve_names <- function (names) {
   cache %>% filter(name %in% names)
 }
 
+under_review <- upstream %>% filter(goes_to == "under review")
+
 listed_species <- unique(species_of(listed$Taxon))
 # The synonyms which hold for every source - not what one source alone meant by a name, whose other reports still stand
 listed_synonyms <- timedFread(key_file) %>%
@@ -86,8 +88,8 @@ if (nrow(recordLevel) > 0) {
 }
 excluded <- excluded %>% filter(recognized == "")
 
-wg("Working list: {nrow(listed)} on the checklist, {nrow(excluded)} excluded")
-timedWrite(bind_rows(excluded, listed) %>%
+wg("Working list: {nrow(listed)} on the checklist, {nrow(excluded)} excluded, {nrow(under_review)} under review")
+timedWrite(bind_rows(excluded, under_review, listed) %>%
   select(Taxon, ID, verbatim_taxon_name, common_name, family, introduction_status, confidence, n_total, n_research_grade,
          first_record_date, last_record_date, is_doubtful, is_persisting_or_waif, is_planted, review_status, Notes),
   working_list_file)

@@ -1,809 +1,809 @@
 scientificName,link_name,link_taxon_id,taxon_rank,infrataxon_status,provenance_status,introduction_status,reportingStatus,solow_EP,phylum
 Abies grandis,Abies grandis,63690,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Acer glabrum var. douglasii,Acer glabrum var. douglasii,181694,variety,infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Acer glabrum var. douglasii,Acer glabrum var. douglasii,181694,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Acer macrophyllum,Acer macrophyllum,48227,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Achillea millefolium complex,Achillea millefolium complex,1105043,species,non-infrataxon,voucher,unknown,confirmed,0,Tracheophyta
 Achlys triphylla,Achlys triphylla,75263,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Acmispon americanus var. americanus,Acmispon americanus var. americanus,57053,variety,infrataxon,voucher,native,unconfirmed,0.42,Tracheophyta
-Acmispon denticulatus,Acmispon denticulatus,60194,species,non-infrataxon,no_voucher,native,confirmed,0.01,Tracheophyta
-Acmispon parviflorus,Acmispon parviflorus,57048,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Actaea rubra,Actaea rubra,49870,species,non-infrataxon,voucher,native,unconfirmed,0.454,Tracheophyta
+Acmispon americanus var. americanus,Acmispon americanus var. americanus,57053,variety,infrataxon,voucher,native,unconfirmed,0.424,Tracheophyta
+Acmispon denticulatus,Acmispon denticulatus,60194,species,non-infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
+Acmispon parviflorus,Acmispon parviflorus,57048,species,non-infrataxon,no_voucher,native,confirmed,0.014,Tracheophyta
+Actaea rubra,Actaea rubra,49870,species,non-infrataxon,voucher,native,unconfirmed,0.459,Tracheophyta
 Adenocaulon bicolor,Adenocaulon bicolor,56854,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Adiantum aleuticum var. aleuticum,Adiantum aleuticum var. aleuticum,947668,variety,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Aegopodium podagraria,Aegopodium podagraria,51741,species,non-infrataxon,no_voucher,exotic,new,0.02,Tracheophyta
-Aesculus hippocastanum,Aesculus hippocastanum,84298,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Agoseris grandiflora var. leptophylla,Agoseris grandiflora var. leptophylla,80332,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Agoseris heterophylla ssp. heterophylla,Agoseris heterophylla ssp. heterophylla,56859,subspecies,infrataxon,voucher,native,confirmed,0.022,Tracheophyta
-Agrostis capillaris,Agrostis capillaris,75312,species,non-infrataxon,voucher,exotic,confirmed,0.024,Tracheophyta
-Agrostis exarata,Agrostis exarata,59088,species,non-infrataxon,voucher,native,confirmed,0.057,Tracheophyta
-Agrostis gigantea,Agrostis gigantea,75314,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
-Agrostis pallens,Agrostis pallens,52692,species,non-infrataxon,voucher,native,confirmed,0.031,Tracheophyta
-Agrostis scabra,Agrostis scabra,75319,species,non-infrataxon,voucher,native,unconfirmed,0.391,Tracheophyta
-Agrostis stolonifera,Agrostis stolonifera,69931,species,non-infrataxon,no_voucher,exotic,confirmed,0.021,Tracheophyta
-Aira caryophyllea,Aira caryophyllea,52694,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Aira praecox,Aira praecox,61058,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Ajuga reptans,Ajuga reptans,56099,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
+Adiantum aleuticum var. aleuticum,Adiantum aleuticum var. aleuticum,947668,variety,infrataxon,voucher,native,confirmed,0.01,Tracheophyta
+Aegopodium podagraria,Aegopodium podagraria,51741,species,non-infrataxon,no_voucher,exotic,new,0.03,Tracheophyta
+Aesculus hippocastanum,Aesculus hippocastanum,84298,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Agoseris grandiflora var. leptophylla,Agoseris grandiflora var. leptophylla,80332,variety,infrataxon,no_voucher,native,confirmed,0.012,Tracheophyta
+Agoseris heterophylla ssp. heterophylla,Agoseris heterophylla ssp. heterophylla,56859,subspecies,infrataxon,voucher,native,confirmed,0.035,Tracheophyta
+Agrostis capillaris,Agrostis capillaris,75312,species,non-infrataxon,voucher,exotic,confirmed,0.038,Tracheophyta
+Agrostis exarata,Agrostis exarata,59088,species,non-infrataxon,voucher,native,confirmed,0.069,Tracheophyta
+Agrostis gigantea,Agrostis gigantea,75314,species,non-infrataxon,no_voucher,exotic,confirmed,0.021,Tracheophyta
+Agrostis pallens,Agrostis pallens,52692,species,non-infrataxon,voucher,native,confirmed,0.041,Tracheophyta
+Agrostis scabra,Agrostis scabra,75319,species,non-infrataxon,voucher,native,unconfirmed,0.395,Tracheophyta
+Agrostis stolonifera,Agrostis stolonifera,69931,species,non-infrataxon,no_voucher,exotic,confirmed,0.032,Tracheophyta
+Aira caryophyllea,Aira caryophyllea,52694,species,non-infrataxon,voucher,exotic,confirmed,0.012,Tracheophyta
+Aira praecox,Aira praecox,61058,species,non-infrataxon,voucher,exotic,confirmed,0.012,Tracheophyta
+Ajuga reptans,Ajuga reptans,56099,species,non-infrataxon,voucher,exotic,new,0.011,Tracheophyta
 Alcea rosea,Alcea rosea,62205,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Alchemilla arvensis,Alchemilla arvensis,866483,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Alchemilla occidentalis,Alchemilla occidentalis,1452907,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Alchemilla arvensis,Alchemilla arvensis,866483,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
+Alchemilla occidentalis,Alchemilla occidentalis,1452907,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
 Allium acuminatum,Allium acuminatum,59782,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Allium amplectens,Allium amplectens,60267,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Allium amplectens,Allium amplectens,60267,species,non-infrataxon,no_voucher,native,confirmed,0.023,Tracheophyta
 Allium cernuum,Allium cernuum,116364,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Allium geyeri var. tenerum,Allium geyeri var. tenerum,239144,variety,infrataxon,no_voucher,native,new,0.02,Tracheophyta
-Allium vineale,Allium vineale,75371,species,non-infrataxon,voucher,exotic,new,0.031,Tracheophyta
+Allium geyeri var. tenerum,Allium geyeri var. tenerum,239144,variety,infrataxon,no_voucher,native,new,0.03,Tracheophyta
+Allium vineale,Allium vineale,75371,species,non-infrataxon,voucher,exotic,new,0.041,Tracheophyta
 Allotropa virgata,Allotropa virgata,62481,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Alnus rubra,Alnus rubra,56034,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Alopecurus geniculatus,Alopecurus geniculatus,71140,species,non-infrataxon,voucher,exotic,confirmed,0.031,Tracheophyta
-Alopecurus pratensis,Alopecurus pratensis,71141,species,non-infrataxon,voucher,exotic,confirmed,0.031,Tracheophyta
-Amaranthus powellii,Amaranthus powellii,75398,species,non-infrataxon,voucher,exotic,confirmed,0.089,Tracheophyta
-Ambrosia chamissonis,Ambrosia chamissonis,71135,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Alnus rubra,Alnus rubra,56034,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Alopecurus geniculatus,Alopecurus geniculatus,71140,species,non-infrataxon,voucher,exotic,confirmed,0.042,Tracheophyta
+Alopecurus pratensis,Alopecurus pratensis,71141,species,non-infrataxon,voucher,exotic,confirmed,0.041,Tracheophyta
+Amaranthus powellii,Amaranthus powellii,75398,species,non-infrataxon,voucher,exotic,confirmed,0.097,Tracheophyta
+Ambrosia chamissonis,Ambrosia chamissonis,71135,species,non-infrataxon,voucher,native,new,0,Tracheophyta
 Amelanchier alnifolia,Amelanchier alnifolia,75415,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Amsinckia menziesii,Amsinckia menziesii,55436,species,non-infrataxon,voucher,native,confirmed,0.046,Tracheophyta
+Amsinckia menziesii,Amsinckia menziesii,55436,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Anaphalis margaritacea,Anaphalis margaritacea,52833,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Andromeda polifolia var. polifolia,Andromeda polifolia var. polifolia,239202,variety,infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
 Angelica genuflexa,Angelica genuflexa,75450,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
 Anisocarpus madioides,Anisocarpus madioides,53137,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Anthemis cotula,Anthemis cotula,52841,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Anthoxanthum aristatum ssp. aristatum,Anthoxanthum aristatum ssp. aristatum,75472,subspecies,infrataxon,voucher,exotic,confirmed,0.037,Tracheophyta
+Anthoxanthum aristatum ssp. aristatum,Anthoxanthum aristatum ssp. aristatum,75472,subspecies,infrataxon,voucher,exotic,confirmed,0.054,Tracheophyta
 Anthoxanthum odoratum,Anthoxanthum odoratum,75475,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Anthriscus caucalis,Anthriscus caucalis,52846,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Anthriscus caucalis,Anthriscus caucalis,52846,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Aphyllon californicum ssp. californicum,Aphyllon californicum ssp. californicum,802465,subspecies,infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
 Aphyllon purpureum,Aphyllon purpureum,739040,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Apocynum androsaemifolium,Apocynum androsaemifolium,47359,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Aquilegia formosa,Aquilegia formosa,48244,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
-Arabis eschscholtziana,Arabis eschscholtziana,75494,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Arbutus menziesii,Arbutus menziesii,51046,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Arctium minus,Arctium minus,59570,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
+Aquilegia formosa,Aquilegia formosa,48244,species,non-infrataxon,voucher,native,confirmed,0.024,Tracheophyta
+Arabis eschscholtziana,Arabis eschscholtziana,75494,species,non-infrataxon,voucher,native,confirmed,0.01,Tracheophyta
+Arbutus menziesii,Arbutus menziesii,51046,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Arctium minus,Arctium minus,59570,species,non-infrataxon,voucher,exotic,confirmed,0.021,Tracheophyta
 Arctostaphylos columbiana,Arctostaphylos columbiana,75505,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Arctostaphylos uva-ursi,Arctostaphylos uva-ursi,68049,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Arctostaphylos × media,Arctostaphylos × media,181436,hybrid,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Arenaria serpyllifolia var. serpyllifolia,Arenaria serpyllifolia var. serpyllifolia,80373,variety,infrataxon,voucher,exotic,unconfirmed,0.391,Tracheophyta
+Arctostaphylos × media,Arctostaphylos × media,181436,hybrid,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Arenaria serpyllifolia var. serpyllifolia,Arenaria serpyllifolia var. serpyllifolia,80373,variety,infrataxon,voucher,exotic,unconfirmed,0.395,Tracheophyta
 Argentina pacifica,Argentina pacifica,524900,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Armeria maritima,Armeria maritima,60476,species,non-infrataxon,no_voucher,exotic,new,0.082,Tracheophyta
-Arrhenatherum elatius ssp. elatius,Arrhenatherum elatius ssp. elatius,239373,subspecies,infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Artemisia campestris ssp. pacifica,Artemisia campestris ssp. pacifica,1677731,subspecies,infrataxon,no_voucher,native,confirmed,0.04,Tracheophyta
+Armeria maritima,Armeria maritima,60476,species,non-infrataxon,no_voucher,exotic,new,0.092,Tracheophyta
+Arrhenatherum elatius ssp. elatius,Arrhenatherum elatius ssp. elatius,239373,subspecies,infrataxon,voucher,exotic,confirmed,0.01,Tracheophyta
+Artemisia campestris ssp. pacifica,Artemisia campestris ssp. pacifica,1677731,subspecies,infrataxon,no_voucher,native,confirmed,0.05,Tracheophyta
 Artemisia suksdorfii,Artemisia suksdorfii,75597,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Asplenium trichomanes ssp. trichomanes,Asplenium trichomanes ssp. trichomanes,79637,subspecies,infrataxon,no_voucher,native,new,0.021,Tracheophyta
+Asplenium trichomanes ssp. trichomanes,Asplenium trichomanes ssp. trichomanes,79637,subspecies,infrataxon,no_voucher,native,new,0.033,Tracheophyta
 Athyrium filix-femina ssp. cyclosorum,Athyrium filix-femina ssp. cyclosorum,61002,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Athysanus pusillus,Athysanus pusillus,58069,species,non-infrataxon,voucher,native,confirmed,0.038,Tracheophyta
-Atriplex dioica,Atriplex dioica,75701,species,non-infrataxon,voucher,exotic,confirmed,0.036,Tracheophyta
-Atriplex prostrata,Atriplex prostrata,60176,species,non-infrataxon,no_voucher,exotic,new,0.022,Tracheophyta
-Aubrieta deltoidea,Aubrieta deltoidea,75721,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Avena fatua,Avena fatua,52698,species,non-infrataxon,voucher,exotic,new,0.03,Tracheophyta
-Avena sativa,Avena sativa,57156,species,non-infrataxon,voucher,exotic,confirmed,0.031,Tracheophyta
-Azolla sp.,Azolla sp.,52631,species,non-infrataxon,no_voucher,unknown,new,0,Tracheophyta
-Barbarea orthoceras,Barbarea orthoceras,52976,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
-Barbarea verna,Barbarea verna,71136,species,non-infrataxon,no_voucher,exotic,new,0.079,Tracheophyta
-Bellardia viscosa,Bellardia viscosa,537967,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
+Athysanus pusillus,Athysanus pusillus,58069,species,non-infrataxon,voucher,native,confirmed,0.055,Tracheophyta
+Atriplex dioica,Atriplex dioica,75701,species,non-infrataxon,voucher,exotic,confirmed,0.051,Tracheophyta
+Atriplex prostrata,Atriplex prostrata,60176,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
+Aubrieta deltoidea,Aubrieta deltoidea,75721,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Avena fatua,Avena fatua,52698,species,non-infrataxon,voucher,exotic,new,0.04,Tracheophyta
+Avena sativa,Avena sativa,57156,species,non-infrataxon,voucher,exotic,confirmed,0.041,Tracheophyta
+Azolla sp.,Azolla sp.,52631,species,non-infrataxon,no_voucher,unknown,new,0.01,Tracheophyta
+Barbarea orthoceras,Barbarea orthoceras,52976,species,non-infrataxon,voucher,native,confirmed,0.022,Tracheophyta
+Barbarea verna,Barbarea verna,71136,species,non-infrataxon,no_voucher,exotic,new,0.088,Tracheophyta
+Bellardia viscosa,Bellardia viscosa,537967,species,non-infrataxon,voucher,exotic,confirmed,0.025,Tracheophyta
 Bellis perennis,Bellis perennis,55563,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Berberis aquifolium,Berberis aquifolium,126887,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Berberis nervosa,Berberis nervosa,75756,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Betula papyrifera,Betula papyrifera,49883,species,non-infrataxon,no_voucher,native,confirmed,0.032,Tracheophyta
-Bidens amplissima,Bidens amplissima,159233,species,non-infrataxon,no_voucher,native,new,0.126,Tracheophyta
+Berberis nervosa,Berberis nervosa,75756,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Betula papyrifera,Betula papyrifera,49883,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Bidens amplissima,Bidens amplissima,159233,species,non-infrataxon,no_voucher,native,new,0.134,Tracheophyta
 Bidens cernua,Bidens cernua,75765,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Boechera divaricarpa,Boechera divaricarpa,75788,species,non-infrataxon,no_voucher,native,new,0.04,Tracheophyta
+Boechera divaricarpa,Boechera divaricarpa,75788,species,non-infrataxon,no_voucher,native,new,0.05,Tracheophyta
 Bolboschoenus maritimus ssp. paludosus,Bolboschoenus maritimus ssp. paludosus,79646,subspecies,infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Brasenia schreberi,Brasenia schreberi,75867,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Brasenia schreberi,Brasenia schreberi,75867,species,non-infrataxon,no_voucher,native,confirmed,0.01,Tracheophyta
 Brodiaea coronaria,Brodiaea coronaria,57126,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Bromus carinatus var. carinatus,Bromus carinatus var. carinatus,64297,variety,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Bromus commutatus,Bromus commutatus,75900,species,non-infrataxon,voucher,exotic,new,0.032,Tracheophyta
-Bromus diandrus,Bromus diandrus,52702,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
+Bromus carinatus var. carinatus,Bromus carinatus var. carinatus,64297,variety,infrataxon,voucher,native,confirmed,0.012,Tracheophyta
+Bromus commutatus,Bromus commutatus,75900,species,non-infrataxon,voucher,exotic,new,0.043,Tracheophyta
+Bromus diandrus,Bromus diandrus,52702,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
 Bromus hordeaceus,Bromus hordeaceus,52703,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Bromus inermis,Bromus inermis,75903,species,non-infrataxon,voucher,exotic,unconfirmed,0.42,Tracheophyta
-Bromus pacificus,Bromus pacificus,159470,species,non-infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
-Bromus racemosus,Bromus racemosus,75909,species,non-infrataxon,no_voucher,exotic,new,0.03,Tracheophyta
-Bromus secalinus,Bromus secalinus,75911,species,non-infrataxon,voucher,exotic,new,0.031,Tracheophyta
-Bromus sitchensis,Bromus sitchensis,75912,species,non-infrataxon,voucher,native,confirmed,0.023,Tracheophyta
-Bromus sterilis,Bromus sterilis,57163,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Bromus tectorum,Bromus tectorum,58369,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
+Bromus inermis,Bromus inermis,75903,species,non-infrataxon,voucher,exotic,unconfirmed,0.424,Tracheophyta
+Bromus pacificus,Bromus pacificus,159470,species,non-infrataxon,no_voucher,native,new,0.255,Tracheophyta
+Bromus racemosus,Bromus racemosus,75909,species,non-infrataxon,no_voucher,exotic,new,0.04,Tracheophyta
+Bromus secalinus,Bromus secalinus,75911,species,non-infrataxon,voucher,exotic,new,0.041,Tracheophyta
+Bromus sitchensis,Bromus sitchensis,75912,species,non-infrataxon,voucher,native,confirmed,0.036,Tracheophyta
+Bromus sterilis,Bromus sterilis,57163,species,non-infrataxon,voucher,exotic,confirmed,0.013,Tracheophyta
+Bromus tectorum,Bromus tectorum,58369,species,non-infrataxon,voucher,exotic,confirmed,0.012,Tracheophyta
 Bromus vulgaris,Bromus vulgaris,75915,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Buddleja davidii,Buddleja davidii,75916,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Cakile edentula var. edentula,Cakile edentula var. edentula,234668,variety,infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Buddleja davidii,Buddleja davidii,75916,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
+Cakile edentula var. edentula,Cakile edentula var. edentula,234668,variety,infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
 Cakile maritima ssp. maritima,Cakile maritima ssp. maritima,337699,subspecies,infrataxon,voucher,exotic,new,0,Tracheophyta
-Calamagrostis canadensis,Calamagrostis canadensis,75925,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
+Calamagrostis canadensis,Calamagrostis canadensis,75925,species,non-infrataxon,no_voucher,native,new,0.02,Tracheophyta
 Calandrinia menziesii,Calandrinia menziesii,400267,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Callitriche heterophylla,Callitriche heterophylla,75935,variety,infrataxon,no_voucher,native,confirmed,0.01,Tracheophyta
-Calluna vulgaris,Calluna vulgaris,119450,species,non-infrataxon,no_voucher,exotic,new,0.07,Tracheophyta
-Caltha palustris,Caltha palustris,56224,species,non-infrataxon,no_voucher,exotic,new,0.02,Tracheophyta
+Callitriche heterophylla,Callitriche heterophylla,75935,variety,infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
+Calluna vulgaris,Calluna vulgaris,119450,species,non-infrataxon,no_voucher,exotic,unknown,0.078,Tracheophyta
+Caltha palustris,Caltha palustris,56224,species,non-infrataxon,no_voucher,exotic,new,0.03,Tracheophyta
 Calypso bulbosa var. occidentalis,Calypso bulbosa var. occidentalis,57724,variety,infrataxon,voucher,native,confirmed,0,Tracheophyta
 Calystegia sepium ssp. sepium,Calystegia sepium ssp. sepium,118539,subspecies,infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Calystegia silvatica ssp. silvatica,Calystegia silvatica ssp. silvatica,234778,subspecies,infrataxon,no_voucher,exotic,new,0,Tracheophyta
+Calystegia silvatica ssp. silvatica,Calystegia silvatica ssp. silvatica,234778,subspecies,infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
 Camassia leichtlinii ssp. suksdorfii,Camassia leichtlinii ssp. suksdorfii,79659,subspecies,infrataxon,voucher,native,confirmed,0,Tracheophyta
 Camassia quamash ssp. quamash,Camassia quamash ssp. quamash,118435,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Campanula persicifolia,Campanula persicifolia,159764,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Campanula persicifolia,Campanula persicifolia,159764,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
 Campanula rotundifolia,Campanula rotundifolia,984576,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
 Campanula scouleri,Campanula scouleri,75991,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Capsella bursa-pastoris,Capsella bursa-pastoris,56121,species,non-infrataxon,voucher,exotic,confirmed,0.039,Tracheophyta
-Cardamine flexuosa,Cardamine flexuosa,69636,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
-Cardamine hirsuta,Cardamine hirsuta,55829,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
-Cardamine nuttallii,Cardamine nuttallii,76002,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Cardamine occidentalis,Cardamine occidentalis,76003,species,non-infrataxon,no_voucher,native,new,0.144,Tracheophyta
-Cardamine oligosperma,Cardamine oligosperma,52981,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Cardamine pensylvanica,Cardamine pensylvanica,76005,species,non-infrataxon,voucher,native,confirmed,0.053,Tracheophyta
-Carex aquatilis var. dives,Carex aquatilis var. dives,80511,variety,infrataxon,no_voucher,native,confirmed,0.039,Tracheophyta
-Carex arcta,Carex arcta,76014,species,non-infrataxon,no_voucher,native,confirmed,0.07,Tracheophyta
-Carex aurea,Carex aurea,76017,species,non-infrataxon,no_voucher,native,confirmed,0.03,Tracheophyta
-Carex canescens ssp. canescens,Carex canescens ssp. canescens,79673,subspecies,infrataxon,no_voucher,native,confirmed,0.031,Tracheophyta
-Carex cusickii,Carex cusickii,76028,species,non-infrataxon,voucher,native,confirmed,0.075,Tracheophyta
-Carex echinata ssp. echinata,Carex echinata ssp. echinata,79675,subspecies,infrataxon,no_voucher,native,confirmed,0.07,Tracheophyta
+Capsella bursa-pastoris,Capsella bursa-pastoris,56121,species,non-infrataxon,voucher,exotic,confirmed,0.055,Tracheophyta
+Cardamine flexuosa,Cardamine flexuosa,69636,species,non-infrataxon,voucher,exotic,new,0.022,Tracheophyta
+Cardamine hirsuta,Cardamine hirsuta,55829,species,non-infrataxon,voucher,exotic,confirmed,0.032,Tracheophyta
+Cardamine nuttallii,Cardamine nuttallii,76002,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Cardamine occidentalis,Cardamine occidentalis,76003,species,non-infrataxon,no_voucher,native,new,0.151,Tracheophyta
+Cardamine oligosperma,Cardamine oligosperma,52981,species,non-infrataxon,voucher,native,confirmed,0.015,Tracheophyta
+Cardamine pensylvanica,Cardamine pensylvanica,76005,species,non-infrataxon,voucher,native,confirmed,0.063,Tracheophyta
+Carex aquatilis var. dives,Carex aquatilis var. dives,80511,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Carex arcta,Carex arcta,76014,species,non-infrataxon,no_voucher,native,confirmed,0.078,Tracheophyta
+Carex aurea,Carex aurea,76017,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Carex canescens ssp. canescens,Carex canescens ssp. canescens,79673,subspecies,infrataxon,no_voucher,native,confirmed,0.041,Tracheophyta
+Carex cusickii,Carex cusickii,76028,species,non-infrataxon,voucher,native,confirmed,0.089,Tracheophyta
+Carex echinata ssp. echinata,Carex echinata ssp. echinata,79675,subspecies,infrataxon,no_voucher,native,confirmed,0.078,Tracheophyta
 Carex echinata ssp. phyllomanica,Carex echinata ssp. phyllomanica,79676,subspecies,infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
 Carex exsiccata,Carex exsiccata,76036,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Carex flava,Carex flava,1264456,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Carex garberi,Carex garberi,159956,species,non-infrataxon,voucher,native,new,0.03,Tracheophyta
+Carex garberi,Carex garberi,159956,species,non-infrataxon,voucher,native,new,0.04,Tracheophyta
 Carex hendersonii,Carex hendersonii,76048,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Carex inops ssp. inops,Carex inops ssp. inops,79677,subspecies,infrataxon,voucher,native,confirmed,0.011,Tracheophyta
-Carex kelloggii var. limnophila,Carex kelloggii var. limnophila,1091402,variety,infrataxon,voucher,native,unconfirmed,0.391,Tracheophyta
-Carex laeviculmis,Carex laeviculmis,76062,species,non-infrataxon,no_voucher,native,new,0.082,Tracheophyta
-Carex lasiocarpa,Carex lasiocarpa,76063,species,non-infrataxon,voucher,native,confirmed,0.093,Tracheophyta
-Carex laxiculmis,Carex laxiculmis,159997,species,non-infrataxon,no_voucher,exotic,new,0.098,Tracheophyta
-Carex leporina,Carex leporina,76067,species,non-infrataxon,voucher,native,confirmed,0.021,Tracheophyta
-Carex leptalea,Carex leptalea,76069,species,non-infrataxon,voucher,native,confirmed,0.033,Tracheophyta
+Carex inops ssp. inops,Carex inops ssp. inops,79677,subspecies,infrataxon,voucher,native,confirmed,0.026,Tracheophyta
+Carex kelloggii var. limnophila,Carex kelloggii var. limnophila,1091402,variety,infrataxon,voucher,native,unconfirmed,0.395,Tracheophyta
+Carex laeviculmis,Carex laeviculmis,76062,species,non-infrataxon,no_voucher,native,new,0.092,Tracheophyta
+Carex lasiocarpa,Carex lasiocarpa,76063,species,non-infrataxon,voucher,native,confirmed,0.113,Tracheophyta
+Carex laxiculmis,Carex laxiculmis,159997,species,non-infrataxon,no_voucher,exotic,new,0.106,Tracheophyta
+Carex leporina,Carex leporina,76067,species,non-infrataxon,voucher,native,confirmed,0.031,Tracheophyta
+Carex leptalea,Carex leptalea,76069,species,non-infrataxon,voucher,native,confirmed,0.044,Tracheophyta
 Carex leptopoda,Carex leptopoda,76070,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Carex livida,Carex livida,76072,species,non-infrataxon,no_voucher,native,unconfirmed,0.258,Tracheophyta
-Carex lyngbyei,Carex lyngbyei,76076,species,non-infrataxon,no_voucher,native,confirmed,0.02,Tracheophyta
+Carex livida,Carex livida,76072,species,non-infrataxon,no_voucher,native,confirmed,0.265,Tracheophyta
+Carex lyngbyei,Carex lyngbyei,76076,species,non-infrataxon,no_voucher,native,confirmed,0.03,Tracheophyta
 Carex macrocephala,Carex macrocephala,160006,species,non-infrataxon,voucher,native,new,0,Tracheophyta
-Carex obnupta,Carex obnupta,61000,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Carex oederi var. oederi,Carex oederi var. oederi,1409520,variety,infrataxon,no_voucher,native,confirmed,0.072,Tracheophyta
-Carex pachystachya,Carex pachystachya,76089,species,non-infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
-Carex pallescens,Carex pallescens,160055,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
-Carex pellita,Carex pellita,76091,species,non-infrataxon,voucher,native,new,0.082,Tracheophyta
-Carex scoparia,Carex scoparia,76104,species,non-infrataxon,no_voucher,native,new,0.03,Tracheophyta
-Carex sylvatica,Carex sylvatica,69640,species,non-infrataxon,voucher,exotic,new,0.031,Tracheophyta
-Carex utriculata,Carex utriculata,76124,species,non-infrataxon,voucher,native,confirmed,0.102,Tracheophyta
-Castilleja attenuata,Castilleja attenuata,49341,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Carex obnupta,Carex obnupta,61000,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Carex oederi var. oederi,Carex oederi var. oederi,1409520,variety,infrataxon,no_voucher,native,confirmed,0.082,Tracheophyta
+Carex pachystachya,Carex pachystachya,76089,species,non-infrataxon,no_voucher,native,confirmed,0.032,Tracheophyta
+Carex pallescens,Carex pallescens,160055,species,non-infrataxon,voucher,exotic,new,0.011,Tracheophyta
+Carex pellita,Carex pellita,76091,species,non-infrataxon,no_voucher,native,new,0.088,Tracheophyta
+Carex scoparia,Carex scoparia,76104,species,non-infrataxon,no_voucher,native,new,0.04,Tracheophyta
+Carex sylvatica,Carex sylvatica,69640,species,non-infrataxon,voucher,exotic,new,0.041,Tracheophyta
+Carex utriculata,Carex utriculata,76124,species,non-infrataxon,voucher,native,confirmed,0.113,Tracheophyta
+Castilleja attenuata,Castilleja attenuata,49341,species,non-infrataxon,voucher,native,confirmed,0.025,Tracheophyta
 Castilleja hispida,Castilleja hispida,128204,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Castilleja miniata var. dixonii,Castilleja miniata var. dixonii,234941,variety,infrataxon,no_voucher,native,new,0.011,Tracheophyta
-Ceanothus sanguineus,Ceanothus sanguineus,76197,species,non-infrataxon,voucher,native,unconfirmed,0.27,Tracheophyta
+Castilleja miniata var. dixonii,Castilleja miniata var. dixonii,234941,variety,infrataxon,voucher,native,confirmed,0.033,Tracheophyta
+Ceanothus sanguineus,Ceanothus sanguineus,76197,species,non-infrataxon,voucher,native,unconfirmed,0.276,Tracheophyta
 Centaurea cyanus,Centaurea cyanus,933404,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Centaurea melitensis,Centaurea melitensis,57922,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
+Centaurea melitensis,Centaurea melitensis,57922,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
 Centaurium erythraea,Centaurium erythraea,56236,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Centranthus ruber,Centranthus ruber,57283,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
+Centranthus ruber,Centranthus ruber,57283,species,non-infrataxon,no_voucher,exotic,new,0.041,Tracheophyta
 Cerastium arvense ssp. strictum,Cerastium arvense ssp. strictum,50847,subspecies,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Cerastium fontanum,Cerastium fontanum,53307,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Cerastium fontanum,Cerastium fontanum,53307,species,non-infrataxon,no_voucher,exotic,confirmed,0.012,Tracheophyta
 Cerastium glomeratum,Cerastium glomeratum,52973,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Cerastium pumilum,Cerastium pumilum,160341,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
+Cerastium pumilum,Cerastium pumilum,160341,species,non-infrataxon,no_voucher,exotic,new,0.041,Tracheophyta
 Cerastium tomentosum,Cerastium tomentosum,160347,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Ceratophyllum echinatum,Ceratophyllum echinatum,160354,species,non-infrataxon,voucher,native,confirmed,0.057,Tracheophyta
-Chamaenerion angustifolium,Chamaenerion angustifolium,564969,species,non-infrataxon,no_voucher,native,confirmed,0.027,Tracheophyta
-Chenopodium album,Chenopodium album,58127,species,non-infrataxon,no_voucher,exotic,confirmed,0.01,Tracheophyta
-Chimaphila umbellata ssp. umbellata,Chimaphila umbellata ssp. umbellata,316609,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Cichorium intybus,Cichorium intybus,52913,species,non-infrataxon,no_voucher,exotic,confirmed,0.01,Tracheophyta
-Cicuta douglasii,Cicuta douglasii,76338,species,non-infrataxon,no_voucher,native,confirmed,0.041,Tracheophyta
-Cinna latifolia,Cinna latifolia,76340,species,non-infrataxon,no_voucher,native,confirmed,0.153,Tracheophyta
+Ceratophyllum echinatum,Ceratophyllum echinatum,160354,species,non-infrataxon,voucher,native,confirmed,0.069,Tracheophyta
+Chamaenerion angustifolium,Chamaenerion angustifolium,564969,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Chenopodium album,Chenopodium album,58127,species,non-infrataxon,no_voucher,exotic,confirmed,0.02,Tracheophyta
+Chimaphila umbellata ssp. umbellata,Chimaphila umbellata ssp. umbellata,316609,subspecies,infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Cichorium intybus,Cichorium intybus,52913,species,non-infrataxon,no_voucher,exotic,confirmed,0.021,Tracheophyta
+Cicuta douglasii,Cicuta douglasii,76338,species,non-infrataxon,no_voucher,native,confirmed,0.058,Tracheophyta
+Cinna latifolia,Cinna latifolia,76340,species,non-infrataxon,no_voucher,native,confirmed,0.16,Tracheophyta
 Circaea alpina ssp. alpina,Circaea alpina ssp. alpina,235259,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Circaea alpina ssp. pacifica,Circaea alpina ssp. pacifica,79729,subspecies,infrataxon,no_voucher,native,confirmed,0.075,Tracheophyta
+Circaea alpina ssp. pacifica,Circaea alpina ssp. pacifica,79729,subspecies,infrataxon,no_voucher,native,confirmed,0.085,Tracheophyta
 Cirsium arvense,Cirsium arvense,60132,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Cirsium brevistylum,Cirsium brevistylum,52993,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Cirsium brevistylum,Cirsium brevistylum,52993,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
 Cirsium vulgare,Cirsium vulgare,52989,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Clarkia amoena ssp. caurina,Clarkia amoena ssp. caurina,235283,subspecies,infrataxon,voucher,native,confirmed,0.093,Tracheophyta
-Clarkia amoena ssp. lindleyi,Clarkia amoena ssp. lindleyi,235285,subspecies,infrataxon,voucher,native,confirmed,0.086,Tracheophyta
+Clarkia amoena ssp. caurina,Clarkia amoena ssp. caurina,235283,subspecies,infrataxon,voucher,native,confirmed,0.105,Tracheophyta
+Clarkia amoena ssp. lindleyi,Clarkia amoena ssp. lindleyi,235285,subspecies,infrataxon,voucher,native,confirmed,0.096,Tracheophyta
 Claytonia exigua ssp. exigua,Claytonia exigua ssp. exigua,57234,subspecies,infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Claytonia exigua ssp. glauca,Claytonia exigua ssp. glauca,57229,subspecies,infrataxon,no_voucher,native,new,0.086,Tracheophyta
-Claytonia parviflora,Claytonia parviflora,58294,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Claytonia exigua ssp. glauca,Claytonia exigua ssp. glauca,57229,subspecies,infrataxon,no_voucher,native,new,0.096,Tracheophyta
+Claytonia parviflora,Claytonia parviflora,58294,species,non-infrataxon,no_voucher,native,new,0.011,Tracheophyta
 Claytonia perfoliata,Claytonia perfoliata,52994,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Claytonia rubra ssp. depressa,Claytonia rubra ssp. depressa,79751,subspecies,infrataxon,voucher,native,new,0,Tracheophyta
+Claytonia rubra ssp. depressa,Claytonia rubra ssp. depressa,79751,subspecies,infrataxon,voucher,native,new,0.011,Tracheophyta
 Claytonia sibirica,Claytonia sibirica,55767,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Clematis ligusticifolia,Clematis ligusticifolia,58996,species,non-infrataxon,no_voucher,native,new,0.02,Tracheophyta
-Clematis vitalba,Clematis vitalba,160697,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Clematis ligusticifolia,Clematis ligusticifolia,58996,species,non-infrataxon,no_voucher,native,new,0.03,Tracheophyta
+Clematis vitalba,Clematis vitalba,160697,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
 Clinopodium douglasii,Clinopodium douglasii,53203,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Collinsia grandiflora,Collinsia grandiflora,76409,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Collinsia parviflora,Collinsia parviflora,59013,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Collomia heterophylla,Collomia heterophylla,52996,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Comarum palustre,Comarum palustre,62213,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Conioselinum gmelinii,Conioselinum gmelinii,160830,species,non-infrataxon,no_voucher,native,new,0.035,Tracheophyta
-Conium maculatum,Conium maculatum,52998,species,non-infrataxon,voucher,exotic,new,0.011,Tracheophyta
-Convolvulus arvensis,Convolvulus arvensis,53021,species,non-infrataxon,no_voucher,exotic,confirmed,0.031,Tracheophyta
-Corallorhiza maculata var. maculata,Corallorhiza maculata var. maculata,80614,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Corallorhiza maculata var. occidentalis,Corallorhiza maculata var. occidentalis,80615,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Corallorhiza maculata var. ozettensis,Corallorhiza maculata var. ozettensis,452199,variety,infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Collomia heterophylla,Collomia heterophylla,52996,species,non-infrataxon,voucher,native,confirmed,0.013,Tracheophyta
+Comarum palustre,Comarum palustre,62213,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Conioselinum gmelinii,Conioselinum gmelinii,160830,species,non-infrataxon,voucher,native,new,0.049,Tracheophyta
+Conium maculatum,Conium maculatum,52998,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
+Convolvulus arvensis,Convolvulus arvensis,53021,species,non-infrataxon,no_voucher,exotic,confirmed,0.042,Tracheophyta
+Corallorhiza maculata var. maculata,Corallorhiza maculata var. maculata,80614,variety,infrataxon,no_voucher,native,confirmed,0.01,Tracheophyta
+Corallorhiza maculata var. occidentalis,Corallorhiza maculata var. occidentalis,80615,variety,infrataxon,no_voucher,native,confirmed,0.013,Tracheophyta
+Corallorhiza maculata var. ozettensis,Corallorhiza maculata var. ozettensis,452199,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Corallorhiza mertensiana,Corallorhiza mertensiana,49444,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Corallorhiza striata var. striata,Corallorhiza striata var. striata,131215,variety,infrataxon,no_voucher,native,confirmed,0.032,Tracheophyta
+Corallorhiza striata var. striata,Corallorhiza striata var. striata,131215,variety,infrataxon,no_voucher,native,confirmed,0.043,Tracheophyta
 Cornus nuttallii,Cornus nuttallii,76447,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Cornus sericea ssp. occidentalis,Cornus sericea ssp. occidentalis,53366,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Corylus cornuta ssp. californica,Corylus cornuta ssp. californica,53368,subspecies,infrataxon,no_voucher,native,new,0.054,Tracheophyta
-Cotoneaster franchetii,Cotoneaster franchetii,1319212,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
-Cotoneaster horizontalis,Cotoneaster horizontalis,53771,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Cotoneaster simonsii,Cotoneaster simonsii,76461,species,non-infrataxon,voucher,exotic,confirmed,0.031,Tracheophyta
-Crassula connata,Crassula connata,57016,species,non-infrataxon,voucher,native,unconfirmed,0.362,Tracheophyta
+Corylus cornuta ssp. californica,Corylus cornuta ssp. californica,53368,subspecies,infrataxon,no_voucher,native,new,0.063,Tracheophyta
+Cotoneaster franchetii,Cotoneaster franchetii,1319212,species,non-infrataxon,no_voucher,exotic,new,0.042,Tracheophyta
+Cotoneaster horizontalis,Cotoneaster horizontalis,53771,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Cotoneaster simonsii,Cotoneaster simonsii,76461,species,non-infrataxon,voucher,exotic,confirmed,0.041,Tracheophyta
+Crassula connata,Crassula connata,57016,species,non-infrataxon,voucher,native,unconfirmed,0.366,Tracheophyta
 Crataegus douglasii,Crataegus douglasii,76469,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Crataegus monogyna,Crataegus monogyna,51147,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Crataegus monogyna,Crataegus monogyna,51147,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Crepis capillaris,Crepis capillaris,54050,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Crocidium multicaule,Crocidium multicaule,57524,species,non-infrataxon,voucher,native,confirmed,0.023,Tracheophyta
-Cuscuta pacifica var. pacifica,Cuscuta pacifica var. pacifica,80645,variety,infrataxon,no_voucher,native,new,0.011,Tracheophyta
-Cyclamen hederifolium,Cyclamen hederifolium,127355,species,non-infrataxon,no_voucher,exotic,new,0.011,Tracheophyta
-Cymbalaria muralis,Cymbalaria muralis,55727,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
-Cynosurus cristatus,Cynosurus cristatus,76581,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
+Crocidium multicaule,Crocidium multicaule,57524,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Cuscuta pacifica var. pacifica,Cuscuta pacifica var. pacifica,80645,variety,infrataxon,no_voucher,native,new,0.023,Tracheophyta
+Cyclamen hederifolium,Cyclamen hederifolium,127355,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
+Cymbalaria muralis,Cymbalaria muralis,55727,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
+Cynosurus cristatus,Cynosurus cristatus,76581,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Cynosurus echinatus,Cynosurus echinatus,1628703,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Cystopteris fragilis,Cystopteris fragilis,58755,species,non-infrataxon,voucher,native,confirmed,0.022,Tracheophyta
+Cystopteris fragilis,Cystopteris fragilis,58755,species,non-infrataxon,voucher,native,confirmed,0.034,Tracheophyta
 Cytisus scoparius,Cytisus scoparius,48538,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Dactylis glomerata,Dactylis glomerata,52720,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Danthonia californica,Danthonia californica,57165,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Danthonia decumbens,Danthonia decumbens,76603,species,non-infrataxon,voucher,exotic,new,0.023,Tracheophyta
-Danthonia intermedia,Danthonia intermedia,76604,species,non-infrataxon,no_voucher,native,new,0.082,Tracheophyta
-Danthonia spicata,Danthonia spicata,130174,species,non-infrataxon,no_voucher,native,unconfirmed,0.221,Tracheophyta
+Danthonia californica,Danthonia californica,57165,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Danthonia decumbens,Danthonia decumbens,76603,species,non-infrataxon,voucher,exotic,new,0.035,Tracheophyta
+Danthonia intermedia,Danthonia intermedia,76604,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Danthonia spicata,Danthonia spicata,130174,species,non-infrataxon,no_voucher,native,new,0.228,Tracheophyta
 Daphne laureola,Daphne laureola,127391,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Datura stramonium,Datura stramonium,55854,species,non-infrataxon,voucher,exotic,confirmed,0.093,Tracheophyta
+Datura stramonium,Datura stramonium,55854,species,non-infrataxon,voucher,exotic,confirmed,0.102,Tracheophyta
 Daucus carota,Daucus carota,76610,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Daucus pusillus,Daucus pusillus,56726,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Delphinium ajacis,Delphinium ajacis,401314,species,non-infrataxon,no_voucher,exotic,confirmed,0.03,Tracheophyta
+Delphinium ajacis,Delphinium ajacis,401314,species,non-infrataxon,no_voucher,exotic,confirmed,0.04,Tracheophyta
 Delphinium menziesii,Delphinium menziesii,153479,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Deschampsia cespitosa,Deschampsia cespitosa,76639,species,non-infrataxon,no_voucher,native,new,0.089,Tracheophyta
-Deschampsia danthonioides,Deschampsia danthonioides,57164,species,non-infrataxon,no_voucher,native,confirmed,0.03,Tracheophyta
-Deschampsia elongata,Deschampsia elongata,52722,species,non-infrataxon,voucher,native,confirmed,0.054,Tracheophyta
-Dianthus armeria,Dianthus armeria,64541,species,non-infrataxon,voucher,exotic,confirmed,0.01,Tracheophyta
+Deschampsia cespitosa,Deschampsia cespitosa,76639,species,non-infrataxon,no_voucher,native,new,0.097,Tracheophyta
+Deschampsia danthonioides,Deschampsia danthonioides,57164,species,non-infrataxon,no_voucher,native,confirmed,0.04,Tracheophyta
+Deschampsia elongata,Deschampsia elongata,52722,species,non-infrataxon,voucher,native,confirmed,0.065,Tracheophyta
+Dianthus armeria,Dianthus armeria,64541,species,non-infrataxon,voucher,exotic,confirmed,0.021,Tracheophyta
 Digitalis purpurea,Digitalis purpurea,53983,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Dipsacus fullonum,Dipsacus fullonum,56002,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Distichlis spicata,Distichlis spicata,58372,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
-Draba verna,Draba verna,55823,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Drosera rotundifolia,Drosera rotundifolia,52658,species,non-infrataxon,voucher,native,confirmed,0.025,Tracheophyta
+Dipsacus fullonum,Dipsacus fullonum,56002,species,non-infrataxon,no_voucher,exotic,new,0.011,Tracheophyta
+Distichlis spicata,Distichlis spicata,58372,species,non-infrataxon,voucher,native,confirmed,0.024,Tracheophyta
+Draba verna,Draba verna,55823,species,non-infrataxon,voucher,exotic,confirmed,0.012,Tracheophyta
+Drosera rotundifolia,Drosera rotundifolia,52658,species,non-infrataxon,voucher,native,confirmed,0.041,Tracheophyta
 Dryopteris expansa,Dryopteris expansa,64055,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Dulichium arundinaceum,Dulichium arundinaceum,76745,species,non-infrataxon,no_voucher,native,confirmed,0.033,Tracheophyta
-Echinochloa crus-galli,Echinochloa crus-galli,60283,species,non-infrataxon,no_voucher,exotic,new,0.03,Tracheophyta
-Echium vulgare,Echium vulgare,56174,species,non-infrataxon,voucher,exotic,confirmed,0.056,Tracheophyta
-Eleocharis obtusa,Eleocharis obtusa,76779,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Eleocharis palustris,Eleocharis palustris,1419558,species,non-infrataxon,voucher,native,confirmed,0.12,Tracheophyta
-Elodea canadensis,Elodea canadensis,76793,species,non-infrataxon,no_voucher,native,confirmed,0.089,Tracheophyta
+Dulichium arundinaceum,Dulichium arundinaceum,76745,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Echinochloa crus-galli,Echinochloa crus-galli,60283,species,non-infrataxon,voucher,exotic,confirmed,0.041,Tracheophyta
+Echium vulgare,Echium vulgare,56174,species,non-infrataxon,voucher,exotic,confirmed,0.067,Tracheophyta
+Eleocharis obtusa,Eleocharis obtusa,76779,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
+Eleocharis palustris,Eleocharis palustris,1419558,species,non-infrataxon,voucher,native,confirmed,0.139,Tracheophyta
+Elodea canadensis,Elodea canadensis,76793,species,non-infrataxon,no_voucher,native,confirmed,0.097,Tracheophyta
 Elymus glaucus ssp. glaucus,Elymus glaucus ssp. glaucus,57171,subspecies,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Elymus repens,Elymus repens,60284,species,non-infrataxon,no_voucher,exotic,confirmed,0.031,Tracheophyta
-Empetrum nigrum,Empetrum nigrum,76812,species,non-infrataxon,voucher,native,new,0.021,Tracheophyta
-Epilobium brachycarpum,Epilobium brachycarpum,52971,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Elymus repens,Elymus repens,60284,species,non-infrataxon,no_voucher,exotic,confirmed,0.042,Tracheophyta
+Empetrum nigrum,Empetrum nigrum,76812,species,non-infrataxon,voucher,native,new,0.032,Tracheophyta
+Epilobium brachycarpum,Epilobium brachycarpum,52971,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
 Epilobium ciliatum,Epilobium ciliatum,53050,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Epilobium densiflorum,Epilobium densiflorum,57149,species,non-infrataxon,no_voucher,native,new,0.011,Tracheophyta
-Epilobium hallianum,Epilobium hallianum,76831,species,non-infrataxon,voucher,native,new,0.03,Tracheophyta
+Epilobium densiflorum,Epilobium densiflorum,57149,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Epilobium hallianum,Epilobium hallianum,76831,species,non-infrataxon,voucher,native,new,0.04,Tracheophyta
 Epilobium minutum,Epilobium minutum,57150,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Epilobium parviflorum,Epilobium parviflorum,119602,species,non-infrataxon,no_voucher,exotic,new,0.03,Tracheophyta
-Epilobium ravenii,Epilobium ravenii,1490819,species,non-infrataxon,voucher,native,new,0.011,Tracheophyta
-Epilobium tetragonum,Epilobium tetragonum,56622,species,non-infrataxon,no_voucher,exotic,new,0.126,Tracheophyta
+Epilobium parviflorum,Epilobium parviflorum,119602,species,non-infrataxon,no_voucher,exotic,new,0.04,Tracheophyta
+Epilobium ravenii,Epilobium ravenii,1490819,species,non-infrataxon,voucher,native,new,0.025,Tracheophyta
+Epilobium tetragonum,Epilobium tetragonum,56622,species,non-infrataxon,no_voucher,exotic,new,0.134,Tracheophyta
 Epipactis helleborine,Epipactis helleborine,50717,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Equisetum arvense,Equisetum arvense,52724,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Equisetum hyemale ssp. affine,Equisetum hyemale ssp. affine,53910,subspecies,infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Equisetum arvense,Equisetum arvense,52724,species,non-infrataxon,no_voucher,native,confirmed,0.013,Tracheophyta
+Equisetum hyemale ssp. affine,Equisetum hyemale ssp. affine,53910,subspecies,infrataxon,voucher,native,confirmed,0.025,Tracheophyta
 Equisetum telmateia ssp. braunii,Equisetum telmateia ssp. braunii,57032,subspecies,infrataxon,voucher,native,confirmed,0,Tracheophyta
 Erigeron canadensis,Erigeron canadensis,76907,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Eriocoma lemmonii,Eriocoma lemmonii,1220721,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Eriophorum chamissonis,Eriophorum chamissonis,162678,species,non-infrataxon,no_voucher,native,confirmed,0.022,Tracheophyta
-Eriophorum gracile,Eriophorum gracile,77045,species,non-infrataxon,no_voucher,native,confirmed,0.082,Tracheophyta
+Eriocoma lemmonii,Eriocoma lemmonii,1220721,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Eriophorum chamissonis,Eriophorum chamissonis,162678,species,non-infrataxon,no_voucher,native,confirmed,0.035,Tracheophyta
+Eriophorum gracile,Eriophorum gracile,77045,species,non-infrataxon,no_voucher,native,confirmed,0.092,Tracheophyta
 Eriophyllum lanatum var. leucophyllum,Eriophyllum lanatum var. leucophyllum,240700,variety,infrataxon,voucher,native,confirmed,0,Tracheophyta
 Erodium cicutarium,Erodium cicutarium,47687,subspecies,infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Erysimum cheiranthoides,Erysimum cheiranthoides,77068,species,non-infrataxon,voucher,exotic,unconfirmed,0.377,Tracheophyta
-Erysimum × cheiri,Erysimum × cheiri,55892,hybrid,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Erysimum cheiranthoides,Erysimum cheiranthoides,77068,species,non-infrataxon,voucher,exotic,unconfirmed,0.381,Tracheophyta
+Erysimum × cheiri,Erysimum × cheiri,55892,hybrid,non-infrataxon,no_voucher,exotic,new,0.032,Tracheophyta
 Erythranthe alsinoides,Erythranthe alsinoides,771843,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Erythranthe cf guttata,Erythranthe cf guttata,470643,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Erythranthe cf guttata,Erythranthe cf guttata,470643,species,non-infrataxon,voucher,native,confirmed,0.013,Tracheophyta
 Erythranthe microphylla,Erythranthe microphylla,453717,species,non-infrataxon,voucher,native,new,0,Tracheophyta
-Erythranthe nasuta,Erythranthe nasuta,545973,species,non-infrataxon,voucher,native,confirmed,0.025,Tracheophyta
+Erythranthe nasuta,Erythranthe nasuta,545973,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Erythranthe ptilota,Erythranthe ptilota,771908,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Erythranthe sookensis,Erythranthe sookensis,865336,species,non-infrataxon,voucher,native,unconfirmed,0.42,Tracheophyta
+Erythranthe sookensis,Erythranthe sookensis,865336,species,non-infrataxon,voucher,native,unconfirmed,0.424,Tracheophyta
 Erythronium oregonum,Erythronium oregonum,59520,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Erythronium oregonum × revolutum,Erythronium oregonum × revolutum,1459210,hybrid,non-infrataxon,no_voucher,native,new,0.089,Tracheophyta
+Erythronium oregonum × revolutum,Erythronium oregonum × revolutum,1459210,hybrid,non-infrataxon,no_voucher,native,new,0.097,Tracheophyta
 Eschscholzia californica,Eschscholzia californica,48225,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Euphorbia cyparissias,Euphorbia cyparissias,55766,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Euphorbia myrsinites,Euphorbia myrsinites,82511,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
-Euphorbia peplus,Euphorbia peplus,57036,species,non-infrataxon,no_voucher,exotic,confirmed,0.082,Tracheophyta
-Euphrasia nemorosa,Euphrasia nemorosa,118893,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
+Euphorbia myrsinites,Euphorbia myrsinites,82511,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Euphorbia peplus,Euphorbia peplus,57036,species,non-infrataxon,no_voucher,exotic,confirmed,0.092,Tracheophyta
+Euphrasia nemorosa,Euphrasia nemorosa,118893,species,non-infrataxon,no_voucher,exotic,confirmed,0.021,Tracheophyta
 Fallopia convolvulus,Fallopia convolvulus,77129,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Festuca bromoides,Festuca bromoides,77136,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
-Festuca microstachys var. pauciflora,Festuca microstachys var. pauciflora,1377236,variety,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Festuca myuros,Festuca myuros,77140,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Festuca bromoides,Festuca bromoides,77136,species,non-infrataxon,no_voucher,exotic,confirmed,0.024,Tracheophyta
+Festuca microstachys var. pauciflora,Festuca microstachys var. pauciflora,1377236,variety,infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Festuca myuros,Festuca myuros,77140,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Festuca occidentalis,Festuca occidentalis,59091,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Festuca roemeri var. roemeri,Festuca roemeri var. roemeri,240796,variety,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Festuca rubra ssp. pruinosa,Festuca rubra ssp. pruinosa,181758,subspecies,infrataxon,voucher,native,confirmed,0.031,Tracheophyta
-Festuca rubra ssp. rubra,Festuca rubra ssp. rubra,181759,subspecies,infrataxon,voucher,native,confirmed,0.032,Tracheophyta
-Festuca subulata,Festuca subulata,77145,species,non-infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
-Festuca subuliflora,Festuca subuliflora,77146,species,non-infrataxon,voucher,native,confirmed,0.022,Tracheophyta
-Festuca trachyphylla,Festuca trachyphylla,77148,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Filago germanica,Filago germanica,634625,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
+Festuca roemeri var. roemeri,Festuca roemeri var. roemeri,240796,variety,infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Festuca rubra ssp. pruinosa,Festuca rubra ssp. pruinosa,181758,subspecies,infrataxon,voucher,native,confirmed,0.041,Tracheophyta
+Festuca rubra ssp. rubra,Festuca rubra ssp. rubra,181759,subspecies,infrataxon,voucher,native,confirmed,0.043,Tracheophyta
+Festuca subulata,Festuca subulata,77145,species,non-infrataxon,no_voucher,native,confirmed,0.032,Tracheophyta
+Festuca subuliflora,Festuca subuliflora,77146,species,non-infrataxon,voucher,native,confirmed,0.033,Tracheophyta
+Festuca trachyphylla,Festuca trachyphylla,77148,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Filago germanica,Filago germanica,634625,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Fragaria chiloensis,Fragaria chiloensis,55367,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Fragaria vesca ssp. bracteata,Fragaria vesca ssp. bracteata,236055,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Fragaria vesca ssp. bracteata,Fragaria vesca ssp. bracteata,236055,subspecies,infrataxon,voucher,native,confirmed,0,Tracheophyta
 Frangula purshiana,Frangula purshiana,77156,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Fritillaria affinis,Fritillaria affinis,50618,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Fumaria muralis,Fumaria muralis,129075,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
-Fumaria officinalis,Fumaria officinalis,53785,species,non-infrataxon,no_voucher,exotic,new,0.126,Tracheophyta
-Fumaria reuteri,Fumaria reuteri,132710,species,non-infrataxon,voucher,exotic,confirmed,0.031,Tracheophyta
-Galanthus elwesii,Galanthus elwesii,57514,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
-Galanthus nivalis,Galanthus nivalis,51606,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
-Galinsoga quadriradiata,Galinsoga quadriradiata,56170,species,non-infrataxon,no_voucher,exotic,new,0.072,Tracheophyta
+Fumaria muralis,Fumaria muralis,129075,species,non-infrataxon,no_voucher,exotic,new,0.042,Tracheophyta
+Fumaria officinalis,Fumaria officinalis,53785,species,non-infrataxon,no_voucher,exotic,new,0.134,Tracheophyta
+Fumaria reuteri,Fumaria reuteri,132710,species,non-infrataxon,voucher,exotic,confirmed,0.041,Tracheophyta
+Galanthus elwesii,Galanthus elwesii,57514,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
+Galanthus nivalis,Galanthus nivalis,51606,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Galinsoga quadriradiata,Galinsoga quadriradiata,56170,species,non-infrataxon,no_voucher,exotic,new,0.085,Tracheophyta
 Galium aparine,Galium aparine,1403902,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Galium mollugo,Galium mollugo,77206,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Galium trifidum,Galium trifidum,77216,species,non-infrataxon,no_voucher,native,confirmed,0.012,Tracheophyta
+Galium trifidum,Galium trifidum,77216,species,non-infrataxon,no_voucher,native,confirmed,0.027,Tracheophyta
 Galium triflorum,Galium triflorum,53065,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Gamochaeta ustulata,Gamochaeta ustulata,77224,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Gaultheria shallon,Gaultheria shallon,48441,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Geranium bicknellii,Geranium bicknellii,77251,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Geranium carolinianum,Geranium carolinianum,58917,species,non-infrataxon,no_voucher,native,confirmed,0.086,Tracheophyta
-Geranium dissectum,Geranium dissectum,53075,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Geranium molle,Geranium molle,1178020,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Geranium carolinianum,Geranium carolinianum,58917,species,non-infrataxon,no_voucher,native,confirmed,0.096,Tracheophyta
+Geranium dissectum,Geranium dissectum,53075,species,non-infrataxon,no_voucher,exotic,confirmed,0.012,Tracheophyta
+Geranium molle,Geranium molle,1178020,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Geranium pusillum,Geranium pusillum,60204,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
 Geranium robertianum,Geranium robertianum,55925,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Geranium versicolor,Geranium versicolor,163267,species,non-infrataxon,no_voucher,exotic,new,0.04,Tracheophyta
+Geranium versicolor,Geranium versicolor,163267,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
 Geum macrophyllum,Geum macrophyllum,77266,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Glechoma hederacea,Glechoma hederacea,55830,species,non-infrataxon,no_voucher,exotic,confirmed,0.052,Tracheophyta
-Glyceria borealis,Glyceria borealis,77287,species,non-infrataxon,voucher,native,unconfirmed,0.391,Tracheophyta
-Glyceria elata,Glyceria elata,77289,species,non-infrataxon,voucher,native,confirmed,0.022,Tracheophyta
-Glyceria leptostachya,Glyceria leptostachya,77292,species,non-infrataxon,voucher,native,confirmed,0.072,Tracheophyta
+Glechoma hederacea,Glechoma hederacea,55830,species,non-infrataxon,no_voucher,exotic,confirmed,0.063,Tracheophyta
+Glyceria borealis,Glyceria borealis,77287,species,non-infrataxon,voucher,native,unconfirmed,0.395,Tracheophyta
+Glyceria elata,Glyceria elata,77289,species,non-infrataxon,voucher,native,new,0.035,Tracheophyta
+Glyceria leptostachya,Glyceria leptostachya,77292,species,non-infrataxon,no_voucher,native,confirmed,0.078,Tracheophyta
 Glyceria striata,Glyceria striata,77293,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Gnaphalium palustre,Gnaphalium palustre,57980,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
-Gnaphalium uliginosum,Gnaphalium uliginosum,136366,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Gnaphalium palustre,Gnaphalium palustre,57980,species,non-infrataxon,voucher,native,confirmed,0.023,Tracheophyta
+Gnaphalium uliginosum,Gnaphalium uliginosum,136366,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
 Goodyera oblongifolia,Goodyera oblongifolia,50719,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Graphephorum canescens,Graphephorum canescens,1538928,species,non-infrataxon,voucher,native,confirmed,0.031,Tracheophyta
-Graphephorum cernuum,Graphephorum cernuum,1538926,species,non-infrataxon,voucher,native,confirmed,0.083,Tracheophyta
-Grindelia hirsutula,Grindelia hirsutula,55364,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Graphephorum canescens,Graphephorum canescens,1538928,species,non-infrataxon,voucher,native,confirmed,0.041,Tracheophyta
+Graphephorum cernuum,Graphephorum cernuum,1538926,species,non-infrataxon,voucher,native,confirmed,0.096,Tracheophyta
+Grindelia hirsutula,Grindelia hirsutula,55364,species,non-infrataxon,no_voucher,native,new,0.011,Tracheophyta
 Grindelia squarrosa,Grindelia squarrosa,77305,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
 Grindelia stricta,Grindelia stricta,61992,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Hedera helix,Hedera helix,55882,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Hedera hibernica,Hedera hibernica,163549,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Hemitomes congestum,Hemitomes congestum,54663,species,non-infrataxon,voucher,native,unconfirmed,0.377,Tracheophyta
-Hesperis matronalis,Hesperis matronalis,47697,species,non-infrataxon,voucher,exotic,confirmed,0.093,Tracheophyta
+Hedera helix,Hedera helix,55882,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
+Hedera hibernica,Hedera hibernica,163549,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Hemitomes congestum,Hemitomes congestum,54663,species,non-infrataxon,voucher,native,unconfirmed,0.381,Tracheophyta
+Hesperis matronalis,Hesperis matronalis,47697,species,non-infrataxon,voucher,exotic,confirmed,0.109,Tracheophyta
 Heuchera micrantha var. diversifolia,Heuchera micrantha var. diversifolia,51344,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Hieracium albiflorum,Hieracium albiflorum,63937,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Hippuris vulgaris,Hippuris vulgaris,77422,species,non-infrataxon,no_voucher,native,new,0.056,Tracheophyta
+Hippuris vulgaris,Hippuris vulgaris,77422,species,non-infrataxon,no_voucher,native,new,0.067,Tracheophyta
 Holcus lanatus,Holcus lanatus,52793,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Holodiscus discolor var. discolor,Holodiscus discolor var. discolor,80941,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Hordeum brachyantherum ssp. brachyantherum,Hordeum brachyantherum ssp. brachyantherum,61834,subspecies,infrataxon,voucher,native,confirmed,0.034,Tracheophyta
-Hordeum jubatum,Hordeum jubatum,60287,species,non-infrataxon,voucher,native,unconfirmed,0.377,Tracheophyta
+Hordeum brachyantherum ssp. brachyantherum,Hordeum brachyantherum ssp. brachyantherum,61834,subspecies,infrataxon,voucher,native,confirmed,0.046,Tracheophyta
+Hordeum jubatum,Hordeum jubatum,60287,species,non-infrataxon,voucher,native,unconfirmed,0.381,Tracheophyta
 Hordeum murinum ssp. leporinum,Hordeum murinum ssp. leporinum,52795,subspecies,infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Hordeum murinum ssp. murinum,Hordeum murinum ssp. murinum,63333,subspecies,infrataxon,no_voucher,exotic,confirmed,0.03,Tracheophyta
-Hypericum anagalloides,Hypericum anagalloides,61032,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Hypericum androsaemum,Hypericum androsaemum,77480,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Hordeum murinum ssp. murinum,Hordeum murinum ssp. murinum,63333,subspecies,infrataxon,no_voucher,exotic,confirmed,0.04,Tracheophyta
+Hypericum anagalloides,Hypericum anagalloides,61032,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Hypericum androsaemum,Hypericum androsaemum,77480,species,non-infrataxon,no_voucher,exotic,new,0.02,Tracheophyta
 Hypericum calycinum,Hypericum calycinum,77481,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Hypericum perforatum,Hypericum perforatum,56077,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Hypochaeris glabra,Hypochaeris glabra,53103,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Hypochaeris radicata,Hypochaeris radicata,53104,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Idahoa scapigera,Idahoa scapigera,77486,species,non-infrataxon,no_voucher,native,new,0.032,Tracheophyta
+Idahoa scapigera,Idahoa scapigera,77486,species,non-infrataxon,no_voucher,native,new,0.043,Tracheophyta
 Ilex aquifolium,Ilex aquifolium,53856,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Impatiens capensis,Impatiens capensis,47888,species,non-infrataxon,no_voucher,exotic,new,0.05,Tracheophyta
-Impatiens glandulifera,Impatiens glandulifera,47892,species,non-infrataxon,voucher,exotic,new,0.196,Tracheophyta
+Impatiens capensis,Impatiens capensis,47888,species,non-infrataxon,no_voucher,exotic,new,0.059,Tracheophyta
+Impatiens glandulifera,Impatiens glandulifera,47892,species,non-infrataxon,voucher,exotic,new,0.01,Tracheophyta
 Iris pseudacorus,Iris pseudacorus,47779,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Iris × hybrida,Iris × hybrida,857006,hybrid,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
+Iris × hybrida,Iris × hybrida,857006,hybrid,non-infrataxon,no_voucher,exotic,new,0.041,Tracheophyta
 Jacobaea vulgaris,Jacobaea vulgaris,62498,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Juncus acuminatus,Juncus acuminatus,77549,species,non-infrataxon,voucher,native,confirmed,0.031,Tracheophyta
-Juncus arcticus ssp. alaskanus,Juncus arcticus ssp. alaskanus,236555,subspecies,infrataxon,no_voucher,native,new,0.079,Tracheophyta
+Juncus acuminatus,Juncus acuminatus,77549,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Juncus arcticus ssp. alaskanus,Juncus arcticus ssp. alaskanus,236555,subspecies,infrataxon,no_voucher,native,new,0.088,Tracheophyta
 Juncus articulatus,Juncus articulatus,77552,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Juncus balticus,Juncus balticus,58347,species,non-infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
-Juncus bolanderi,Juncus bolanderi,77553,species,non-infrataxon,voucher,native,confirmed,0.024,Tracheophyta
-Juncus bufonius,Juncus bufonius,57107,species,non-infrataxon,voucher,native,confirmed,0.023,Tracheophyta
-Juncus dudleyi,Juncus dudleyi,77567,species,non-infrataxon,voucher,native,unconfirmed,0.515,Tracheophyta
-Juncus effusus ssp. effusus,Juncus effusus ssp. effusus,79961,subspecies,infrataxon,no_voucher,exotic,confirmed,0.032,Tracheophyta
-Juncus effusus ssp. pacificus,Juncus effusus ssp. pacificus,57108,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Juncus ensifolius,Juncus ensifolius,77569,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
-Juncus hesperius,Juncus hesperius,77574,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Juncus occidentalis,Juncus occidentalis,61826,species,non-infrataxon,voucher,native,new,0.031,Tracheophyta
-Juncus oxymeris,Juncus oxymeris,77588,species,non-infrataxon,no_voucher,native,unconfirmed,0.213,Tracheophyta
-Juncus pylaei,Juncus pylaei,204194,species,non-infrataxon,voucher,exotic,new,0.021,Tracheophyta
-Juncus supiniformis,Juncus supiniformis,77594,species,non-infrataxon,no_voucher,native,unconfirmed,0.213,Tracheophyta
-Juncus tenuis,Juncus tenuis,69930,species,non-infrataxon,voucher,native,confirmed,0.034,Tracheophyta
+Juncus balticus,Juncus balticus,58347,species,non-infrataxon,no_voucher,native,confirmed,0.031,Tracheophyta
+Juncus bolanderi,Juncus bolanderi,77553,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Juncus bufonius,Juncus bufonius,57107,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Juncus dudleyi,Juncus dudleyi,77567,species,non-infrataxon,voucher,native,unconfirmed,0.52,Tracheophyta
+Juncus effusus ssp. effusus,Juncus effusus ssp. effusus,79961,subspecies,infrataxon,no_voucher,exotic,confirmed,0.043,Tracheophyta
+Juncus effusus ssp. pacificus,Juncus effusus ssp. pacificus,57108,subspecies,infrataxon,no_voucher,native,confirmed,0.01,Tracheophyta
+Juncus ensifolius,Juncus ensifolius,77569,species,non-infrataxon,voucher,native,confirmed,0.023,Tracheophyta
+Juncus hesperius,Juncus hesperius,77574,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
+Juncus occidentalis,Juncus occidentalis,61826,species,non-infrataxon,voucher,native,new,0.041,Tracheophyta
+Juncus oxymeris,Juncus oxymeris,77588,species,non-infrataxon,no_voucher,native,confirmed,0.219,Tracheophyta
+Juncus pylaei,Juncus pylaei,204194,species,non-infrataxon,voucher,exotic,new,0.033,Tracheophyta
+Juncus supiniformis,Juncus supiniformis,77594,species,non-infrataxon,no_voucher,native,new,0.219,Tracheophyta
+Juncus tenuis,Juncus tenuis,69930,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Juniperus maritima,Juniperus maritima,164313,species,non-infrataxon,voucher,native,new,0,Tracheophyta
-Kalmia microphylla var. occidentalis,Kalmia microphylla var. occidentalis,1035494,variety,infrataxon,no_voucher,native,confirmed,0.024,Tracheophyta
-Kickxia elatine,Kickxia elatine,64332,species,non-infrataxon,no_voucher,exotic,unconfirmed,0.221,Tracheophyta
+Kalmia microphylla var. occidentalis,Kalmia microphylla var. occidentalis,1035494,variety,infrataxon,no_voucher,native,confirmed,0.039,Tracheophyta
+Kickxia elatine,Kickxia elatine,64332,species,non-infrataxon,no_voucher,exotic,new,0.228,Tracheophyta
 Koeleria macrantha,Koeleria macrantha,57183,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Kopsiopsis hookeri,Kopsiopsis hookeri,77611,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Laburnum anagyroides,Laburnum anagyroides,51810,species,non-infrataxon,no_voucher,exotic,confirmed,0.042,Tracheophyta
-Lactuca serriola,Lactuca serriola,53107,species,non-infrataxon,no_voucher,exotic,confirmed,0.021,Tracheophyta
-Lamium galeobdolon,Lamium galeobdolon,204339,subspecies,infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
-Lamium hybridum,Lamium hybridum,1369716,species,non-infrataxon,no_voucher,exotic,new,0.077,Tracheophyta
+Laburnum anagyroides,Laburnum anagyroides,51810,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Lactuca serriola,Lactuca serriola,53107,species,non-infrataxon,no_voucher,exotic,confirmed,0.031,Tracheophyta
+Lamium galeobdolon,Lamium galeobdolon,204339,subspecies,infrataxon,no_voucher,exotic,new,0,Tracheophyta
+Lamium hybridum,Lamium hybridum,1369716,species,non-infrataxon,no_voucher,exotic,new,0.088,Tracheophyta
 Lamium purpureum,Lamium purpureum,55851,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Lapsana communis,Lapsana communis,55981,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Lathyrus japonicus,Lathyrus japonicus,77638,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Lathyrus latifolius,Lathyrus latifolius,61009,species,non-infrataxon,no_voucher,exotic,confirmed,0.024,Tracheophyta
+Lathyrus latifolius,Lathyrus latifolius,61009,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Lathyrus nevadensis var. pilosellus,Lathyrus nevadensis var. pilosellus,241251,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Lathyrus sylvestris,Lathyrus sylvestris,82740,species,non-infrataxon,no_voucher,exotic,new,0.089,Tracheophyta
-Lemna minuta,Lemna minuta,59076,species,non-infrataxon,no_voucher,unknown,confirmed,0,Tracheophyta
-Lemna trisulca,Lemna trisulca,77655,species,non-infrataxon,no_voucher,native,confirmed,0.093,Tracheophyta
-Lemna turionifera,Lemna turionifera,77656,species,non-infrataxon,no_voucher,native,new,0.082,Tracheophyta
-Leontodon saxatilis ssp. saxatilis,Leontodon saxatilis ssp. saxatilis,60975,subspecies,infrataxon,no_voucher,exotic,confirmed,0.023,Tracheophyta
-Lepidium campestre,Lepidium campestre,77663,species,non-infrataxon,no_voucher,exotic,new,0.033,Tracheophyta
-Lepidium heterophyllum,Lepidium heterophyllum,77669,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
+Lathyrus sylvestris,Lathyrus sylvestris,82740,species,non-infrataxon,no_voucher,exotic,new,0.097,Tracheophyta
+Lemna minuta,Lemna minuta,59076,species,non-infrataxon,no_voucher,unknown,confirmed,0.011,Tracheophyta
+Lemna trisulca,Lemna trisulca,77655,species,non-infrataxon,no_voucher,native,confirmed,0.102,Tracheophyta
+Lemna turionifera,Lemna turionifera,77656,species,non-infrataxon,no_voucher,native,new,0.092,Tracheophyta
+Leontodon saxatilis ssp. saxatilis,Leontodon saxatilis ssp. saxatilis,60975,subspecies,infrataxon,no_voucher,exotic,confirmed,0.037,Tracheophyta
+Lepidium campestre,Lepidium campestre,77663,species,non-infrataxon,no_voucher,exotic,new,0.044,Tracheophyta
+Lepidium heterophyllum,Lepidium heterophyllum,77669,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
 Lepidium ramosissimum,Lepidium ramosissimum,77674,species,non-infrataxon,voucher,exotic,unconfirmed,0.736,Tracheophyta
-Lepidium virginicum ssp. menziesii,Lepidium virginicum ssp. menziesii,79971,subspecies,infrataxon,voucher,native,confirmed,0.022,Tracheophyta
-Leptosiphon minimus,Leptosiphon minimus,77693,species,non-infrataxon,voucher,native,confirmed,0.08,Tracheophyta
+Lepidium virginicum ssp. menziesii,Lepidium virginicum ssp. menziesii,79971,subspecies,infrataxon,voucher,native,confirmed,0.035,Tracheophyta
+Leptosiphon minimus,Leptosiphon minimus,77693,species,non-infrataxon,voucher,native,confirmed,0.092,Tracheophyta
 Leucanthemum vulgare,Leucanthemum vulgare,1404861,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Leymus mollis ssp. mollis,Leymus mollis ssp. mollis,118426,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Ligustrum vulgare,Ligustrum vulgare,119805,species,non-infrataxon,no_voucher,exotic,new,0.053,Tracheophyta
-Lilium columbianum,Lilium columbianum,77744,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Ligustrum vulgare,Ligustrum vulgare,119805,species,non-infrataxon,no_voucher,exotic,new,0.063,Tracheophyta
+Lilium columbianum,Lilium columbianum,77744,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
 Linaria purpurea,Linaria purpurea,77778,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Linnaea borealis ssp. longiflora,Linnaea borealis ssp. longiflora,81026,subspecies,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Linum usitatissimum,Linum usitatissimum,51306,species,non-infrataxon,no_voucher,exotic,new,0.03,Tracheophyta
-Lithophragma glabrum,Lithophragma glabrum,77789,species,non-infrataxon,no_voucher,native,confirmed,0.031,Tracheophyta
+Linum usitatissimum,Linum usitatissimum,51306,species,non-infrataxon,no_voucher,exotic,new,0.04,Tracheophyta
+Lithophragma glabrum,Lithophragma glabrum,77789,species,non-infrataxon,no_voucher,native,confirmed,0.042,Tracheophyta
 Lithophragma parviflorum,Lithophragma parviflorum,77791,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Lobularia maritima,Lobularia maritima,56992,species,non-infrataxon,no_voucher,exotic,new,0.075,Tracheophyta
+Lobularia maritima,Lobularia maritima,56992,species,non-infrataxon,no_voucher,exotic,new,0.085,Tracheophyta
 Lolium arundinaceum,Lolium arundinaceum,164708,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Lolium multiflorum,Lolium multiflorum,68479,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Lolium perenne,Lolium perenne,52801,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
-Lolium pratense,Lolium pratense,866252,species,non-infrataxon,no_voucher,exotic,confirmed,0.021,Tracheophyta
+Lolium perenne,Lolium perenne,52801,species,non-infrataxon,no_voucher,exotic,confirmed,0.024,Tracheophyta
+Lolium pratense,Lolium pratense,866252,species,non-infrataxon,no_voucher,exotic,confirmed,0.032,Tracheophyta
 Lomatium nudicaule,Lomatium nudicaule,77818,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Lomatium papilioniferum,Lomatium papilioniferum,1234070,species,non-infrataxon,voucher,native,confirmed,0.027,Tracheophyta
+Lomatium papilioniferum,Lomatium papilioniferum,1234070,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Lomatium utriculatum,Lomatium utriculatum,56827,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Lonicera ciliosa,Lonicera ciliosa,77832,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Lonicera hispidula,Lonicera hispidula,53416,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Lotus corniculatus,Lotus corniculatus,47435,species,non-infrataxon,no_voucher,exotic,confirmed,0.012,Tracheophyta
-Lotus tenuis,Lotus tenuis,77838,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
-Ludwigia palustris,Ludwigia palustris,60221,species,non-infrataxon,no_voucher,native,confirmed,0.086,Tracheophyta
-Lunaria annua,Lunaria annua,55886,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
-Lupinus arboreus,Lupinus arboreus,61010,species,non-infrataxon,voucher,exotic,unconfirmed,0.377,Tracheophyta
+Lonicera hispidula,Lonicera hispidula,53416,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Lotus corniculatus,Lotus corniculatus,47435,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Lotus tenuis,Lotus tenuis,77838,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Ludwigia palustris,Ludwigia palustris,60221,species,non-infrataxon,no_voucher,native,confirmed,0.096,Tracheophyta
+Lunaria annua,Lunaria annua,55886,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Lupinus arboreus,Lupinus arboreus,61010,species,non-infrataxon,voucher,exotic,unconfirmed,0.381,Tracheophyta
 Lupinus bicolor,Lupinus bicolor,50614,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Lupinus polycarpus,Lupinus polycarpus,59423,species,non-infrataxon,voucher,native,confirmed,0.1,Tracheophyta
-Lupinus polyphyllus var. polyphyllus,Lupinus polyphyllus var. polyphyllus,61016,variety,infrataxon,voucher,native,unconfirmed,0.515,Tracheophyta
-Luzula comosa var. laxa,Luzula comosa var. laxa,81080,variety,infrataxon,voucher,native,confirmed,0.035,Tracheophyta
-Luzula macrantha,Luzula macrantha,890625,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Luzula multiflora ssp. multiflora,Luzula multiflora ssp. multiflora,237139,subspecies,infrataxon,voucher,exotic,confirmed,0.024,Tracheophyta
-Luzula parviflora,Luzula parviflora,77897,species,non-infrataxon,no_voucher,native,confirmed,0.086,Tracheophyta
-Luzula subsessilis,Luzula subsessilis,77901,species,non-infrataxon,voucher,native,new,0.027,Tracheophyta
+Lupinus polycarpus,Lupinus polycarpus,59423,species,non-infrataxon,voucher,native,confirmed,0.118,Tracheophyta
+Lupinus polyphyllus var. polyphyllus,Lupinus polyphyllus var. polyphyllus,61016,variety,infrataxon,voucher,native,unconfirmed,0.52,Tracheophyta
+Luzula comosa var. laxa,Luzula comosa var. laxa,81080,variety,infrataxon,voucher,native,confirmed,0.022,Tracheophyta
+Luzula macrantha,Luzula macrantha,890625,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Luzula multiflora ssp. multiflora,Luzula multiflora ssp. multiflora,237139,subspecies,infrataxon,voucher,exotic,confirmed,0.039,Tracheophyta
+Luzula parviflora,Luzula parviflora,77897,species,non-infrataxon,no_voucher,native,confirmed,0.096,Tracheophyta
+Luzula subsessilis,Luzula subsessilis,77901,species,non-infrataxon,voucher,native,new,0.045,Tracheophyta
 Lycopodium clavatum,Lycopodium clavatum,77914,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Lycopus americanus,Lycopus americanus,60206,species,non-infrataxon,no_voucher,native,new,0.082,Tracheophyta
-Lycopus europaeus,Lycopus europaeus,133036,species,non-infrataxon,no_voucher,exotic,new,0.03,Tracheophyta
-Lycopus uniflorus,Lycopus uniflorus,77915,species,non-infrataxon,no_voucher,native,confirmed,0.108,Tracheophyta
+Lycopus americanus,Lycopus americanus,60206,species,non-infrataxon,no_voucher,native,new,0.092,Tracheophyta
+Lycopus europaeus,Lycopus europaeus,133036,species,non-infrataxon,no_voucher,exotic,new,0.04,Tracheophyta
+Lycopus uniflorus,Lycopus uniflorus,77915,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Lysichiton americanus,Lysichiton americanus,48537,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Lysimachia arvensis,Lysimachia arvensis,791928,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Lysimachia europaea ssp. arctica,Lysimachia europaea ssp. arctica,716948,subspecies,infrataxon,voucher,native,confirmed,0.024,Tracheophyta
+Lysimachia arvensis,Lysimachia arvensis,791928,species,non-infrataxon,no_voucher,exotic,confirmed,0.01,Tracheophyta
+Lysimachia europaea ssp. arctica,Lysimachia europaea ssp. arctica,716948,subspecies,infrataxon,voucher,native,confirmed,0.039,Tracheophyta
 Lysimachia latifolia,Lysimachia latifolia,496537,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Lysimachia maritima,Lysimachia maritima,204175,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Lysimachia minima,Lysimachia minima,204353,species,non-infrataxon,voucher,native,new,0.031,Tracheophyta
-Lysimachia nummularia,Lysimachia nummularia,51809,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
-Lysimachia thyrsiflora,Lysimachia thyrsiflora,77917,species,non-infrataxon,no_voucher,native,confirmed,0.023,Tracheophyta
-Lythrum salicaria,Lythrum salicaria,61321,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Madia exigua,Madia exigua,56971,species,non-infrataxon,voucher,native,confirmed,0.054,Tracheophyta
+Lysimachia maritima,Lysimachia maritima,204175,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Lysimachia minima,Lysimachia minima,204353,species,non-infrataxon,voucher,native,new,0.042,Tracheophyta
+Lysimachia nummularia,Lysimachia nummularia,51809,species,non-infrataxon,voucher,exotic,new,0.01,Tracheophyta
+Lysimachia thyrsiflora,Lysimachia thyrsiflora,77917,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Lythrum salicaria,Lythrum salicaria,61321,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Madia exigua,Madia exigua,56971,species,non-infrataxon,voucher,native,confirmed,0.065,Tracheophyta
 Madia glomerata,Madia glomerata,77923,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
 Madia gracilis,Madia gracilis,53135,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Madia sativa,Madia sativa,53143,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
-Maianthemum dilatatum,Maianthemum dilatatum,63939,species,non-infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
-Maianthemum racemosum ssp. amplexicaule,Maianthemum racemosum ssp. amplexicaule,53012,subspecies,infrataxon,no_voucher,native,confirmed,0.03,Tracheophyta
+Madia sativa,Madia sativa,53143,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Maianthemum dilatatum,Maianthemum dilatatum,63939,species,non-infrataxon,no_voucher,native,confirmed,0.032,Tracheophyta
+Maianthemum racemosum ssp. amplexicaule,Maianthemum racemosum ssp. amplexicaule,53012,subspecies,infrataxon,no_voucher,native,confirmed,0.04,Tracheophyta
 Malus domestica,Malus domestica,469472,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Malus fusca,Malus fusca,77948,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Malus fusca,Malus fusca,77948,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Malva moschata,Malva moschata,55977,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Malva neglecta,Malva neglecta,77952,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Marrubium vulgare,Marrubium vulgare,54605,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Malva neglecta,Malva neglecta,77952,species,non-infrataxon,no_voucher,exotic,confirmed,0.01,Tracheophyta
+Marrubium vulgare,Marrubium vulgare,54605,species,non-infrataxon,no_voucher,exotic,confirmed,0.031,Tracheophyta
 Matricaria discoidea,Matricaria discoidea,52992,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Meconella oregana,Meconella oregana,77970,species,non-infrataxon,voucher,native,unconfirmed,0.12,Tracheophyta
-Medicago arabica,Medicago arabica,61012,species,non-infrataxon,voucher,exotic,new,0.021,Tracheophyta
-Medicago lupulina,Medicago lupulina,57056,species,non-infrataxon,no_voucher,exotic,confirmed,0.043,Tracheophyta
+Meconella oregana,Meconella oregana,77970,species,non-infrataxon,voucher,native,unconfirmed,0.13,Tracheophyta
+Medicago arabica,Medicago arabica,61012,species,non-infrataxon,voucher,exotic,new,0.031,Tracheophyta
+Medicago lupulina,Medicago lupulina,57056,species,non-infrataxon,no_voucher,exotic,confirmed,0.054,Tracheophyta
 Medicago sativa ssp. sativa,Medicago sativa ssp. sativa,57070,subspecies,infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Melica harfordii,Melica harfordii,77983,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Melica harfordii,Melica harfordii,77983,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
 Melica subulata,Melica subulata,77986,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Melilotus albus,Melilotus albus,58907,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
 Melissa officinalis,Melissa officinalis,59901,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Mentha canadensis,Mentha canadensis,77991,species,non-infrataxon,no_voucher,native,confirmed,0.013,Tracheophyta
-Mentha spicata,Mentha spicata,62652,species,non-infrataxon,no_voucher,exotic,new,0.079,Tracheophyta
-Mentha suaveolens,Mentha suaveolens,77993,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Menyanthes trifoliata,Menyanthes trifoliata,78016,species,non-infrataxon,no_voucher,native,new,0.022,Tracheophyta
+Mentha canadensis,Mentha canadensis,77991,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Mentha spicata,Mentha spicata,62652,species,non-infrataxon,no_voucher,exotic,new,0.088,Tracheophyta
+Mentha suaveolens,Mentha suaveolens,77993,species,non-infrataxon,no_voucher,exotic,confirmed,0.01,Tracheophyta
+Menyanthes trifoliata,Menyanthes trifoliata,78016,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
 Micranthes integrifolia,Micranthes integrifolia,78027,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Micranthes rufidula,Micranthes rufidula,357949,species,non-infrataxon,no_voucher,native,confirmed,0.025,Tracheophyta
-Microsteris gracilis,Microsteris gracilis,61210,species,non-infrataxon,voucher,native,confirmed,0.037,Tracheophyta
+Micranthes rufidula,Micranthes rufidula,357949,species,non-infrataxon,no_voucher,native,new,0.04,Tracheophyta
+Microsteris gracilis,Microsteris gracilis,61210,species,non-infrataxon,voucher,native,confirmed,0.051,Tracheophyta
 Moehringia macrophylla,Moehringia macrophylla,61884,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Moenchia erecta,Moenchia erecta,78088,species,non-infrataxon,voucher,exotic,new,0.031,Tracheophyta
-Monotropa hypopitys,Monotropa hypopitys,59986,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Moenchia erecta,Moenchia erecta,78088,species,non-infrataxon,voucher,exotic,new,0.041,Tracheophyta
+Monotropa hypopitys,Monotropa hypopitys,59986,species,non-infrataxon,no_voucher,native,confirmed,0.01,Tracheophyta
 Monotropa uniflora,Monotropa uniflora,49477,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Montia dichotoma,Montia dichotoma,78119,species,non-infrataxon,voucher,native,confirmed,0.034,Tracheophyta
-Montia fontana,Montia fontana,58990,species,non-infrataxon,voucher,native,confirmed,0.028,Tracheophyta
-Montia howellii,Montia howellii,78121,species,non-infrataxon,voucher,native,confirmed,0.021,Tracheophyta
-Montia linearis,Montia linearis,78122,species,non-infrataxon,voucher,native,confirmed,0.022,Tracheophyta
-Montia parvifolia,Montia parvifolia,78123,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Muscari armeniacum,Muscari armeniacum,57847,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
+Montia dichotoma,Montia dichotoma,78119,species,non-infrataxon,voucher,native,confirmed,0.046,Tracheophyta
+Montia fontana,Montia fontana,58990,species,non-infrataxon,voucher,native,confirmed,0.051,Tracheophyta
+Montia howellii,Montia howellii,78121,species,non-infrataxon,voucher,native,new,0.033,Tracheophyta
+Montia linearis,Montia linearis,78122,species,non-infrataxon,voucher,native,confirmed,0.034,Tracheophyta
+Montia parvifolia,Montia parvifolia,78123,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Muscari armeniacum,Muscari armeniacum,57847,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
 Mycelis muralis,Mycelis muralis,48543,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Myosotis arvensis,Myosotis arvensis,51726,species,non-infrataxon,voucher,exotic,confirmed,0.023,Tracheophyta
+Myosotis arvensis,Myosotis arvensis,51726,species,non-infrataxon,voucher,exotic,confirmed,0.036,Tracheophyta
 Myosotis discolor,Myosotis discolor,70265,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Myosotis laxa,Myosotis laxa,78150,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Myosotis scorpioides,Myosotis scorpioides,49130,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Myosotis sylvatica,Myosotis sylvatica,55826,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Myosurus minimus,Myosurus minimus,58306,species,non-infrataxon,voucher,native,new,0.021,Tracheophyta
-Myriophyllum sp.,Myriophyllum sp.,60207,species,non-infrataxon,voucher,unknown,confirmed,0.054,Tracheophyta
-Myriophyllum spicatum,Myriophyllum spicatum,78157,species,non-infrataxon,voucher,exotic,unconfirmed,0.391,Tracheophyta
-Myrrhis odorata,Myrrhis odorata,51618,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Narcissus cf. pseudonarcissus,Narcissus cf. pseudonarcissus,55848,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
-Narcissus poeticus,Narcissus poeticus,61334,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Nasturtium officinale,Nasturtium officinale,78174,species,non-infrataxon,voucher,exotic,confirmed,0.021,Tracheophyta
-Navarretia squarrosa,Navarretia squarrosa,53157,species,non-infrataxon,no_voucher,native,confirmed,0.012,Tracheophyta
+Myosotis sylvatica,Myosotis sylvatica,55826,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
+Myosurus minimus,Myosurus minimus,58306,species,non-infrataxon,voucher,native,new,0.031,Tracheophyta
+Myriophyllum sp.,Myriophyllum sp.,60207,species,non-infrataxon,voucher,unknown,confirmed,0.067,Tracheophyta
+Myriophyllum spicatum,Myriophyllum spicatum,78157,species,non-infrataxon,voucher,exotic,unconfirmed,0.395,Tracheophyta
+Myrrhis odorata,Myrrhis odorata,51618,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Narcissus cf. pseudonarcissus,Narcissus cf. pseudonarcissus,55848,species,non-infrataxon,no_voucher,exotic,new,0.042,Tracheophyta
+Narcissus poeticus,Narcissus poeticus,61334,species,non-infrataxon,no_voucher,exotic,new,0.011,Tracheophyta
+Nasturtium officinale,Nasturtium officinale,78174,species,non-infrataxon,voucher,exotic,confirmed,0.033,Tracheophyta
+Navarretia squarrosa,Navarretia squarrosa,53157,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Nemophila parviflora,Nemophila parviflora,57353,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Nemophila pedunculata,Nemophila pedunculata,55461,species,non-infrataxon,no_voucher,native,confirmed,0.023,Tracheophyta
-Neottia cordata,Neottia cordata,204364,species,non-infrataxon,voucher,native,confirmed,0.034,Tracheophyta
+Nemophila pedunculata,Nemophila pedunculata,55461,species,non-infrataxon,no_voucher,native,confirmed,0.036,Tracheophyta
+Neottia cordata,Neottia cordata,204364,species,non-infrataxon,voucher,native,confirmed,0.047,Tracheophyta
 Nuphar polysepala,Nuphar polysepala,78234,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Nuttallanthus texanus,Nuttallanthus texanus,209238,species,non-infrataxon,voucher,native,unconfirmed,0.369,Tracheophyta
-Nymphoides peltata,Nymphoides peltata,78237,species,non-infrataxon,voucher,exotic,new,0.021,Tracheophyta
+Nuttallanthus texanus,Nuttallanthus texanus,209238,species,non-infrataxon,voucher,native,unconfirmed,0.373,Tracheophyta
+Nymphoides peltata,Nymphoides peltata,78237,species,non-infrataxon,voucher,exotic,new,0.031,Tracheophyta
 Oemleria cerasiformis,Oemleria cerasiformis,53419,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Oenanthe pimpinelloides,Oenanthe pimpinelloides,85063,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Oenanthe pimpinelloides,Oenanthe pimpinelloides,85063,species,non-infrataxon,voucher,exotic,new,0.032,Tracheophyta
 Oenanthe sarmentosa,Oenanthe sarmentosa,60127,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Oenothera biennis,Oenothera biennis,62207,species,non-infrataxon,no_voucher,exotic,new,0.07,Tracheophyta
-Opuntia fragilis,Opuntia fragilis,62474,species,non-infrataxon,no_voucher,native,new,0.011,Tracheophyta
-Origanum vulgare,Origanum vulgare,61396,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Ornithogalum umbellatum,Ornithogalum umbellatum,1125873,species,non-infrataxon,no_voucher,exotic,new,0.064,Tracheophyta
+Oenothera biennis,Oenothera biennis,62207,species,non-infrataxon,no_voucher,exotic,new,0.078,Tracheophyta
+Opuntia fragilis,Opuntia fragilis,62474,species,non-infrataxon,no_voucher,native,new,0.022,Tracheophyta
+Origanum vulgare,Origanum vulgare,61396,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Ornithogalum umbellatum,Ornithogalum umbellatum,1125873,species,non-infrataxon,no_voucher,exotic,new,0.074,Tracheophyta
 Osmorhiza berteroi,Osmorhiza berteroi,53166,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Oxalis corniculata,Oxalis corniculata,53168,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Oxalis stricta,Oxalis stricta,53183,species,non-infrataxon,no_voucher,exotic,new,0.079,Tracheophyta
-Panicum capillare,Panicum capillare,78337,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Papaver rhoeas,Papaver rhoeas,54404,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
-Papaver somniferum,Papaver somniferum,78346,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Paxistima myrsinites,Paxistima myrsinites,63893,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Penstemon ovatus,Penstemon ovatus,83938,species,non-infrataxon,no_voucher,native,new,0.089,Tracheophyta
+Oxalis corniculata,Oxalis corniculata,53168,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Oxalis stricta,Oxalis stricta,53183,species,non-infrataxon,no_voucher,exotic,new,0.088,Tracheophyta
+Panicum capillare,Panicum capillare,78337,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
+Papaver rhoeas,Papaver rhoeas,54404,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Papaver somniferum,Papaver somniferum,78346,species,non-infrataxon,no_voucher,exotic,confirmed,0.01,Tracheophyta
+Paxistima myrsinites,Paxistima myrsinites,63893,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Penstemon ovatus,Penstemon ovatus,83938,species,non-infrataxon,no_voucher,native,new,0.097,Tracheophyta
 Pentagramma triangularis ssp. triangularis,Pentagramma triangularis ssp. triangularis,58767,subspecies,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Perideridia gairdneri,Perideridia gairdneri,78434,species,non-infrataxon,voucher,native,confirmed,0.036,Tracheophyta
-Persicaria amphibia,Persicaria amphibia,78450,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Persicaria maculosa,Persicaria maculosa,56166,species,non-infrataxon,no_voucher,exotic,confirmed,0.03,Tracheophyta
-Petasites frigidus var. palmatus,Petasites frigidus var. palmatus,55778,variety,infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
-Petasites japonicus,Petasites japonicus,129038,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Perideridia gairdneri,Perideridia gairdneri,78434,species,non-infrataxon,voucher,native,confirmed,0.051,Tracheophyta
+Persicaria amphibia,Persicaria amphibia,78450,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Persicaria maculosa,Persicaria maculosa,56166,species,non-infrataxon,no_voucher,exotic,confirmed,0.04,Tracheophyta
+Petasites frigidus var. palmatus,Petasites frigidus var. palmatus,55778,variety,infrataxon,no_voucher,native,confirmed,0.031,Tracheophyta
+Petasites japonicus,Petasites japonicus,129038,species,non-infrataxon,no_voucher,exotic,confirmed,0.01,Tracheophyta
 Petrosedum forsterianum,Petrosedum forsterianum,710296,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
 Petrosedum rupestre,Petrosedum rupestre,734805,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Phacelia linearis,Phacelia linearis,78499,species,non-infrataxon,no_voucher,native,confirmed,0.032,Tracheophyta
+Phacelia linearis,Phacelia linearis,78499,species,non-infrataxon,no_voucher,native,confirmed,0.043,Tracheophyta
 Phalaris arundinacea,Phalaris arundinacea,63337,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Phalaris canariensis,Phalaris canariensis,57191,species,non-infrataxon,no_voucher,exotic,new,0.093,Tracheophyta
-Philadelphus lewisii,Philadelphus lewisii,62223,species,non-infrataxon,no_voucher,native,confirmed,0.031,Tracheophyta
-Phleum pratense,Phleum pratense,57190,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Phragmites australis ssp. americanus,Phragmites australis ssp. americanus,205873,subspecies,infrataxon,voucher,native,unconfirmed,0.325,Tracheophyta
-Phragmites australis ssp. australis,Phragmites australis ssp. australis,556361,subspecies,infrataxon,voucher,exotic,unconfirmed,0.377,Tracheophyta
+Phalaris canariensis,Phalaris canariensis,57191,species,non-infrataxon,no_voucher,exotic,new,0.102,Tracheophyta
+Philadelphus lewisii,Philadelphus lewisii,62223,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Phleum pratense,Phleum pratense,57190,species,non-infrataxon,no_voucher,exotic,confirmed,0.01,Tracheophyta
+Phragmites australis ssp. americanus,Phragmites australis ssp. americanus,205873,subspecies,infrataxon,voucher,native,confirmed,0.176,Tracheophyta
+Phragmites australis ssp. australis,Phragmites australis ssp. australis,556361,subspecies,infrataxon,voucher,exotic,unconfirmed,0.381,Tracheophyta
 Physocarpus capitatus,Physocarpus capitatus,57249,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Picea sitchensis,Picea sitchensis,68131,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Pilosella aurantiaca,Pilosella aurantiaca,711103,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Pinus contorta ssp. contorta,Pinus contorta ssp. contorta,80130,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Pinus monticola,Pinus monticola,68084,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Plagiobothrys tenellus,Plagiobothrys tenellus,58066,species,non-infrataxon,voucher,native,unconfirmed,0.315,Tracheophyta
-Plantago elongata,Plantago elongata,58229,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Pilosella aurantiaca,Pilosella aurantiaca,711103,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Pinus contorta ssp. contorta,Pinus contorta ssp. contorta,80130,subspecies,infrataxon,no_voucher,native,new,0,Tracheophyta
+Pinus monticola,Pinus monticola,68084,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Plagiobothrys tenellus,Plagiobothrys tenellus,58066,species,non-infrataxon,voucher,native,unconfirmed,0.324,Tracheophyta
+Plantago elongata,Plantago elongata,58229,species,non-infrataxon,voucher,native,confirmed,0.01,Tracheophyta
 Plantago lanceolata,Plantago lanceolata,53178,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Plantago macrocarpa,Plantago macrocarpa,167006,species,non-infrataxon,no_voucher,native,new,0.02,Tracheophyta
-Plantago major,Plantago major,58961,species,non-infrataxon,no_voucher,exotic,confirmed,0.023,Tracheophyta
-Plantago maritima,Plantago maritima,68543,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Platanthera elegans,Platanthera elegans,840641,species,non-infrataxon,no_voucher,native,new,0.021,Tracheophyta
-Platanthera elongata,Platanthera elongata,551466,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Platanthera ephemerantha,Platanthera ephemerantha,473217,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Platanthera transversa,Platanthera transversa,355392,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Platanthera unalascensis,Platanthera unalascensis,840638,species,non-infrataxon,voucher,native,confirmed,0.022,Tracheophyta
-Plectritis congesta ssp. brachystemon,Plectritis congesta ssp. brachystemon,57787,subspecies,infrataxon,no_voucher,native,confirmed,0.037,Tracheophyta
-Plectritis congesta ssp. congesta,Plectritis congesta ssp. congesta,59253,subspecies,infrataxon,no_voucher,native,confirmed,0.089,Tracheophyta
-Poa annua,Poa annua,52808,species,non-infrataxon,voucher,exotic,confirmed,0.025,Tracheophyta
+Plantago macrocarpa,Plantago macrocarpa,167006,species,non-infrataxon,no_voucher,native,new,0.03,Tracheophyta
+Plantago major,Plantago major,58961,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
+Plantago maritima,Plantago maritima,68543,species,non-infrataxon,no_voucher,native,confirmed,0.012,Tracheophyta
+Platanthera elegans,Platanthera elegans,840641,species,non-infrataxon,no_voucher,native,new,0.031,Tracheophyta
+Platanthera elongata,Platanthera elongata,551466,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Platanthera ephemerantha,Platanthera ephemerantha,473217,species,non-infrataxon,no_voucher,native,new,0.011,Tracheophyta
+Platanthera transversa,Platanthera transversa,355392,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Platanthera unalascensis,Platanthera unalascensis,840638,species,non-infrataxon,voucher,native,confirmed,0.034,Tracheophyta
+Plectritis congesta ssp. brachystemon,Plectritis congesta ssp. brachystemon,57787,subspecies,infrataxon,no_voucher,native,confirmed,0.051,Tracheophyta
+Plectritis congesta ssp. congesta,Plectritis congesta ssp. congesta,59253,subspecies,infrataxon,no_voucher,native,confirmed,0.1,Tracheophyta
+Poa annua,Poa annua,52808,species,non-infrataxon,voucher,exotic,confirmed,0.04,Tracheophyta
 Poa bulbosa,Poa bulbosa,58382,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
-Poa compressa,Poa compressa,78636,species,non-infrataxon,voucher,exotic,confirmed,0.034,Tracheophyta
-Poa howellii,Poa howellii,52812,species,non-infrataxon,voucher,native,unconfirmed,0.279,Tracheophyta
-Poa infirma,Poa infirma,78642,species,non-infrataxon,voucher,exotic,new,0.113,Tracheophyta
-Poa nemoralis,Poa nemoralis,78649,species,non-infrataxon,voucher,exotic,unconfirmed,0.247,Tracheophyta
-Poa palustris,Poa palustris,78650,species,non-infrataxon,no_voucher,native,new,0.03,Tracheophyta
-Poa pratensis,Poa pratensis,60307,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Poa secunda,Poa secunda,57198,species,non-infrataxon,voucher,native,confirmed,0.023,Tracheophyta
-Poa trivialis,Poa trivialis,78657,species,non-infrataxon,voucher,exotic,confirmed,0.066,Tracheophyta
-Polygonum aviculare,Polygonum aviculare,1290817,species,non-infrataxon,no_voucher,exotic,confirmed,0.023,Tracheophyta
-Polygonum douglasii,Polygonum douglasii,78682,species,non-infrataxon,no_voucher,native,new,0.021,Tracheophyta
-Polygonum fowleri,Polygonum fowleri,78683,species,non-infrataxon,no_voucher,native,confirmed,0.031,Tracheophyta
-Polygonum spergulariiforme,Polygonum spergulariiforme,78692,species,non-infrataxon,no_voucher,native,confirmed,0.01,Tracheophyta
+Poa compressa,Poa compressa,78636,species,non-infrataxon,voucher,exotic,confirmed,0.046,Tracheophyta
+Poa howellii,Poa howellii,52812,species,non-infrataxon,voucher,native,confirmed,0.291,Tracheophyta
+Poa infirma,Poa infirma,78642,species,non-infrataxon,voucher,exotic,new,0.13,Tracheophyta
+Poa nemoralis,Poa nemoralis,78649,species,non-infrataxon,voucher,exotic,confirmed,0.255,Tracheophyta
+Poa palustris,Poa palustris,78650,species,non-infrataxon,no_voucher,native,new,0.04,Tracheophyta
+Poa pratensis,Poa pratensis,60307,species,non-infrataxon,voucher,exotic,confirmed,0.013,Tracheophyta
+Poa secunda,Poa secunda,57198,species,non-infrataxon,voucher,native,confirmed,0.036,Tracheophyta
+Poa trivialis,Poa trivialis,78657,species,non-infrataxon,voucher,exotic,confirmed,0.077,Tracheophyta
+Polygonum aviculare,Polygonum aviculare,1290817,species,non-infrataxon,no_voucher,exotic,confirmed,0.035,Tracheophyta
+Polygonum douglasii,Polygonum douglasii,78682,species,non-infrataxon,no_voucher,native,new,0.032,Tracheophyta
+Polygonum fowleri,Polygonum fowleri,78683,species,non-infrataxon,no_voucher,native,confirmed,0.041,Tracheophyta
+Polygonum spergulariiforme,Polygonum spergulariiforme,78692,species,non-infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
 Polypodium glycyrrhiza,Polypodium glycyrrhiza,55104,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Polypogon monspeliensis,Polypogon monspeliensis,57197,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
 Polystichum munitum,Polystichum munitum,47751,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Populus nigra,Populus nigra,47565,species,non-infrataxon,no_voucher,exotic,new,0.082,Tracheophyta
-Populus tremuloides,Populus tremuloides,54840,species,non-infrataxon,voucher,native,confirmed,0.058,Tracheophyta
-Populus trichocarpa,Populus trichocarpa,78699,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Potamogeton amplifolius,Potamogeton amplifolius,78705,species,non-infrataxon,no_voucher,native,new,0.093,Tracheophyta
-Potamogeton berchtoldii,Potamogeton berchtoldii,78706,species,non-infrataxon,no_voucher,native,confirmed,0.03,Tracheophyta
-Potamogeton gramineus,Potamogeton gramineus,78710,species,non-infrataxon,no_voucher,native,unconfirmed,0.237,Tracheophyta
+Populus nigra,Populus nigra,47565,species,non-infrataxon,no_voucher,exotic,new,0.092,Tracheophyta
+Populus tremuloides,Populus tremuloides,54840,species,non-infrataxon,voucher,native,confirmed,0.078,Tracheophyta
+Populus trichocarpa,Populus trichocarpa,78699,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Potamogeton amplifolius,Potamogeton amplifolius,78705,species,non-infrataxon,no_voucher,native,new,0.102,Tracheophyta
+Potamogeton berchtoldii,Potamogeton berchtoldii,78706,species,non-infrataxon,no_voucher,native,confirmed,0.04,Tracheophyta
+Potamogeton gramineus,Potamogeton gramineus,78710,species,non-infrataxon,no_voucher,native,confirmed,0.245,Tracheophyta
 Potamogeton natans,Potamogeton natans,78712,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Potamogeton pusillus,Potamogeton pusillus,78714,species,non-infrataxon,no_voucher,native,unconfirmed,0.23,Tracheophyta
+Potamogeton pusillus,Potamogeton pusillus,78714,species,non-infrataxon,no_voucher,native,confirmed,0.236,Tracheophyta
 Potentilla norvegica,Potentilla norvegica,55732,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Potentilla recta,Potentilla recta,62211,species,non-infrataxon,no_voucher,exotic,new,0.05,Tracheophyta
+Potentilla recta,Potentilla recta,62211,species,non-infrataxon,no_voucher,exotic,new,0.059,Tracheophyta
 Primula hendersonii,Primula hendersonii,487175,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Primula pauciflora var. pauciflora,Primula pauciflora var. pauciflora,550711,variety,infrataxon,voucher,native,unconfirmed,0.355,Tracheophyta
+Primula pauciflora var. pauciflora,Primula pauciflora var. pauciflora,550711,variety,infrataxon,voucher,native,unconfirmed,0.359,Tracheophyta
 Prunella vulgaris,Prunella vulgaris,52764,variety,infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Prunus avium,Prunus avium,61964,species,non-infrataxon,no_voucher,exotic,new,0.044,Tracheophyta
-Prunus cerasifera,Prunus cerasifera,55837,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
-Prunus emarginata,Prunus emarginata,63905,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Prunus laurocerasus,Prunus laurocerasus,61432,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Prunus virginiana,Prunus virginiana,54835,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Prunus × pugetensis,Prunus × pugetensis,170971,hybrid,non-infrataxon,voucher,exotic,new,0.107,Tracheophyta
-Pseudognaphalium stramineum,Pseudognaphalium stramineum,53089,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Pseudognaphalium thermale,Pseudognaphalium thermale,78765,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
+Prunus avium,Prunus avium,61964,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
+Prunus cerasifera,Prunus cerasifera,55837,species,non-infrataxon,no_voucher,exotic,new,0.033,Tracheophyta
+Prunus emarginata,Prunus emarginata,63905,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Prunus laurocerasus,Prunus laurocerasus,61432,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
+Prunus virginiana,Prunus virginiana,54835,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
+Prunus × pugetensis,Prunus × pugetensis,170971,hybrid,non-infrataxon,voucher,exotic,new,0.116,Tracheophyta
+Pseudognaphalium stramineum,Pseudognaphalium stramineum,53089,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
+Pseudognaphalium thermale,Pseudognaphalium thermale,78765,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Pseudotsuga menziesii var. menziesii,Pseudotsuga menziesii var. menziesii,63910,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Psilocarphus tenellus,Psilocarphus tenellus,53188,species,non-infrataxon,voucher,native,new,0.021,Tracheophyta
+Psilocarphus tenellus,Psilocarphus tenellus,53188,species,non-infrataxon,voucher,native,new,0.032,Tracheophyta
 Pteridium aquilinum ssp. pubescens,Pteridium aquilinum ssp. pubescens,52684,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Pterospora andromedea,Pterospora andromedea,52118,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Pterospora andromedea,Pterospora andromedea,52118,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
 Puccinellia nutkaensis,Puccinellia nutkaensis,78783,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Puccinellia nuttalliana,Puccinellia nuttalliana,60309,species,non-infrataxon,voucher,native,confirmed,0.031,Tracheophyta
-Puccinellia pumila,Puccinellia pumila,78785,species,non-infrataxon,voucher,native,unconfirmed,0.391,Tracheophyta
-Pyrola aphylla,Pyrola aphylla,630966,species,non-infrataxon,voucher,native,confirmed,0.05,Tracheophyta
-Pyrola asarifolia,Pyrola asarifolia,78793,species,non-infrataxon,no_voucher,native,new,0.033,Tracheophyta
-Pyrola picta,Pyrola picta,62239,species,non-infrataxon,no_voucher,native,confirmed,0.07,Tracheophyta
+Puccinellia nuttalliana,Puccinellia nuttalliana,60309,species,non-infrataxon,voucher,native,confirmed,0.042,Tracheophyta
+Puccinellia pumila,Puccinellia pumila,78785,species,non-infrataxon,voucher,native,unconfirmed,0.395,Tracheophyta
+Pyrola aphylla,Pyrola aphylla,630966,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Pyrola asarifolia,Pyrola asarifolia,78793,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Pyrola picta,Pyrola picta,62239,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Pyrus communis,Pyrus communis,63951,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
 Quercus garryana var. garryana,Quercus garryana var. garryana,63890,variety,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Ranunculus acris,Ranunculus acris,56064,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Ranunculus aquatilis,Ranunculus aquatilis,78817,species,non-infrataxon,voucher,native,unconfirmed,0.391,Tracheophyta
-Ranunculus flammula,Ranunculus flammula,67826,species,non-infrataxon,voucher,native,confirmed,0.036,Tracheophyta
+Ranunculus acris,Ranunculus acris,56064,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
+Ranunculus aquatilis,Ranunculus aquatilis,78817,species,non-infrataxon,voucher,native,unconfirmed,0.395,Tracheophyta
+Ranunculus flammula,Ranunculus flammula,67826,species,non-infrataxon,voucher,native,confirmed,0.05,Tracheophyta
 Ranunculus occidentalis var. occidentalis,Ranunculus occidentalis var. occidentalis,81335,variety,infrataxon,voucher,native,confirmed,0,Tracheophyta
-Ranunculus parviflorus,Ranunculus parviflorus,78829,species,non-infrataxon,voucher,exotic,new,0.021,Tracheophyta
+Ranunculus parviflorus,Ranunculus parviflorus,78829,species,non-infrataxon,voucher,exotic,new,0.031,Tracheophyta
 Ranunculus repens,Ranunculus repens,48229,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Ranunculus sardous,Ranunculus sardous,78832,species,non-infrataxon,voucher,exotic,confirmed,0.034,Tracheophyta
-Ranunculus uncinatus,Ranunculus uncinatus,63898,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Raphanus raphanistrum,Raphanus raphanistrum,55411,species,non-infrataxon,voucher,exotic,confirmed,0.01,Tracheophyta
-Raphanus sativus,Raphanus sativus,995125,species,non-infrataxon,no_voucher,exotic,confirmed,0.08,Tracheophyta
+Ranunculus sardous,Ranunculus sardous,78832,species,non-infrataxon,voucher,exotic,confirmed,0.047,Tracheophyta
+Ranunculus uncinatus,Ranunculus uncinatus,63898,species,non-infrataxon,voucher,native,confirmed,0.015,Tracheophyta
+Raphanus raphanistrum,Raphanus raphanistrum,55411,species,non-infrataxon,voucher,exotic,confirmed,0.021,Tracheophyta
+Raphanus sativus,Raphanus sativus,995125,species,non-infrataxon,no_voucher,exotic,confirmed,0.092,Tracheophyta
 Reynoutria japonica,Reynoutria japonica,914922,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Rhinanthus minor,Rhinanthus minor,61470,species,non-infrataxon,voucher,native,confirmed,0.031,Tracheophyta
-Rhododendron groenlandicum,Rhododendron groenlandicum,180413,species,non-infrataxon,voucher,native,confirmed,0.045,Tracheophyta
-Rhynchospora alba,Rhynchospora alba,57862,species,non-infrataxon,no_voucher,native,confirmed,0.053,Tracheophyta
-Ribes bracteosum,Ribes bracteosum,78852,species,non-infrataxon,no_voucher,native,confirmed,0.01,Tracheophyta
-Ribes divaricatum var. divaricatum,Ribes divaricatum var. divaricatum,53449,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Ribes lacustre,Ribes lacustre,78858,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Ribes lobbii,Ribes lobbii,78861,species,non-infrataxon,voucher,native,confirmed,0.01,Tracheophyta
-Ribes rubrum,Ribes rubrum,54431,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Ribes sanguineum,Ribes sanguineum,53435,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Robinia pseudoacacia,Robinia pseudoacacia,56088,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Rorippa palustris ssp. palustris,Rorippa palustris ssp. palustris,64157,subspecies,infrataxon,voucher,native,unconfirmed,0.369,Tracheophyta
-Rosa canina,Rosa canina,1125370,species,non-infrataxon,no_voucher,exotic,new,0.07,Tracheophyta
+Rhinanthus minor,Rhinanthus minor,61470,species,non-infrataxon,voucher,native,confirmed,0.041,Tracheophyta
+Rhododendron groenlandicum,Rhododendron groenlandicum,180413,species,non-infrataxon,voucher,native,confirmed,0.067,Tracheophyta
+Rhynchospora alba,Rhynchospora alba,57862,species,non-infrataxon,no_voucher,native,confirmed,0.063,Tracheophyta
+Ribes bracteosum,Ribes bracteosum,78852,species,non-infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
+Ribes divaricatum var. divaricatum,Ribes divaricatum var. divaricatum,53449,variety,infrataxon,no_voucher,native,confirmed,0.012,Tracheophyta
+Ribes lacustre,Ribes lacustre,78858,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
+Ribes lobbii,Ribes lobbii,78861,species,non-infrataxon,voucher,native,confirmed,0.021,Tracheophyta
+Ribes rubrum,Ribes rubrum,54431,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Ribes sanguineum,Ribes sanguineum,53435,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Robinia pseudoacacia,Robinia pseudoacacia,56088,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
+Rorippa palustris ssp. palustris,Rorippa palustris ssp. palustris,64157,subspecies,infrataxon,voucher,native,unconfirmed,0.449,Tracheophyta
+Rosa canina,Rosa canina,1125370,species,non-infrataxon,no_voucher,exotic,new,0.078,Tracheophyta
 Rosa gymnocarpa,Rosa gymnocarpa,53441,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Rosa nutkana ssp. nutkana,Rosa nutkana ssp. nutkana,80173,subspecies,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Rosa rubiginosa,Rosa rubiginosa,1150845,species,non-infrataxon,voucher,exotic,confirmed,0.036,Tracheophyta
+Rosa rubiginosa,Rosa rubiginosa,1150845,species,non-infrataxon,voucher,exotic,confirmed,0.05,Tracheophyta
 Rubus bifrons,Rubus bifrons,168025,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Rubus laciniatus,Rubus laciniatus,78891,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Rubus leucodermis,Rubus leucodermis,63960,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Rubus parviflorus,Rubus parviflorus,51646,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Rubus spectabilis,Rubus spectabilis,47543,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Rubus ursinus,Rubus ursinus,53445,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Rubus ursinus,Rubus ursinus,53445,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Rumex acetosella,Rumex acetosella,53195,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Rumex conglomeratus,Rumex conglomeratus,57215,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Rumex crispus,Rumex crispus,53197,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Rumex obtusifolius,Rumex obtusifolius,63371,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Rumex occidentalis,Rumex occidentalis,61086,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Rumex obtusifolius,Rumex obtusifolius,63371,species,non-infrataxon,no_voucher,exotic,confirmed,0.012,Tracheophyta
+Rumex occidentalis,Rumex occidentalis,61086,species,non-infrataxon,no_voucher,native,confirmed,0.022,Tracheophyta
 Rumex sanguineus,Rumex sanguineus,168250,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
 Rumex transitorius,Rumex transitorius,78910,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Sabulina macra,Sabulina macra,836878,species,non-infrataxon,no_voucher,native,new,0.021,Tracheophyta
-Sagina apetala,Sagina apetala,56998,species,non-infrataxon,voucher,exotic,unconfirmed,0.205,Tracheophyta
-Sagina decumbens ssp. occidentalis,Sagina decumbens ssp. occidentalis,57000,subspecies,infrataxon,voucher,native,confirmed,0.022,Tracheophyta
-Sagina maxima ssp. maxima,Sagina maxima ssp. maxima,238339,subspecies,infrataxon,voucher,native,new,0.107,Tracheophyta
-Sagina procumbens,Sagina procumbens,55667,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
-Salicornia depressa,Salicornia depressa,78930,species,non-infrataxon,no_voucher,native,new,0.097,Tracheophyta
-Salicornia pacifica,Salicornia pacifica,78931,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Sabulina macra,Sabulina macra,836878,species,non-infrataxon,no_voucher,native,new,0.031,Tracheophyta
+Sagina apetala,Sagina apetala,56998,species,non-infrataxon,voucher,exotic,new,0.211,Tracheophyta
+Sagina decumbens ssp. occidentalis,Sagina decumbens ssp. occidentalis,57000,subspecies,infrataxon,voucher,native,confirmed,0.035,Tracheophyta
+Sagina maxima ssp. maxima,Sagina maxima ssp. maxima,238339,subspecies,infrataxon,voucher,native,new,0.116,Tracheophyta
+Sagina procumbens,Sagina procumbens,55667,species,non-infrataxon,voucher,exotic,confirmed,0.021,Tracheophyta
+Salicornia depressa,Salicornia depressa,78930,species,non-infrataxon,no_voucher,native,new,0.186,Tracheophyta
+Salicornia pacifica,Salicornia pacifica,78931,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Salix hookeriana,Salix hookeriana,78941,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
-Salix lasiandra var. lasiandra,Salix lasiandra var. lasiandra,81358,variety,infrataxon,voucher,native,confirmed,0.011,Tracheophyta
-Salix prolixa,Salix prolixa,78952,species,non-infrataxon,voucher,native,unconfirmed,0.399,Tracheophyta
+Salix lasiandra var. lasiandra,Salix lasiandra var. lasiandra,81358,variety,infrataxon,voucher,native,confirmed,0,Tracheophyta
+Salix prolixa,Salix prolixa,78952,species,non-infrataxon,voucher,native,unconfirmed,0.402,Tracheophyta
 Salix scouleriana,Salix scouleriana,71076,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Salix sitchensis,Salix sitchensis,61100,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Sambucus cerulea,Sambucus cerulea,143799,species,non-infrataxon,no_voucher,native,new,0.021,Tracheophyta
+Salix sitchensis,Salix sitchensis,61100,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Sambucus cerulea,Sambucus cerulea,143799,species,non-infrataxon,no_voucher,native,new,0.031,Tracheophyta
 Sambucus racemosa var. arborescens,Sambucus racemosa var. arborescens,543175,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Sanguisorba minor,Sanguisorba minor,55736,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Sanicula bipinnatifida,Sanicula bipinnatifida,56840,species,non-infrataxon,no_voucher,native,unconfirmed,0.286,Tracheophyta
-Sanicula crassicaulis var. crassicaulis,Sanicula crassicaulis var. crassicaulis,68470,variety,infrataxon,no_voucher,native,confirmed,0.089,Tracheophyta
-Sanicula crassicaulis var. tripartita,Sanicula crassicaulis var. tripartita,68471,variety,infrataxon,no_voucher,native,confirmed,0.086,Tracheophyta
-Sanicula graveolens,Sanicula graveolens,78979,species,non-infrataxon,no_voucher,native,new,0.097,Tracheophyta
-Saxifraga cespitosa,Saxifraga cespitosa,78985,species,non-infrataxon,no_voucher,native,confirmed,0.021,Tracheophyta
-Sceptridium multifidum,Sceptridium multifidum,78990,species,non-infrataxon,voucher,native,unconfirmed,0.391,Tracheophyta
-Schoenoplectus acutus,Schoenoplectus acutus,59205,species,non-infrataxon,no_voucher,native,confirmed,0.097,Tracheophyta
-Scirpus cyperinus,Scirpus cyperinus,79002,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Sanguisorba minor,Sanguisorba minor,55736,species,non-infrataxon,voucher,exotic,new,0.01,Tracheophyta
+Sanicula bipinnatifida,Sanicula bipinnatifida,56840,species,non-infrataxon,no_voucher,native,unconfirmed,0.291,Tracheophyta
+Sanicula crassicaulis var. crassicaulis,Sanicula crassicaulis var. crassicaulis,68470,variety,infrataxon,no_voucher,native,confirmed,0.1,Tracheophyta
+Sanicula crassicaulis var. tripartita,Sanicula crassicaulis var. tripartita,68471,variety,infrataxon,no_voucher,native,confirmed,0.096,Tracheophyta
+Sanicula graveolens,Sanicula graveolens,78979,species,non-infrataxon,no_voucher,native,new,0.102,Tracheophyta
+Saxifraga cespitosa,Saxifraga cespitosa,78985,species,non-infrataxon,no_voucher,native,confirmed,0.032,Tracheophyta
+Sceptridium multifidum,Sceptridium multifidum,78990,species,non-infrataxon,voucher,native,unconfirmed,0.395,Tracheophyta
+Schoenoplectus acutus,Schoenoplectus acutus,59205,species,non-infrataxon,no_voucher,native,confirmed,0.121,Tracheophyta
+Scirpus cyperinus,Scirpus cyperinus,79002,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
 Scirpus microcarpus,Scirpus microcarpus,59068,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Scorzoneroides autumnalis,Scorzoneroides autumnalis,204167,species,non-infrataxon,no_voucher,exotic,new,0.07,Tracheophyta
+Scorzoneroides autumnalis,Scorzoneroides autumnalis,204167,species,non-infrataxon,no_voucher,exotic,new,0.078,Tracheophyta
 Secale cereale,Secale cereale,79021,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Sedum acre,Sedum acre,55734,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
-Sedum album,Sedum album,79025,species,non-infrataxon,no_voucher,exotic,confirmed,0.033,Tracheophyta
+Sedum acre,Sedum acre,55734,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
+Sedum album,Sedum album,79025,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Sedum lanceolatum var. nesioticum,Sedum lanceolatum var. nesioticum,238479,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Sedum spathulifolium,Sedum spathulifolium,58886,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Sedum spathulifolium,Sedum spathulifolium,58886,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Selaginella wallacei,Selaginella wallacei,63875,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Sempervivum tectorum,Sempervivum tectorum,51779,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
-Senecio sylvaticus,Senecio sylvaticus,53210,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Senecio vulgaris,Senecio vulgaris,53211,species,non-infrataxon,no_voucher,exotic,confirmed,0.077,Tracheophyta
-Setaria pumila,Setaria pumila,48688,species,non-infrataxon,no_voucher,exotic,new,0.02,Tracheophyta
-Setaria viridis,Setaria viridis,79070,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
-Shepherdia canadensis,Shepherdia canadensis,79072,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Sherardia arvensis,Sherardia arvensis,47691,species,non-infrataxon,voucher,exotic,confirmed,0.053,Tracheophyta
-Silene antirrhina,Silene antirrhina,58780,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Sempervivum tectorum,Sempervivum tectorum,51779,species,non-infrataxon,no_voucher,exotic,unknown,0.05,Tracheophyta
+Senecio sylvaticus,Senecio sylvaticus,53210,species,non-infrataxon,voucher,exotic,confirmed,0.012,Tracheophyta
+Senecio vulgaris,Senecio vulgaris,53211,species,non-infrataxon,no_voucher,exotic,confirmed,0.098,Tracheophyta
+Setaria pumila,Setaria pumila,48688,species,non-infrataxon,no_voucher,exotic,new,0.03,Tracheophyta
+Setaria viridis,Setaria viridis,79070,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
+Shepherdia canadensis,Shepherdia canadensis,79072,species,non-infrataxon,voucher,native,confirmed,0.012,Tracheophyta
+Sherardia arvensis,Sherardia arvensis,47691,species,non-infrataxon,voucher,exotic,confirmed,0.063,Tracheophyta
+Silene antirrhina,Silene antirrhina,58780,species,non-infrataxon,voucher,native,confirmed,0.01,Tracheophyta
 Silene coronaria,Silene coronaria,485191,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Silene dioica,Silene dioica,55759,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Silene gallica,Silene gallica,53212,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
-Silene latifolia,Silene latifolia,79109,species,non-infrataxon,voucher,exotic,unconfirmed,0.515,Tracheophyta
+Silene dioica,Silene dioica,55759,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Silene gallica,Silene gallica,53212,species,non-infrataxon,voucher,exotic,new,0.01,Tracheophyta
+Silene latifolia,Silene latifolia,79109,species,non-infrataxon,voucher,exotic,unconfirmed,0.52,Tracheophyta
 Silene vulgaris,Silene vulgaris,55721,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Silybum marianum,Silybum marianum,52586,species,non-infrataxon,no_voucher,exotic,new,0.02,Tracheophyta
-Sisymbrium altissimum,Sisymbrium altissimum,56996,species,non-infrataxon,voucher,exotic,unconfirmed,0.369,Tracheophyta
+Silybum marianum,Silybum marianum,52586,species,non-infrataxon,no_voucher,exotic,new,0.03,Tracheophyta
+Sisymbrium altissimum,Sisymbrium altissimum,56996,species,non-infrataxon,voucher,exotic,unconfirmed,0.373,Tracheophyta
 Sisymbrium officinale,Sisymbrium officinale,53266,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Sisyrinchium idahoense var. idahoense,Sisyrinchium idahoense var. idahoense,81372,variety,infrataxon,voucher,native,confirmed,0.031,Tracheophyta
-Smyrnium olusatrum,Smyrnium olusatrum,68007,species,non-infrataxon,voucher,exotic,new,0.021,Tracheophyta
+Sisyrinchium idahoense var. idahoense,Sisyrinchium idahoense var. idahoense,81372,variety,infrataxon,voucher,native,confirmed,0.041,Tracheophyta
+Smyrnium olusatrum,Smyrnium olusatrum,68007,species,non-infrataxon,voucher,exotic,new,0.032,Tracheophyta
 Solanum americanum,Solanum americanum,59035,species,non-infrataxon,no_voucher,exotic,unconfirmed,,Tracheophyta
-Solanum nigrum,Solanum nigrum,1351686,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Solanum nitidibaccatum,Solanum nitidibaccatum,406080,species,non-infrataxon,no_voucher,exotic,new,0.072,Tracheophyta
-Solanum sarrachoides,Solanum sarrachoides,120519,species,non-infrataxon,no_voucher,exotic,confirmed,0.07,Tracheophyta
+Solanum nigrum,Solanum nigrum,1351686,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Solanum nitidibaccatum,Solanum nitidibaccatum,406080,species,non-infrataxon,no_voucher,exotic,new,0.082,Tracheophyta
+Solanum sarrachoides,Solanum sarrachoides,120519,species,non-infrataxon,no_voucher,exotic,confirmed,0.078,Tracheophyta
 Solidago elongata,Solidago elongata,79150,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Solidago lepida,Solidago lepida,79152,species,non-infrataxon,no_voucher,native,new,0.01,Tracheophyta
-Soliva sessilis,Soliva sessilis,60150,species,non-infrataxon,voucher,exotic,new,0.032,Tracheophyta
-Sonchus arvensis ssp. arvensis,Sonchus arvensis ssp. arvensis,80219,subspecies,infrataxon,no_voucher,exotic,confirmed,0.054,Tracheophyta
+Solidago lepida,Solidago lepida,79152,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Soliva sessilis,Soliva sessilis,60150,species,non-infrataxon,voucher,exotic,new,0.043,Tracheophyta
+Sonchus arvensis ssp. arvensis,Sonchus arvensis ssp. arvensis,80219,subspecies,infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Sonchus asper,Sonchus asper,53269,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Sonchus oleraceus,Sonchus oleraceus,53294,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Sorbus aucuparia,Sorbus aucuparia,56063,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Sparganium angustifolium,Sparganium angustifolium,79161,species,non-infrataxon,no_voucher,native,confirmed,0.117,Tracheophyta
+Sonchus oleraceus,Sonchus oleraceus,53294,species,non-infrataxon,no_voucher,exotic,confirmed,0.012,Tracheophyta
+Sorbus aucuparia,Sorbus aucuparia,56063,species,non-infrataxon,no_voucher,exotic,new,0.011,Tracheophyta
+Sparganium angustifolium,Sparganium angustifolium,79161,species,non-infrataxon,no_voucher,native,confirmed,0.141,Tracheophyta
 Sparganium emersum,Sparganium emersum,62575,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Sparganium natans,Sparganium natans,79162,species,non-infrataxon,no_voucher,native,unconfirmed,0.23,Tracheophyta
-Spergula arvensis,Spergula arvensis,57005,species,non-infrataxon,no_voucher,exotic,confirmed,0.075,Tracheophyta
-Spergularia canadensis var. occidentalis,Spergularia canadensis var. occidentalis,81378,variety,infrataxon,voucher,native,confirmed,0.032,Tracheophyta
-Spergularia macrotheca var. macrotheca,Spergularia macrotheca var. macrotheca,61474,variety,infrataxon,no_voucher,native,new,0.079,Tracheophyta
-Spergularia marina,Spergularia marina,79169,species,non-infrataxon,voucher,exotic,confirmed,0.033,Tracheophyta
+Sparganium natans,Sparganium natans,79162,species,non-infrataxon,no_voucher,native,confirmed,0.236,Tracheophyta
+Spergula arvensis,Spergula arvensis,57005,species,non-infrataxon,no_voucher,exotic,confirmed,0.085,Tracheophyta
+Spergularia canadensis var. occidentalis,Spergularia canadensis var. occidentalis,81378,variety,infrataxon,voucher,native,confirmed,0.043,Tracheophyta
+Spergularia macrotheca var. macrotheca,Spergularia macrotheca var. macrotheca,61474,variety,infrataxon,no_voucher,native,new,0.088,Tracheophyta
+Spergularia marina,Spergularia marina,79169,species,non-infrataxon,voucher,exotic,confirmed,0.045,Tracheophyta
 Spergularia rubra,Spergularia rubra,55730,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Spiraea douglasii var. douglasii,Spiraea douglasii var. douglasii,243048,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Spiranthes romanzoffiana,Spiranthes romanzoffiana,50743,species,non-infrataxon,no_voucher,native,confirmed,0.011,Tracheophyta
+Spiranthes romanzoffiana,Spiranthes romanzoffiana,50743,species,non-infrataxon,no_voucher,native,confirmed,0.022,Tracheophyta
 Spirodela polyrhiza,Spirodela polyrhiza,57867,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Stachys chamissonis var. cooleyae,Stachys chamissonis var. cooleyae,52627,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Stellaria crispa,Stellaria crispa,79201,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Stellaria crispa,Stellaria crispa,79201,species,non-infrataxon,voucher,native,confirmed,0.012,Tracheophyta
 Stellaria graminea,Stellaria graminea,61948,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Stellaria media,Stellaria media,1087592,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Stellaria nitens,Stellaria nitens,57007,species,non-infrataxon,voucher,native,confirmed,0.056,Tracheophyta
+Stellaria media,Stellaria media,1087592,species,non-infrataxon,voucher,exotic,confirmed,0.023,Tracheophyta
+Stellaria nitens,Stellaria nitens,57007,species,non-infrataxon,voucher,native,confirmed,0.069,Tracheophyta
 Stellaria sitchana,Stellaria sitchana,1417248,subspecies,infrataxon,voucher,native,confirmed,0,Tracheophyta
 Struthiopteris spicant,Struthiopteris spicant,774894,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Symphoricarpos albus var. laevigatus,Symphoricarpos albus var. laevigatus,48525,variety,infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Symphoricarpos mollis,Symphoricarpos mollis,53456,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Symphyotrichum chilense,Symphyotrichum chilense,56861,species,non-infrataxon,voucher,native,confirmed,0.036,Tracheophyta
-Symphyotrichum chilense × subspicatum,Symphyotrichum chilense × subspicatum,,hybrid,non-infrataxon,voucher,native,unconfirmed,0.42,Tracheophyta
-Symphyotrichum subspicatum,Symphyotrichum subspicatum,79303,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Symphytum officinale,Symphytum officinale,1247945,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Symphytum × uplandicum,Symphytum × uplandicum,181924,hybrid,non-infrataxon,no_voucher,exotic,new,0.126,Tracheophyta
-Syringa vulgaris,Syringa vulgaris,83072,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
+Symphyotrichum chilense,Symphyotrichum chilense,56861,species,non-infrataxon,voucher,native,confirmed,0.049,Tracheophyta
+Symphyotrichum chilense × subspicatum,Symphyotrichum chilense × subspicatum,,hybrid,non-infrataxon,voucher,native,unconfirmed,0.424,Tracheophyta
+Symphyotrichum subspicatum,Symphyotrichum subspicatum,79303,species,non-infrataxon,voucher,exotic,confirmed,0.01,Tracheophyta
+Symphytum officinale,Symphytum officinale,1247945,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
+Symphytum × uplandicum,Symphytum × uplandicum,181924,hybrid,non-infrataxon,no_voucher,exotic,new,0.134,Tracheophyta
+Syringa vulgaris,Syringa vulgaris,83072,species,non-infrataxon,no_voucher,exotic,new,0.011,Tracheophyta
 Tanacetum parthenium,Tanacetum parthenium,54520,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Tanacetum vulgare,Tanacetum vulgare,55971,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Taraxacum erythrospermum agg.,Taraxacum erythrospermum agg.,79317,species,non-infrataxon,no_voucher,exotic,confirmed,0.021,Tracheophyta
-Taraxacum lacistophyllum,Taraxacum lacistophyllum,747262,species,non-infrataxon,voucher,exotic,new,0.079,Tracheophyta
-Taraxacum officinale agg.,Taraxacum officinale agg.,47602,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Taxus brevifolia,Taxus brevifolia,55209,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
+Tanacetum vulgare,Tanacetum vulgare,55971,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
+Taraxacum erythrospermum agg.,Taraxacum erythrospermum agg.,79317,species,non-infrataxon,no_voucher,exotic,confirmed,0.032,Tracheophyta
+Taraxacum lacistophyllum,Taraxacum lacistophyllum,747262,species,non-infrataxon,voucher,exotic,new,0.088,Tracheophyta
+Taraxacum officinale agg.,Taraxacum officinale agg.,47602,species,non-infrataxon,no_voucher,exotic,confirmed,0.015,Tracheophyta
+Taxus brevifolia,Taxus brevifolia,55209,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Teesdalia nudicaulis,Teesdalia nudicaulis,79325,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Tellima grandiflora,Tellima grandiflora,51655,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Thlaspi arvense,Thlaspi arvense,79358,species,non-infrataxon,voucher,exotic,confirmed,0.106,Tracheophyta
+Tellima grandiflora,Tellima grandiflora,51655,species,non-infrataxon,no_voucher,native,confirmed,0.015,Tracheophyta
+Thlaspi arvense,Thlaspi arvense,79358,species,non-infrataxon,voucher,exotic,confirmed,0.121,Tracheophyta
 Thuja plicata,Thuja plicata,48252,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Thysanocarpus curvipes,Thysanocarpus curvipes,58088,species,non-infrataxon,voucher,native,confirmed,0.037,Tracheophyta
-Tiarella trifoliata var. laciniata,Tiarella trifoliata var. laciniata,51650,variety,infrataxon,no_voucher,native,confirmed,0.06,Tracheophyta
-Tiarella trifoliata var. trifoliata,Tiarella trifoliata var. trifoliata,51649,variety,infrataxon,no_voucher,native,confirmed,0.093,Tracheophyta
+Thysanocarpus curvipes,Thysanocarpus curvipes,58088,species,non-infrataxon,voucher,native,confirmed,0.052,Tracheophyta
+Tiarella trifoliata var. laciniata,Tiarella trifoliata var. laciniata,51650,variety,infrataxon,no_voucher,native,confirmed,0.069,Tracheophyta
+Tiarella trifoliata var. trifoliata,Tiarella trifoliata var. trifoliata,51649,variety,infrataxon,no_voucher,native,confirmed,0.102,Tracheophyta
 Torilis arvensis,Torilis arvensis,56846,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
-Torilis japonica,Torilis japonica,133918,species,non-infrataxon,voucher,exotic,confirmed,0.023,Tracheophyta
-Torreyochloa pallida var. pauciflora,Torreyochloa pallida var. pauciflora,81431,variety,infrataxon,no_voucher,native,confirmed,0.041,Tracheophyta
-Toxicodendron diversilobum,Toxicodendron diversilobum,51080,species,non-infrataxon,voucher,native,confirmed,0.035,Tracheophyta
-Toxicoscordion venenosum,Toxicoscordion venenosum,59087,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Tragopogon porrifolius,Tragopogon porrifolius,54141,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Trifolium arvense,Trifolium arvense,79408,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Trifolium campestre,Trifolium campestre,57076,species,non-infrataxon,voucher,exotic,confirmed,0.07,Tracheophyta
-Trifolium dichotomum,Trifolium dichotomum,61179,species,non-infrataxon,voucher,native,confirmed,0.032,Tracheophyta
+Torilis japonica,Torilis japonica,133918,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
+Torreyochloa pallida var. pauciflora,Torreyochloa pallida var. pauciflora,81431,variety,infrataxon,no_voucher,native,confirmed,0.051,Tracheophyta
+Toxicodendron diversilobum,Toxicodendron diversilobum,51080,species,non-infrataxon,voucher,native,confirmed,0.048,Tracheophyta
+Toxicoscordion venenosum,Toxicoscordion venenosum,59087,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Tragopogon porrifolius,Tragopogon porrifolius,54141,species,non-infrataxon,no_voucher,exotic,confirmed,0.011,Tracheophyta
+Trifolium arvense,Trifolium arvense,79408,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Trifolium campestre,Trifolium campestre,57076,species,non-infrataxon,voucher,exotic,confirmed,0.082,Tracheophyta
+Trifolium dichotomum,Trifolium dichotomum,61179,species,non-infrataxon,voucher,native,confirmed,0.044,Tracheophyta
 Trifolium dubium,Trifolium dubium,53313,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Trifolium fragiferum,Trifolium fragiferum,58167,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Trifolium glomeratum,Trifolium glomeratum,61021,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
-Trifolium hybridum,Trifolium hybridum,61824,species,non-infrataxon,no_voucher,exotic,confirmed,0.021,Tracheophyta
-Trifolium incarnatum,Trifolium incarnatum,64268,species,non-infrataxon,no_voucher,exotic,confirmed,0.031,Tracheophyta
-Trifolium microcephalum,Trifolium microcephalum,58911,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Trifolium microdon,Trifolium microdon,57079,species,non-infrataxon,voucher,native,confirmed,0.025,Tracheophyta
-Trifolium oliganthum,Trifolium oliganthum,71122,species,non-infrataxon,no_voucher,native,confirmed,0.029,Tracheophyta
+Trifolium fragiferum,Trifolium fragiferum,58167,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Trifolium glomeratum,Trifolium glomeratum,61021,species,non-infrataxon,voucher,exotic,new,0.01,Tracheophyta
+Trifolium hybridum,Trifolium hybridum,61824,species,non-infrataxon,no_voucher,exotic,confirmed,0.032,Tracheophyta
+Trifolium incarnatum,Trifolium incarnatum,64268,species,non-infrataxon,no_voucher,exotic,confirmed,0.042,Tracheophyta
+Trifolium microcephalum,Trifolium microcephalum,58911,species,non-infrataxon,voucher,native,confirmed,0.015,Tracheophyta
+Trifolium microdon,Trifolium microdon,57079,species,non-infrataxon,voucher,native,confirmed,0.043,Tracheophyta
+Trifolium oliganthum,Trifolium oliganthum,71122,species,non-infrataxon,voucher,native,confirmed,0.052,Tracheophyta
 Trifolium pratense,Trifolium pratense,51875,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Trifolium repens,Trifolium repens,55745,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Trifolium striatum,Trifolium striatum,79432,species,non-infrataxon,voucher,exotic,new,0,Tracheophyta
-Trifolium subterraneum,Trifolium subterraneum,60201,species,non-infrataxon,voucher,exotic,confirmed,0.012,Tracheophyta
-Trifolium variegatum,Trifolium variegatum,57080,species,non-infrataxon,voucher,native,confirmed,0.033,Tracheophyta
+Trifolium striatum,Trifolium striatum,79432,species,non-infrataxon,voucher,exotic,new,0.01,Tracheophyta
+Trifolium subterraneum,Trifolium subterraneum,60201,species,non-infrataxon,voucher,exotic,confirmed,0.026,Tracheophyta
+Trifolium variegatum,Trifolium variegatum,57080,species,non-infrataxon,voucher,native,confirmed,0.062,Tracheophyta
 Trifolium willdenovii,Trifolium willdenovii,57081,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Trifolium wormskioldii,Trifolium wormskioldii,71146,species,non-infrataxon,no_voucher,native,confirmed,0.144,Tracheophyta
+Trifolium wormskioldii,Trifolium wormskioldii,71146,species,non-infrataxon,no_voucher,native,confirmed,0.151,Tracheophyta
 Triglochin concinna var. concinna,Triglochin concinna var. concinna,81439,variety,infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Triglochin maritima,Triglochin maritima,60264,species,non-infrataxon,no_voucher,native,confirmed,0.034,Tracheophyta
+Triglochin maritima,Triglochin maritima,60264,species,non-infrataxon,no_voucher,native,confirmed,0.046,Tracheophyta
 Triodanis perfoliata,Triodanis perfoliata,64293,species,non-infrataxon,no_voucher,native,unconfirmed,,Tracheophyta
-Triphysaria pusilla,Triphysaria pusilla,57276,species,non-infrataxon,voucher,native,confirmed,0.032,Tracheophyta
-Trisetum spicatum,Trisetum spicatum,1538791,species,non-infrataxon,no_voucher,native,new,0.144,Tracheophyta
-Triteleia grandiflora,Triteleia grandiflora,79452,species,non-infrataxon,no_voucher,native,new,0.031,Tracheophyta
-Triteleia hyacinthina,Triteleia hyacinthina,57132,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
+Triphysaria pusilla,Triphysaria pusilla,57276,species,non-infrataxon,voucher,native,confirmed,0.059,Tracheophyta
+Trisetum spicatum,Trisetum spicatum,1538791,species,non-infrataxon,no_voucher,native,new,0.151,Tracheophyta
+Triteleia grandiflora,Triteleia grandiflora,79452,species,non-infrataxon,no_voucher,native,new,0.041,Tracheophyta
+Triteleia hyacinthina,Triteleia hyacinthina,57132,species,non-infrataxon,voucher,native,confirmed,0.014,Tracheophyta
 Tsuga heterophylla,Tsuga heterophylla,48254,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Turritis glabra,Turritis glabra,79460,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Typha angustifolia,Typha angustifolia,60316,species,non-infrataxon,voucher,exotic,confirmed,0.032,Tracheophyta
+Turritis glabra,Turritis glabra,79460,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Typha angustifolia,Typha angustifolia,60316,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
 Typha latifolia,Typha latifolia,48685,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Ulex europaeus,Ulex europaeus,51751,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Uropappus lindleyi,Uropappus lindleyi,50806,species,non-infrataxon,voucher,native,confirmed,0.034,Tracheophyta
+Uropappus lindleyi,Uropappus lindleyi,50806,species,non-infrataxon,voucher,native,confirmed,0.049,Tracheophyta
 Urtica gracilis ssp. gracilis,Urtica gracilis ssp. gracilis,1074432,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Utricularia gibba,Utricularia gibba,79464,species,non-infrataxon,no_voucher,native,new,0.064,Tracheophyta
-Utricularia macrorhiza,Utricularia macrorhiza,79465,species,non-infrataxon,no_voucher,native,unconfirmed,0.23,Tracheophyta
+Utricularia gibba,Utricularia gibba,79464,species,non-infrataxon,no_voucher,native,new,0.074,Tracheophyta
+Utricularia macrorhiza,Utricularia macrorhiza,79465,species,non-infrataxon,no_voucher,native,confirmed,0.236,Tracheophyta
 Vaccinium ovatum,Vaccinium ovatum,48349,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Vaccinium oxycoccos,Vaccinium oxycoccos,126560,species,non-infrataxon,no_voucher,native,confirmed,0.04,Tracheophyta
+Vaccinium oxycoccos,Vaccinium oxycoccos,126560,species,non-infrataxon,no_voucher,native,confirmed,0.06,Tracheophyta
 Vaccinium parvifolium,Vaccinium parvifolium,48354,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Valerianella locusta,Valerianella locusta,55752,species,non-infrataxon,no_voucher,exotic,new,0.031,Tracheophyta
-Verbascum phlomoides,Verbascum phlomoides,170140,species,non-infrataxon,voucher,exotic,confirmed,0.011,Tracheophyta
+Valerianella locusta,Valerianella locusta,55752,species,non-infrataxon,no_voucher,exotic,new,0.041,Tracheophyta
+Verbascum phlomoides,Verbascum phlomoides,170140,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Verbascum thapsus,Verbascum thapsus,59029,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Veronica americana,Veronica americana,57277,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
 Veronica arvensis,Veronica arvensis,55748,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
-Veronica filiformis,Veronica filiformis,55825,species,non-infrataxon,no_voucher,exotic,confirmed,0.041,Tracheophyta
-Veronica officinalis,Veronica officinalis,129020,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Veronica peregrina var. peregrina,Veronica peregrina var. peregrina,60318,variety,infrataxon,voucher,exotic,confirmed,0.031,Tracheophyta
-Veronica peregrina var. xalapensis,Veronica peregrina var. xalapensis,491173,variety,infrataxon,no_voucher,native,confirmed,0.03,Tracheophyta
-Veronica persica,Veronica persica,55666,species,non-infrataxon,voucher,exotic,confirmed,0.031,Tracheophyta
-Veronica scutellata,Veronica scutellata,61112,species,non-infrataxon,no_voucher,native,confirmed,0.03,Tracheophyta
+Veronica filiformis,Veronica filiformis,55825,species,non-infrataxon,no_voucher,exotic,confirmed,0.051,Tracheophyta
+Veronica officinalis,Veronica officinalis,129020,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Veronica peregrina var. peregrina,Veronica peregrina var. peregrina,60318,variety,infrataxon,voucher,exotic,confirmed,0.042,Tracheophyta
+Veronica peregrina var. xalapensis,Veronica peregrina var. xalapensis,491173,variety,infrataxon,no_voucher,native,confirmed,0.04,Tracheophyta
+Veronica persica,Veronica persica,55666,species,non-infrataxon,voucher,exotic,confirmed,0.042,Tracheophyta
+Veronica scutellata,Veronica scutellata,61112,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Veronica serpyllifolia,Veronica serpyllifolia,55749,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Vicia americana,Vicia americana,53320,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Vicia cracca,Vicia cracca,52471,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Vicia gigantea,Vicia gigantea,53322,species,non-infrataxon,no_voucher,native,confirmed,0.023,Tracheophyta
+Vicia gigantea,Vicia gigantea,53322,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
 Vicia hirsuta,Vicia hirsuta,56188,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Vicia lathyroides,Vicia lathyroides,79503,species,non-infrataxon,voucher,exotic,new,0.031,Tracheophyta
+Vicia lathyroides,Vicia lathyroides,79503,species,non-infrataxon,voucher,exotic,new,0.041,Tracheophyta
 Vicia sativa,Vicia sativa,53324,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Vicia tetrasperma,Vicia tetrasperma,57310,species,non-infrataxon,no_voucher,exotic,new,0.021,Tracheophyta
-Vicia villosa var. villosa,Vicia villosa var. villosa,57315,variety,infrataxon,no_voucher,exotic,confirmed,0.047,Tracheophyta
+Vicia tetrasperma,Vicia tetrasperma,57310,species,non-infrataxon,no_voucher,exotic,new,0.032,Tracheophyta
+Vicia villosa var. villosa,Vicia villosa var. villosa,57315,variety,infrataxon,no_voucher,exotic,confirmed,0.059,Tracheophyta
 Vinca major,Vinca major,53326,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
 Vinca minor,Vinca minor,55844,species,non-infrataxon,no_voucher,exotic,confirmed,0,Tracheophyta
-Viola adunca,Viola adunca,53328,species,non-infrataxon,no_voucher,native,new,0.144,Tracheophyta
-Viola minuscula,Viola minuscula,1392347,species,non-infrataxon,voucher,native,confirmed,0.08,Tracheophyta
-Viola odorata,Viola odorata,55845,species,non-infrataxon,voucher,exotic,confirmed,0.042,Tracheophyta
-Viola orbiculata,Viola orbiculata,71112,species,non-infrataxon,no_voucher,native,new,0.079,Tracheophyta
-Viola palustris,Viola palustris,79514,species,non-infrataxon,no_voucher,native,confirmed,0.044,Tracheophyta
+Viola adunca,Viola adunca,53328,species,non-infrataxon,no_voucher,native,new,0.151,Tracheophyta
+Viola minuscula,Viola minuscula,1392347,species,non-infrataxon,voucher,native,new,0.092,Tracheophyta
+Viola odorata,Viola odorata,55845,species,non-infrataxon,voucher,exotic,confirmed,0,Tracheophyta
+Viola orbiculata,Viola orbiculata,71112,species,non-infrataxon,no_voucher,native,new,0.088,Tracheophyta
+Viola palustris,Viola palustris,79514,species,non-infrataxon,no_voucher,native,confirmed,0.055,Tracheophyta
 Viola sempervirens,Viola sempervirens,55342,species,non-infrataxon,no_voucher,native,confirmed,0,Tracheophyta
-Wolffia columbiana,Wolffia columbiana,79528,species,non-infrataxon,voucher,native,new,0.023,Tracheophyta
-Yabea microcarpa,Yabea microcarpa,56847,species,non-infrataxon,voucher,native,confirmed,0,Tracheophyta
-Zostera japonica,Zostera japonica,79558,species,non-infrataxon,no_voucher,exotic,new,0,Tracheophyta
-Zostera marina,Zostera marina,52614,species,non-infrataxon,no_voucher,native,new,0,Tracheophyta
+Wolffia columbiana,Wolffia columbiana,79528,species,non-infrataxon,voucher,native,new,0.036,Tracheophyta
+Yabea microcarpa,Yabea microcarpa,56847,species,non-infrataxon,voucher,native,confirmed,0.011,Tracheophyta
+Zostera japonica,Zostera japonica,79558,species,non-infrataxon,no_voucher,exotic,new,0.01,Tracheophyta
+Zostera marina,Zostera marina,52614,species,non-infrataxon,no_voucher,native,new,0.014,Tracheophyta

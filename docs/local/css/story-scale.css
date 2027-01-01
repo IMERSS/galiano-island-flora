@@ -3,13 +3,6 @@
    styles of each shared pane in its Single File Component in sfc/ - and each of this site's own components holds its
    styles in its own Single File Component. This sheet loads after the shared ones, and is to be kept to the minimum. */
 
-/* The filter panel's rows of regions wrap, with the time period filter beside them */
-#imerss-main-filters .imerss-region-filter-rows {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 6px;
-}
-
 /* The opening timeline's map: Galiano Island's dark forest and sea all but vanish at the shared dimming, so it is
    lightened - see bioreportr-tracesPane.vue */
 .mxcw-leftPane.mxcw-traces-active {

@@ -1,0 +1,54 @@
+"route","dataset","status","records"
+"GBIF","A Distribution and Taxonomic Reference Dataset of Geranium (Geraniaceae) in the New World","new",1
+"GBIF","A global database for the distributions of crop wild relatives","already represented",26
+"GBIF","Arizona State University Vascular Plant Herbarium","new",1
+"GBIF","Brassicaceae of Canada","new",2
+"GBIF","Brigham Young University Herbarium","left out",1
+"GBIF","Bruce Bennett Herbarium (BABY)","new",27
+"GBIF","CAS Botany (BOT)","new",8
+"GBIF","Canadian Museum of Nature Herbarium","left out",1
+"GBIF","Canadian Museum of Nature Herbarium","new",4
+"GBIF","Harvard University Herbaria: All Records","new",2
+"GBIF","Harvey Janszen Legacy Project","new",389
+"GBIF","INSDC Sequences","already represented",6
+"GBIF","INSDC Sequences","left out",3
+"GBIF","INSDC Sequences","new",2
+"GBIF","International Barcode of Life project (iBOL)","already represented",16
+"GBIF","International Barcode of Life project (iBOL)","already represented, but named otherwise in a copy",1
+"GBIF","International Barcode of Life project (iBOL)","new",1
+"GBIF","Louisiana State University, Shirley C. Tucker Herbarium - Vascular Plants","new",4
+"GBIF","Morris Arboretum of University of Pennsylvania","new",1
+"GBIF","Moscow University Herbarium (MW)","new",1
+"GBIF","NMNH Extant Specimen Records (USNM, US)","new",4
+"GBIF","Oregon State University Vascular Plant Collection","new",1
+"GBIF","PRA herbarium dataset","new",2
+"GBIF","Pacific Marine Life dive surveys - species database","already represented",17
+"GBIF","Pacific Marine Life dive surveys - species database","changed: to review",2
+"GBIF","Pacific Marine Life dive surveys - species database","left out",1
+"GBIF","Phragmites of Canada","new",2
+"GBIF","Pl@ntNet automatically identified occurrences","left out",80
+"GBIF","Pl@ntNet observations","new",2
+"GBIF","Plant Resources Center","new",1
+"GBIF","Royal BC Museum - Herbarium (V)","already represented",217
+"GBIF","Royal BC Museum - Herbarium (V)","changed: to review",1
+"GBIF","Royal BC Museum - Herbarium (V)","left out",2
+"GBIF","Royal Botanic Gardens, Kew - Herbarium Specimens","new",2
+"GBIF","SFV - California State University, Northridge","new",1
+"GBIF","University of Alberta Vascular Plant Herbarium (ALTA-VP)","new",5
+"GBIF","University of British Columbia Herbarium (UBC) - Vascular Plant Collection","already represented",246
+"GBIF","University of British Columbia Herbarium (UBC) - Vascular Plant Collection","changed: to review",8
+"GBIF","University of British Columbia Herbarium (UBC) - Vascular Plant Collection","left out",8
+"GBIF","University of British Columbia Herbarium (UBC) - Vascular Plant Collection","new",11
+"GBIF","University of Michigan Herbarium","new",4
+"GBIF","University of South Carolina, A. C. Moore Herbarium Vascular Plant Collection","new",1
+"GBIF","University of South Florida Herbarium (USF)","new",2
+"GBIF","Vascular Plant Collection, University of Washington Herbarium","new",9
+"GBIF","Washington State University Marion Ownbey Herbarium","left out",1
+"GBIF","Washington State University Marion Ownbey Herbarium","new",2
+"GBIF","William & Mary Herbarium","new",1
+"GBIF","Wisconsin State Herbarium, Vascular Plants","new",1
+"GBIF","World Plant Specimen from the Herbaria in China","new",3
+"iNaturalist","iNaturalist","already represented",20125
+"iNaturalist","iNaturalist","changed: to review",167
+"iNaturalist","iNaturalist","new",1687
+"iNaturalist","iNaturalist","no longer there",11

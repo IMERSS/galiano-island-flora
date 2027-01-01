@@ -34,9 +34,8 @@ settings:
   # which can be mapped. Many of Galiano Island's native species are known only from list records without a position,
   # which would leave the map nothing to fit when chosen, so it keeps only those which can be mapped
   protectedMappedOnly: true
-  # The year from which a record counts as recent - 2004, just after the publication of Harvey Janszen's Outer Gulf
-  # Islands checklist of 2003, which is the historical baseline of this flora. A record before it is historical, and one
+  # The year from which a record counts as recent - 2000, as in every project. A record before it is historical, and one
   # from it a sighting since: a native taxon recorded on both sides is confirmed, only before it historical, and only
   # since it new. scripts/prepare_sources.R sets each taxon's reporting status by it, and
   # scripts/apply_record_annotations.R recalculates it by it, and the story page describes its statuses by it
-  recentYear: 2004
+  recentYear: 2000

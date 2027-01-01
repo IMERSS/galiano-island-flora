@@ -13,7 +13,8 @@ paneComponent: bioreportr.rememberingPane
 
 ```{r, echo=FALSE, message=FALSE, warning=FALSE}
 library(dplyr)
-plants <- read.csv("tabular_data/Galiano_Tracheophyta_catalogue_2025-12-30-selected-labels.csv")
+data <- yaml::read_yaml("bioreportr.yaml")$data
+plants <- read.csv(file.path("tabular_data", data$labels)) %>% filter(checklist == "listed")
 harvey <- plants %>% filter(grepl("Janszen", recordedBy))
 harvey.years <- range(as.integer(substr(harvey$eventDate, 1, 4)), na.rm = TRUE)
 ```

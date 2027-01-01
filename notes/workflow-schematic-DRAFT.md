@@ -46,9 +46,9 @@ Steps 1 to 5 were moved here from `adfsimon-bioinfo` on 25 December 2026. That r
 | Step | Now | State |
 |---|---|---|
 | 1. Digitize | `workflow/scripts/digitize_*.R` | Works; a script for each source |
-| 2. Normalize names | `write_one_DwC_file_per_source.R` and `inaturalist_taxonomy.R`, in the same folder | Works; written for Galiano |
-| 3. Consolidate | `Tracheophyta_consolidate_occurrence_records_DwC.R` | Works; written for Galiano |
-| 4. Working list | `pool_review_decisions.R`, then `Tracheophyta_working_list.R`, in the same folder | Works |
+| 2. Normalize names | `write_one_DwC_file_per_source.R`, with `inaturalist_taxonomy.R` of `scripts/` | Works; written for Galiano |
+| 3. Consolidate | `scripts/consolidate_records.R` | Works; shared between the projects |
+| 4. Working list | `pool_review_decisions.R`, then `write_working_list.R` of `scripts/` | Works; the second shared between the projects |
 | 5. Review | The review list, `workflow/keys/Galiano_Tracheophyta_review_list.xlsx`, in the format of Emma's worksheet | Tested with made-up answers; not shared with anyone yet |
 | 6. Prepare site data | the other `scripts/*.R`, then `R/build.R` | Works; many file names fixed in the scripts |
 | 7. Build website | `npm run build`, or *Build Website* in RStudio | Works |

@@ -35,9 +35,8 @@ to be filled in:
 * **Regions.** The shapefile index holds the island, protected areas and KBAs, but no BEC layer.
 * **Curation.** `static/curation/config.json` needs the GitHub node ids of this repository and its Curation
   discussion category, and the curation worker must be enrolled for it. The history holds only the summary's notes.
-* **Text and images to confirm.** The territorial acknowledgement in `content/story/Traces.Rmd` is a draft; the
-  supporters of `content/story/Remembering.Rmd` are a commented template; the favicons and social preview image are
-  still Saanich's.
+* **Text and images to confirm.** The supporters of `content/story/Remembering.Rmd` are a commented template; the
+  favicons and social preview image are still Saanich's.
 
 ## Installation instructions
 
