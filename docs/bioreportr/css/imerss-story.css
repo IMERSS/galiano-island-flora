@@ -689,23 +689,40 @@ h2 {
     font-weight: 700;
 }
 
-/* The Hul'qumi'num name of a plant, where a story's summary gives one - see bioreportr.hulquminumMarkup in story.js. Its letters
-   and their accents need a font which has them all, and room above them. In the panel of a plant it stands above its other names */
-.mxcw-hulquminum,
-.checklist-hulq-name {
+/* The name of a plant in the Indigenous language of a place, where a story's summary gives one - see bioreportr.indigenousNameMarkup in
+   story.js. Its letters and their accents need a font which has them all, and room above them */
+.mxcw-indigenous-name {
     font-family: "Open Sans", "Noto Sans", "Helvetica Neue", "Segoe UI", sans-serif;
     font-style: normal;
 }
 
-.mxcw-taxon-hulquminum {
-    display: block;
-    line-height: 1.5;
-}
-
-.mxcw-hulquminum-source {
-    font-size: var(--story-small);
+/* Its meaning, or the part of the plant it names, kept whole as the name wraps, where there is room */
+.mxcw-indigenous-name-gloss {
+    display: inline-block;
     font-weight: 400;
     opacity: 0.8;
+}
+
+/* In the panel of a plant, in a block of its own above the plant's other names, its source kept whole as it wraps */
+.mxcw-taxon-indigenous-name {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    column-gap: 10px;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.mxcw-taxon-indigenous-name .mxcw-indigenous-name {
+    color: #1d6a80;
+    font-weight: 600;
+}
+
+.mxcw-indigenous-name-source {
+    font-size: var(--story-small);
+    font-weight: 400;
+    opacity: 0.7;
+    white-space: nowrap;
 }
 
 .mxcw-leftPane {

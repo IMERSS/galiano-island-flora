@@ -90,3 +90,16 @@ fluid.def("galiano.story", {
     }
 });
 </script>
+
+<style>
+/* The Hul'qumi'num names of plants in the checklist, which this story alone has - upright, as italics mark a scientific name, and told
+   from that by their colour. See scripts/assign_hulquminum_names.R */
+.checklist-hulq-name {
+    font-family: "Open Sans", "Noto Sans", "Helvetica Neue", "Segoe UI", sans-serif;
+    color: #1d6a80;
+}
+
+.checklist-hulq-name em {
+    font-style: normal;
+}
+</style>

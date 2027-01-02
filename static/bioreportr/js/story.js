@@ -880,35 +880,61 @@ fluid.registerNamespace("bioreportr.cellTooltip");
 // The colour of each reporting status, as given in the statusColors of each story's Atlas pane
 bioreportr.statusColours = {confirmed: "#5a96d2", unconfirmed: "#decb90", new: "#7562b4"};
 
-/** The Hul'qumi'num names of plants, shown by a story whose summary gives them, as hulquminumName and hulquminumAuthority - of
-    these, Galiano Island's alone. Any other has no such columns, and so shows nothing of them **/
+/** The names of plants in the Indigenous language of a place, shown only by a story whose own summary gives them. Each name carries its
+    language with it, so that none is ever shown as of another: indigenousName, indigenousLanguage, the language's name, its ISO 639 code,
+    indigenousLanguageCode, and indigenousNameSource. Nothing here names a language, or is shown where a summary has no such names **/
 
 /**
- * Render the Hul'qumi'num name of a taxon, as the code of its language, hur, lets a browser and a screen reader know it.
+ * Render a name in the Indigenous language of a place, in the code of its language, which lets a browser and a screen reader know it,
+ * and apart from it what its source says of it in brackets, its meaning or the part of the plant it names, in English.
  * @param {TaxonRow} taxon - The taxon
- * @param {String} className - The class of the element
- * @param {Boolean} [credit] - `true` to follow the name with its language and its source
- * @return {String} The markup, empty if it has none
+ * @return {String} The markup
  */
-bioreportr.hulquminumMarkup = function (taxon, className, credit) {
-    const encode = hortis.encodeHTML, source = taxon.hulquminumAuthority;
-    const named = "Hul'qumi'num" + (source ? ` (${source})` : "");
-    return !taxon.hulquminumName ? "" : `<span class="mxcw-hulquminum ${className}" title="${encode(named)}"><span lang="hur">${encode(taxon.hulquminumName)}</span>` +
-        `${credit ? ` <span class="mxcw-hulquminum-source">${encode(named)}</span>` : ""}</span>`;
+bioreportr.indigenousNameText = function (taxon) {
+    const encode = hortis.encodeHTML, code = taxon.indigenousLanguageCode;
+    return String(taxon.indigenousName).split(/(\([^)]*\))/).filter(part => part.trim()).map(part => part.startsWith("(") ?
+        ` <span class="mxcw-indigenous-name-gloss">${encode(part)}</span>` :
+        `<span${code ? ` lang="${encode(code)}"` : ""}>${encode(part.trim())}</span>`).join("");
 };
 
+// The language of the Indigenous name of a taxon, with its source
+bioreportr.indigenousNameCredit = taxon => (taxon.indigenousLanguage || "") + (taxon.indigenousNameSource ? ` (${taxon.indigenousNameSource})` : "");
+
 /**
- * Reduce a Hul'qumi'num name to its plain letters, so that it is found however its accents, glottal stops and apostrophes are typed.
+ * Render the Indigenous name of a taxon.
+ * @param {TaxonRow} taxon - The taxon
+ * @param {String} className - The class of the element
+ * @return {String} The markup, empty if it has none
+ */
+bioreportr.indigenousNameMarkup = (taxon, className) => !taxon.indigenousName ? "" :
+    `<span class="mxcw-indigenous-name ${className}" title="${hortis.encodeHTML(bioreportr.indigenousNameCredit(taxon))}">${bioreportr.indigenousNameText(taxon)}</span>`;
+
+/**
+ * Render the Indigenous name of a taxon as the panel of a plant shows it, in a block of its own above the plant's other names, with its
+ * language and source.
+ * @param {TaxonRow} taxon - The taxon
+ * @return {String} The markup, empty if it has none
+ */
+bioreportr.indigenousNameBlock = taxon => !taxon.indigenousName ? "" :
+    `<div class="mxcw-taxon-indigenous-name">${bioreportr.indigenousNameMarkup(taxon, "")} ` +
+        `<span class="mxcw-indigenous-name-source">${hortis.encodeHTML(bioreportr.indigenousNameCredit(taxon))}</span></div>`;
+
+// The fields of a taxon which give its Indigenous name, to be carried to a row made from it
+bioreportr.indigenousNameFields = taxon => taxon?.indigenousName ? {indigenousName: taxon.indigenousName, indigenousLanguage: taxon.indigenousLanguage,
+    indigenousLanguageCode: taxon.indigenousLanguageCode, indigenousNameSource: taxon.indigenousNameSource} : {};
+
+/**
+ * Reduce a name to its plain letters, so that it is found however its accents, glottal stops and apostrophes are typed.
  * @param {String} text - The name, or the text sought
  * @return {String} Its letters, in lower case
  */
-bioreportr.plainHulquminum = text => String(text || "").normalize("NFD").toLowerCase().replace(/ə/g, "e").replace(/ł/g, "l")
+bioreportr.plainLetters = text => String(text || "").normalize("NFD").toLowerCase().replace(/ə/g, "e").replace(/ł/g, "l")
     .replace(/[^a-z]/g, "");
 
-// Whether the Hul'qumi'num name of a taxon contains the text sought
-bioreportr.matchesHulquminum = function (taxon, query) {
-    const sought = bioreportr.plainHulquminum(query);
-    return !!taxon.hulquminumName && sought.length > 1 && bioreportr.plainHulquminum(taxon.hulquminumName).includes(sought);
+// Whether the Indigenous name of a taxon contains the text sought
+bioreportr.matchesIndigenousName = function (taxon, query) {
+    const sought = bioreportr.plainLetters(query);
+    return !!taxon.indigenousName && sought.length > 1 && bioreportr.plainLetters(taxon.indigenousName).includes(sought);
 };
 
 // Counts are shown plainly, without separators of thousands
@@ -1117,7 +1143,7 @@ bioreportr.searchTaxa = function (rows, query, callback, maxSuggestions) {
     const lowerQuery = query.toLowerCase();
     const matches = text => (text || "").toLowerCase().includes(lowerQuery);
     const found = rows.filter(row => matches(hortis.autocompleteInputForTaxonRow(row)));
-    const listed = rows.filter(row => (matches(row.checklistName) || bioreportr.matchesHulquminum(row, query)) && !found.includes(row));
+    const listed = rows.filter(row => (matches(row.checklistName) || bioreportr.matchesIndigenousName(row, query)) && !found.includes(row));
     callback([...found, ...listed].slice(0, maxSuggestions));
 };
 
@@ -1127,7 +1153,7 @@ bioreportr.searchTaxa = function (rows, query, callback, maxSuggestions) {
  * @return {String} The suggestion
  */
 bioreportr.taxonSuggestion = function (row) {
-    return hortis.autocompleteSuggestionForTaxonRow(row) + (row?.hulquminumName ? ` – ${row.hulquminumName}` : "") +
+    return hortis.autocompleteSuggestionForTaxonRow(row) + (row?.indigenousName ? ` – ${row.indigenousName}` : "") +
         (row?.checklistName ? ` – listed as ${row.checklistName}` : "");
 };
 

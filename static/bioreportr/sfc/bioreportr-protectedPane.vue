@@ -231,7 +231,7 @@ bioreportr.protectedAreas.panelMarkup = function (taxon, records, region, status
         togo = `<div class="mxcw-solow-taxon-pane mxcw-atlas-taxon-pane mxcw-pa-taxon-pane">
   <div class="mxcw-taxon-image">${hortis.renderTaxonImage(taxon.iNaturalistTaxonImage, taxon.id)}</div>
   <div class="mxcw-taxon-info">
-    <div class="mxcw-taxon-name">${bioreportr.hulquminumMarkup(taxon, "mxcw-taxon-hulquminum", true)}${hortis.dataTable.encode((taxon.scientificName || taxon.iNaturalistTaxonName) + (taxon.commonName ? ` (${taxon.commonName})` : ""))}</div>
+    <div class="mxcw-taxon-name">${bioreportr.indigenousNameBlock(taxon)}${hortis.dataTable.encode((taxon.scientificName || taxon.iNaturalistTaxonName) + (taxon.commonName ? ` (${taxon.commonName})` : ""))}</div>
     <div class="mxcw-atlas-facts">
       ${where}
       <dl class="mxcw-taxon-fields">

@@ -150,7 +150,7 @@ bioreportr.traces.renderCard = function (event, recentYear) {
     const common = taxon.commonName ? `<div class="mxcw-trace-common">${encode(taxon.commonName)}</div>` : "";
     const place = record.locality ? `<div>${encode(record.locality)}</div>` : "";
     return `<div class="mxcw-trace-photo"></div><div class="mxcw-trace-kind" data-kind="${kind}">${bioreportr.traces.icon(kind)}${bioreportr.traces.kinds[kind].label}</div>
-        ${bioreportr.hulquminumMarkup(taxon, "mxcw-trace-hulquminum")}<div class="mxcw-trace-name">${encode(taxon.scientificName)}</div>${common}
+        ${bioreportr.indigenousNameMarkup(taxon, "mxcw-trace-indigenous-name")}<div class="mxcw-trace-name">${encode(taxon.scientificName)}</div>${common}
         <div>${bioreportr.dateText(record.eventDate)}${recorder ? ", " + encode(recorder) : ""}</div>${place}
         <div class="mxcw-trace-significance">${bioreportr.traces.kinds[kind].significance.replace("%recentYear", recentYear)}</div>
         <div class="mxcw-trace-action">Find this plant &rarr;</div>`;
@@ -943,7 +943,7 @@ bioreportr.traces.control = function (that, storyPage, map, events, active, load
     font-style: italic;
     font-weight: 700;
 }
-.mxcw-trace-hulquminum {
+.mxcw-trace-indigenous-name {
     display: block;
     font-weight: 600;
 }
