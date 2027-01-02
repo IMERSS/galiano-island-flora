@@ -689,6 +689,25 @@ h2 {
     font-weight: 700;
 }
 
+/* The Hul'qumi'num name of a plant, where a story's summary gives one - see bioreportr.hulquminumMarkup in story.js. Its letters
+   and their accents need a font which has them all, and room above them. In the panel of a plant it stands above its other names */
+.mxcw-hulquminum,
+.checklist-hulq-name {
+    font-family: "Open Sans", "Noto Sans", "Helvetica Neue", "Segoe UI", sans-serif;
+    font-style: normal;
+}
+
+.mxcw-taxon-hulquminum {
+    display: block;
+    line-height: 1.5;
+}
+
+.mxcw-hulquminum-source {
+    font-size: var(--story-small);
+    font-weight: 400;
+    opacity: 0.8;
+}
+
 .mxcw-leftPane {
 
 /* The banner image lies behind the whole width of the page down to the base of the menu - the left hand column

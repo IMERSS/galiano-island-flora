@@ -192,7 +192,8 @@ bioreportr.lostPlants.select = function (taxaRows, pkg, options, annotations, st
     const foundById = new Map(fluid.makeArray(fluid.unwrapProxy(rediscovered)).filter(confirmed).map(row => [String(row.id), row]));
     const taxonById = new Map(taxaRows.map(taxon => [String(taxon.id), taxon]));
     const ofGroup = group => (excluded || []).filter(row => fluid.makeArray(group).includes(row.group)).map(row => ({
-        taxon: {id: row.id, scientificName: row.scientificName, commonName: row.commonName},
+        taxon: {id: row.id, scientificName: row.scientificName, commonName: row.commonName,
+            hulquminumName: taxonById.get(String(row.id))?.hulquminumName, hulquminumAuthority: taxonById.get(String(row.id))?.hulquminumAuthority},
         nRecords: +row.n_records || 0, nUnmapped: 0, excluded: row,
         lastRecord: bioreportr.lostPlants.lastOfExcluded(row, lastById.get(String(row.id)))
     }));
@@ -305,6 +306,7 @@ bioreportr.lostPlants.renderCard = function (plant, photo) {
     return `<div class="mxcw-lost-card${plant.found ? " mxcw-lost-card-found" : ""}" data-taxon-id="${encode(plant.taxon.id)}"><div class="mxcw-lost-flip">
         <button type="button" class="mxcw-lost-front" aria-expanded="false"${plant.found ? " title=\"Found again since the search began\"" : ""}>
             ${image}${found}
+            ${bioreportr.hulquminumMarkup(plant.taxon, "mxcw-lost-details")}
             <span class="mxcw-lost-name">${bioreportr.lostPlants.nameMarkup(plant.taxon.scientificName)}</span>
             ${details}
             ${foundLine}${reason}${unmapped}
@@ -690,7 +692,7 @@ bioreportr.lostPlants.search = that => that.search;
 
 /**
  * Find the plant of any gallery best matching a query - one whose scientific or common name is the query, else one
- * whose name begins with it, else one whose name contains it - and the gallery holding it, in the order of the tabs.
+ * whose name begins with it, else one whose name, or Hul'qumi'num name, contains it - and the gallery holding it, in the order of the tabs.
  * @param {Object<String, Object[]>} plants - The plants of each gallery
  * @param {Object<String, Object>} galleries - The galleries, by key
  * @param {String} query - The text sought
@@ -702,7 +704,8 @@ bioreportr.lostPlants.find = function (plants, galleries, query) {
     const names = ({plant}) => [plant.taxon.scientificName, plant.taxon.commonName].filter(Boolean).map(name => name.toLowerCase());
     return !sought ? null : entries.find(entry => names(entry).includes(sought)) ||
         entries.find(entry => names(entry).some(name => name.startsWith(sought))) ||
-        entries.find(entry => names(entry).some(name => name.includes(sought))) || null;
+        entries.find(entry => names(entry).some(name => name.includes(sought))) ||
+        entries.find(({plant}) => bioreportr.matchesHulquminum(plant.taxon, query)) || null;
 };
 
 /**
@@ -804,7 +807,7 @@ bioreportr.lostPlants.suggest = function (lostPlants, query) {
     const ranked = [[], [], []];
     Object.keys(lostPlants.galleries).forEach(gallery => (lostPlants.plants[gallery] || []).forEach(({taxon}) => {
         const names = [taxon.scientificName, taxon.commonName].filter(Boolean).map(name => name.toLowerCase());
-        const rank = names.includes(sought) ? 0 : names.some(name => name.startsWith(sought)) ? 1 : names.some(name => name.includes(sought)) ? 2 : -1;
+        const rank = names.includes(sought) ? 0 : names.some(name => name.startsWith(sought)) ? 1 : names.some(name => name.includes(sought)) || bioreportr.matchesHulquminum(taxon, query) ? 2 : -1;
         if (rank >= 0 && !seen.has(taxon.scientificName)) {
             seen.add(taxon.scientificName);
             ranked[rank].push(taxon.scientificName + (taxon.commonName ? ` (${taxon.commonName})` : ""));

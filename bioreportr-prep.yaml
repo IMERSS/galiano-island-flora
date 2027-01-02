@@ -34,6 +34,8 @@ data:
   # Every name and iNaturalist id which each taxon of the checklist has had, each with the date since which it is known. Written by
   # scripts/assign_accepted_names.R, which only ever adds to it: never delete it, since it outlives the files prepared afresh
   nameHistory: Galiano_Tracheophyta_name-history.csv
+  # The Hul'qumi'num names of plants, each with its source, edited by hand and given to the summary by scripts/assign_hulquminum_names.R
+  hulquminumNames: Galiano_Tracheophyta_hulquminum-names.csv
   # The whole catalogue, in big_data, from which scripts/prepare_obs.R takes the records and fields which the site shows
   ultimateCatalogue: Galiano_Tracheophyta_catalogue_2025-12-30.csv
   # The checklist as assignBNames.js takes it, and what it writes: the checklist with the iNaturalist taxon of each name, those taxa and

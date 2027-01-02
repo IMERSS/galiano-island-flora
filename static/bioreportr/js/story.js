@@ -880,6 +880,37 @@ fluid.registerNamespace("bioreportr.cellTooltip");
 // The colour of each reporting status, as given in the statusColors of each story's Atlas pane
 bioreportr.statusColours = {confirmed: "#5a96d2", unconfirmed: "#decb90", new: "#7562b4"};
 
+/** The Hul'qumi'num names of plants, shown by a story whose summary gives them, as hulquminumName and hulquminumAuthority - of
+    these, Galiano Island's alone. Any other has no such columns, and so shows nothing of them **/
+
+/**
+ * Render the Hul'qumi'num name of a taxon, as the code of its language, hur, lets a browser and a screen reader know it.
+ * @param {TaxonRow} taxon - The taxon
+ * @param {String} className - The class of the element
+ * @param {Boolean} [credit] - `true` to follow the name with its language and its source
+ * @return {String} The markup, empty if it has none
+ */
+bioreportr.hulquminumMarkup = function (taxon, className, credit) {
+    const encode = hortis.encodeHTML, source = taxon.hulquminumAuthority;
+    const named = "Hul'qumi'num" + (source ? ` (${source})` : "");
+    return !taxon.hulquminumName ? "" : `<span class="mxcw-hulquminum ${className}" title="${encode(named)}"><span lang="hur">${encode(taxon.hulquminumName)}</span>` +
+        `${credit ? ` <span class="mxcw-hulquminum-source">${encode(named)}</span>` : ""}</span>`;
+};
+
+/**
+ * Reduce a Hul'qumi'num name to its plain letters, so that it is found however its accents, glottal stops and apostrophes are typed.
+ * @param {String} text - The name, or the text sought
+ * @return {String} Its letters, in lower case
+ */
+bioreportr.plainHulquminum = text => String(text || "").normalize("NFD").toLowerCase().replace(/ə/g, "e").replace(/ł/g, "l")
+    .replace(/[^a-z]/g, "");
+
+// Whether the Hul'qumi'num name of a taxon contains the text sought
+bioreportr.matchesHulquminum = function (taxon, query) {
+    const sought = bioreportr.plainHulquminum(query);
+    return !!taxon.hulquminumName && sought.length > 1 && bioreportr.plainHulquminum(taxon.hulquminumName).includes(sought);
+};
+
 // Counts are shown plainly, without separators of thousands
 bioreportr.formatCount = count => String(count);
 
@@ -1086,7 +1117,7 @@ bioreportr.searchTaxa = function (rows, query, callback, maxSuggestions) {
     const lowerQuery = query.toLowerCase();
     const matches = text => (text || "").toLowerCase().includes(lowerQuery);
     const found = rows.filter(row => matches(hortis.autocompleteInputForTaxonRow(row)));
-    const listed = rows.filter(row => matches(row.checklistName) && !found.includes(row));
+    const listed = rows.filter(row => (matches(row.checklistName) || bioreportr.matchesHulquminum(row, query)) && !found.includes(row));
     callback([...found, ...listed].slice(0, maxSuggestions));
 };
 
@@ -1096,7 +1127,8 @@ bioreportr.searchTaxa = function (rows, query, callback, maxSuggestions) {
  * @return {String} The suggestion
  */
 bioreportr.taxonSuggestion = function (row) {
-    return hortis.autocompleteSuggestionForTaxonRow(row) + (row?.checklistName ? ` – listed as ${row.checklistName}` : "");
+    return hortis.autocompleteSuggestionForTaxonRow(row) + (row?.hulquminumName ? ` – ${row.hulquminumName}` : "") +
+        (row?.checklistName ? ` – listed as ${row.checklistName}` : "");
 };
 
 // Status belongs to a species rather than to any one of its records, whatever its date

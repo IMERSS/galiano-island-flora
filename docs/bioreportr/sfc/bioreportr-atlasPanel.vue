@@ -660,7 +660,7 @@ bioreportr.atlas.panelMarkup = function (taxon, records, historyById, sources, b
         togo = `<div class="mxcw-solow-taxon-pane mxcw-atlas-taxon-pane">
   <div class="mxcw-taxon-image">${hortis.renderTaxonImage(taxon.iNaturalistTaxonImage, taxon.id)}</div>
   <div class="mxcw-taxon-info">
-    <div class="mxcw-taxon-name">${hortis.dataTable.encode((taxon.scientificName || taxon.iNaturalistTaxonName) + (taxon.commonName ? ` (${taxon.commonName})` : ""))}</div>
+    <div class="mxcw-taxon-name">${bioreportr.hulquminumMarkup(taxon, "mxcw-taxon-hulquminum", true)}${hortis.dataTable.encode((taxon.scientificName || taxon.iNaturalistTaxonName) + (taxon.commonName ? ` (${taxon.commonName})` : ""))}</div>
     <div class="mxcw-atlas-facts">
       <dl class="mxcw-taxon-fields">
         ${bioreportr.atlas.field("Listed as", taxon.checklistName)}

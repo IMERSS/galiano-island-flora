@@ -296,11 +296,14 @@ bioreportr.list.columnDefs = {
     name: {
         label: "Taxon",
         markup: row => `<button type="button" class="mxcw-list-taxon" data-list-action="taxon" data-taxon="${row.taxon.id}">` +
-            `${bioreportr.list.nameMarkup(row.taxon)}</button>${row.taxon.commonName ? ` <span class="mxcw-list-common">${bioreportr.list.html(row.taxon.commonName)}</span>` : ""}` +
+            `${bioreportr.list.nameMarkup(row.taxon)}</button>${row.taxon.commonName ? ` <span class="mxcw-list-common">${bioreportr.list.html(row.taxon.commonName)}</span>` : ""}${bioreportr.hulquminumMarkup(row.taxon, "mxcw-list-hulquminum")}` +
             (row.listed ? "" : " <span class=\"mxcw-list-unlisted\">not on checklist</span>"),
         text: row => hortis.rowToScientific(row.taxon)
     },
     common: {label: "Common name", markup: row => bioreportr.list.html(row.taxon.commonName), text: row => row.taxon.commonName || ""},
+    hulquminum: {label: "Hul'qumi'num name", markup: row => bioreportr.hulquminumMarkup(row.taxon, ""), text: row => row.taxon.hulquminumName || ""},
+    hulquminumSource: {label: "Source of Hul'qumi'num name", markup: row => bioreportr.list.html(row.taxon.hulquminumAuthority),
+        text: row => row.taxon.hulquminumAuthority || ""},
     here: {
         label: "Here",
         markup: row => `<span class="mxcw-list-here mxcw-list-here-${row.here}" title="${bioreportr.list.hereTitles[row.here]}"></span>`,
@@ -372,6 +375,9 @@ bioreportr.list.place = function (region, polygons, areaName) {
 // The columns of a download, in its order, each with its field there - the term of Darwin Core for it, where there is one
 bioreportr.list.downloadColumns = {scientificName: "name", vernacularName: "common", establishmentMeans: "introduction", conservationStatus: "conservation"};
 
+// Those added to the download of a story whose summary gives the Hul'qumi'num names of plants
+bioreportr.list.hulquminumColumns = {hulquminumName: "hulquminum", hulquminumNameSource: "hulquminumSource"};
+
 // The origins of a download, in the vocabulary of Darwin Core's establishmentMeans
 bioreportr.list.establishmentMeans = {exotic: "introduced", unknown: "uncertain"};
 
@@ -385,8 +391,10 @@ bioreportr.list.download = function (that, storyPage) {
         bioreportr.list.notify(that, "The selection is still loading - try again in a moment");
         return;
     }
-    const fields = Object.keys(bioreportr.list.downloadColumns);
-    const textOf = (row, field) => bioreportr.list.columnDefs[bioreportr.list.downloadColumns[field]].text(row);
+    const named = rows.some(row => row.taxon.hulquminumName);
+    const columns = {...bioreportr.list.downloadColumns, ...named ? bioreportr.list.hulquminumColumns : {}};
+    const fields = Object.keys(columns);
+    const textOf = (row, field) => bioreportr.list.columnDefs[columns[field]].text(row);
     const headers = ["taxonID", "family", ...fields];
     const data = rows.map(row => [row.taxon.id, row.group, ...fields.map(field =>
         field === "establishmentMeans" ? bioreportr.list.establishmentMeans[textOf(row, field)] || textOf(row, field) : textOf(row, field))]);
@@ -420,7 +428,7 @@ bioreportr.list.print = function (that, storyPage, window) {
         }
     });
     const item = row => `<div class="taxon">${columns.map(column => column.name === "name" ?
-        `<span class="name">${bioreportr.list.nameMarkup(row.taxon)}${row.taxon.commonName ? ` <span class="common">(${html(row.taxon.commonName)})</span>` : ""}</span>` :
+        `<span class="name">${bioreportr.list.nameMarkup(row.taxon)}${row.taxon.commonName ? ` <span class="common">(${html(row.taxon.commonName)})</span>` : ""}${row.taxon.hulquminumName ? ` <span class="hulquminum" lang="hur">${html(row.taxon.hulquminumName)}</span>` : ""}</span>` :
         column.name === "tick" ? "<span class=\"box\"></span>" : `<span class="${column.name}">${column.markup(row)}</span>`).join("")}</div>`;
     const body = families.map(family => `<section class="family"><h2>${html(family.group)}<span class="n">${family.rows.length}</span></h2>` +
         `${family.rows.map(item).join("")}</section>`).join("");
@@ -449,7 +457,7 @@ bioreportr.list.print = function (that, storyPage, window) {
             border-bottom: 1px solid #184E62; break-after: avoid; }
         .family h2 .n { font-size: 8.5px; font-weight: 400; letter-spacing: 0; color: #6b8794; }
         .taxon { display: flex; gap: 7px; align-items: baseline; padding: 2px 0; border-bottom: 1px dotted #c9d3d8; break-inside: avoid; }
-        .name em { font-style: italic; color: #111; } .common { color: #5b6b73; }
+        .name em { font-style: italic; color: #111; } .common { color: #5b6b73; } .hulquminum { color: #184E62; }
         .box { flex-shrink: 0; position: relative; top: 1px; display: inline-block; width: 8px; height: 8px; border: 1px solid #184E62; border-radius: 1.5px; }
     </style></head><body>
         <header>

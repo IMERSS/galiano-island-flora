@@ -35,6 +35,7 @@ project <- list(
       "scripts/prepare_summary_final.R", "scripts/prepare_obs.R", "scripts/prepare_set_aside.R",
       "scripts/intersectShapes.R", "scripts/assign_conservation_status.R", "scripts/apply_record_annotations.R",
       "scripts/apply_study_estimates.R", "scripts/assign_accepted_names.R", "scripts/assign_conservation_status.R",
+      "scripts/assign_hulquminum_names.R",
       "scripts/prepare_excluded_taxa.R", "scripts/prepare_curation_history.R", "scripts/write_penultimate_list.R"),
     panes = c("Traces", "Status", "LostPlants", "Solow", "TopContributions", "Protected")),
   # The summary of the catalogue's taxa
